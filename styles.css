@@ -1,0 +1,479 @@
+/* ============================================================
+   Portfolio — hoja de estilos
+   Tema oscuro por defecto + tema claro con el botón de la nav
+   ============================================================ */
+
+/* ---------- Variables de color por tema ---------- */
+:root {
+  /* Tema oscuro (por defecto) */
+  --bg: #0f172a;          /* fondo general */
+  --bg-alt: #0b1120;      /* fondo de secciones alternas */
+  --surface: #1e293b;     /* tarjetas, menú desplegable */
+  --text: #e2e8f0;        /* texto principal */
+  --muted: #94a3b8;       /* texto secundario */
+  --accent: #22d3ee;       /* color de acento (cian) */
+  --on-accent: #082f49;   /* texto sobre el acento */
+  --border: #334155;      /* bordes suaves */
+  --accent-soft: rgba(34, 211, 238, 0.12); /* acento diluido (badges) */
+
+  /* Colores de los grupos de habilidades (nube de tags) */
+  --c-lenguajes: #22d3ee;
+  --c-herramientas: #a78bfa;
+  --c-blandas: #fbbf24;
+  --c-aprendizaje: #34d399;
+
+  --radius: 12px;         /* esquinas redondeadas */
+  --font: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+}
+
+[data-theme="light"] {
+  --bg: #f8fafc;
+  --bg-alt: #eef2f7;
+  --surface: #ffffff;
+  --text: #0f172a;
+  --muted: #475569;
+  --accent: #0891b2;      /* cian más oscuro para contrastar sobre blanco */
+  --on-accent: #ffffff;
+  --border: #dbe3ee;
+  --accent-soft: rgba(8, 145, 178, 0.1);
+  --c-lenguajes: #0e7490;
+  --c-herramientas: #6d28d9;
+  --c-blandas: #b45309;
+  --c-aprendizaje: #047857;
+}
+
+/* El navegador ajusta scrollbars y controles al tema activo */
+[data-theme="dark"] { color-scheme: dark; }
+[data-theme="light"] { color-scheme: light; }
+
+/* ---------- Base ---------- */
+* { box-sizing: border-box; }
+
+html { scroll-behavior: smooth; }
+
+body {
+  margin: 0;
+  font-family: var(--font);
+  background: var(--bg);
+  color: var(--text);
+  line-height: 1.6;
+  /* Transición suave al cambiar de tema */
+  transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+img { max-width: 100%; display: block; }
+
+h1, h2, h3 { line-height: 1.2; }
+
+a { color: var(--accent); }
+
+section[id] { scroll-margin-top: 4.5rem; } /* compensa la cabecera fija */
+
+:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 2px;
+}
+
+/* Respetar a quienes prefieren menos animaciones */
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  *, *::before, *::after { transition: none !important; }
+}
+
+/* Enlace "saltar al contenido" (solo visible al tabular) */
+.skip-link {
+  position: absolute;
+  left: -9999px;
+  top: 0;
+  background: var(--accent);
+  color: var(--on-accent);
+  padding: 0.5rem 1rem;
+  border-radius: 0 0 var(--radius) 0;
+  z-index: 100;
+}
+.skip-link:focus { left: 0; }
+
+/* ---------- Utilidades ---------- */
+.container {
+  width: min(1100px, 100% - 3rem);
+  margin-inline: auto;
+}
+
+.accent { color: var(--accent); }
+.muted { color: var(--muted); }
+
+/* ---------- Cabecera y navegación ---------- */
+.header {
+  position: sticky;
+  top: 0;
+  z-index: 10;
+  background: var(--bg);
+  background: color-mix(in srgb, var(--bg) 85%, transparent);
+  backdrop-filter: blur(8px);
+  border-bottom: 1px solid var(--border);
+  transition: background-color 0.3s ease;
+}
+
+.nav {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  position: relative; /* para anclar el menú desplegable */
+  padding-block: 0.75rem;
+}
+
+.nav__logo {
+  font-weight: 700;
+  font-size: 1.15rem;
+  color: var(--text);
+  text-decoration: none;
+}
+.nav__logo span { color: var(--accent); }
+
+.nav__menu {
+  display: flex;
+  gap: 0.25rem;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+.nav__menu a {
+  display: block;
+  padding: 0.4rem 0.75rem;
+  border-radius: 999px;
+  color: var(--text);
+  text-decoration: none;
+  font-weight: 500;
+  transition: background-color 0.2s ease, color 0.2s ease;
+}
+.nav__menu a:hover { background: var(--accent-soft); color: var(--accent); }
+
+.nav__actions { display: flex; gap: 0.5rem; }
+
+/* Botones de icono (tema y hamburguesa) */
+.icon-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 2.5rem;
+  height: 2.5rem;
+  font-size: 1.05rem;
+  border-radius: 50%;
+  border: 1px solid var(--border);
+  background: var(--surface);
+  color: var(--text);
+  cursor: pointer;
+  transition: border-color 0.2s ease, transform 0.2s ease;
+}
+.icon-btn:hover { border-color: var(--accent); transform: translateY(-1px); }
+
+/* La hamburguesa solo aparece en móvil */
+.nav__toggle { display: none; }
+
+/* ---------- Hero ---------- */
+.hero {
+  padding: 6rem 0 5rem;
+  text-align: center;
+  background:
+    radial-gradient(600px 300px at 50% -50px, var(--accent-soft), transparent);
+}
+
+.hero__badge {
+  display: inline-block;
+  padding: 0.3rem 0.9rem;
+  border: 1px solid var(--border);
+  border-radius: 999px;
+  background: var(--surface);
+  font-size: 0.85rem;
+  color: var(--muted);
+}
+
+.hero__title {
+  font-size: clamp(2rem, 6vw, 3.25rem);
+  margin: 1rem 0 0.75rem;
+}
+
+.hero__subtitle {
+  max-width: 38rem;
+  margin: 0 auto 2rem;
+  font-size: 1.1rem;
+  color: var(--muted);
+}
+
+.hero__buttons {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 0.75rem;
+}
+
+/* ---------- Botones ---------- */
+.btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.7rem 1.3rem;
+  border-radius: 999px;
+  border: 1px solid transparent;
+  font: inherit;
+  font-weight: 600;
+  text-decoration: none;
+  cursor: pointer;
+  transition: background-color 0.2s ease, transform 0.2s ease,
+              border-color 0.2s ease, color 0.2s ease;
+}
+.btn--primary { background: var(--accent); color: var(--on-accent); }
+.btn--primary:hover { transform: translateY(-2px); filter: brightness(1.1); }
+.btn--ghost { border-color: var(--border); color: var(--text); }
+.btn--ghost:hover { border-color: var(--accent); color: var(--accent); }
+.btn--small { padding: 0.45rem 1rem; font-size: 0.9rem; }
+
+/* ---------- Secciones ---------- */
+.section { padding: 4rem 0; }
+.section--alt { background: var(--bg-alt); transition: background-color 0.3s ease; }
+
+.section__title {
+  font-size: 1.75rem;
+  margin: 0 0 1.25rem;
+}
+/* Subrayado decorativo bajo el título */
+.section__title::after {
+  content: "";
+  display: block;
+  width: 3rem;
+  height: 4px;
+  margin-top: 0.5rem;
+  border-radius: 2px;
+  background: var(--accent);
+}
+
+.section__intro { color: var(--muted); margin-top: -0.5rem; }
+
+/* ---------- Tarjetas de proyecto ---------- */
+.projects {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 1.5rem;
+  margin-top: 2rem;
+}
+
+.card {
+  display: flex;
+  flex-direction: column;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  overflow: hidden;
+  transition: transform 0.2s ease, border-color 0.2s ease,
+              background-color 0.3s ease, opacity 0.25s ease,
+              filter 0.25s ease, box-shadow 0.25s ease;
+}
+.card:hover { transform: translateY(-4px); border-color: var(--accent); }
+
+/* Resaltado de proyectos al pulsar una etiqueta de la nube */
+.projects.is-filtering .card { opacity: 0.35; filter: saturate(0.4); }
+.projects.is-filtering .card.is-match {
+  opacity: 1;
+  filter: none;
+  border-color: var(--accent);
+  box-shadow: 0 0 0 1px var(--accent);
+  transform: translateY(-4px);
+}
+
+/* Miniatura: degradado + emoji (así no hacen falta imágenes) */
+.card__thumb {
+  display: grid;
+  place-items: center;
+  aspect-ratio: 16 / 8;
+  font-size: 3rem;
+}
+.card__thumb--tareas { background: linear-gradient(135deg, #22d3ee, #6366f1); }
+.card__thumb--clima  { background: linear-gradient(135deg, #60a5fa, #22d3ee); }
+.card__thumb--cafe   { background: linear-gradient(135deg, #f59e0b, #ef4444); }
+
+.card__body {
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+  gap: 0.75rem;
+  padding: 1.25rem;
+}
+.card__body h3 { margin: 0; }
+.card__body p { margin: 0; color: var(--muted); }
+
+/* Empuja los enlaces al fondo de la tarjeta */
+.card__links {
+  margin-top: auto;
+  display: flex;
+  gap: 0.5rem;
+}
+
+/* ---------- Etiquetas (tecnologías / habilidades) ---------- */
+.tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4rem;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+.tags li {
+  padding: 0.2rem 0.7rem;
+  border-radius: 999px;
+  background: var(--accent-soft);
+  color: var(--accent);
+  font-size: 0.8rem;
+  font-weight: 600;
+}
+
+/* ---------- Habilidades: nube de tags en esfera 3D ---------- */
+.tag-cloud {
+  position: relative;
+  height: 420px;
+  cursor: grab;
+  /* En móvil permite girar en horizontal sin romper el scroll vertical */
+  touch-action: pan-y;
+  user-select: none;
+}
+.tag-cloud.is-dragging { cursor: grabbing; }
+
+/* Cada etiqueta la posiciona script.js con transform (3D simulado) */
+.tag-cloud__tag {
+  position: absolute;
+  left: 0;
+  top: 0;
+  margin: 0;
+  padding: 0.3rem 0.85rem;
+  border-radius: 999px;
+  border: 1px solid color-mix(in srgb, var(--tag-color) 55%, transparent);
+  background: color-mix(in srgb, var(--tag-color) 10%, transparent);
+  color: var(--tag-color);
+  font: inherit;
+  font-weight: 600;
+  white-space: nowrap;
+  cursor: pointer;
+  will-change: transform, opacity;
+  transition: background-color 0.2s ease, border-color 0.2s ease,
+              color 0.2s ease;
+}
+.tag-cloud__tag:hover {
+  background: color-mix(in srgb, var(--tag-color) 25%, transparent);
+  border-color: var(--tag-color);
+}
+.tag-cloud__tag.is-active {
+  background: var(--tag-color);
+  border-color: var(--tag-color);
+  color: var(--bg);
+}
+
+/* Color de cada grupo de habilidades */
+.tag-cloud__tag[data-group="lenguajes"] { --tag-color: var(--c-lenguajes); }
+.tag-cloud__tag[data-group="herramientas"] { --tag-color: var(--c-herramientas); }
+.tag-cloud__tag[data-group="blandas"] { --tag-color: var(--c-blandas); }
+.tag-cloud__tag[data-group="aprendizaje"] { --tag-color: var(--c-aprendizaje); }
+
+/* Mensaje de estado ("JavaScript aparece en: ...") */
+.tag-status {
+  min-height: 1.5em;
+  margin: 0.75rem 0 0;
+  font-size: 0.95rem;
+  color: var(--muted);
+  text-align: center;
+}
+
+/* Leyenda de colores bajo la nube */
+.tag-legend {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 0.5rem 1.5rem;
+  list-style: none;
+  margin: 1.25rem 0 0;
+  padding: 0;
+  font-size: 0.9rem;
+  color: var(--muted);
+}
+.tag-legend .dot {
+  display: inline-block;
+  width: 0.65em;
+  height: 0.65em;
+  border-radius: 50%;
+  margin-right: 0.45em;
+  vertical-align: middle;
+}
+.tag-legend .dot[data-group="lenguajes"] { background: var(--c-lenguajes); }
+.tag-legend .dot[data-group="herramientas"] { background: var(--c-herramientas); }
+.tag-legend .dot[data-group="blandas"] { background: var(--c-blandas); }
+.tag-legend .dot[data-group="aprendizaje"] { background: var(--c-aprendizaje); }
+
+/* ---------- Formación ---------- */
+.timeline { list-style: none; margin: 0; padding: 0; }
+.timeline li {
+  padding: 1rem 0 1rem 1.25rem;
+  border-left: 2px solid var(--border);
+  position: relative;
+}
+/* Punto sobre la línea vertical */
+.timeline li::before {
+  content: "";
+  position: absolute;
+  left: -6px;
+  top: 1.5rem;
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  background: var(--accent);
+}
+.timeline h3 { margin: 0 0 0.15rem; }
+.timeline p { margin: 0.1rem 0; }
+
+/* ---------- Contacto ---------- */
+.contact { text-align: center; }
+.contact .section__title::after { margin-inline: auto; }
+.social {
+  display: flex;
+  justify-content: center;
+  gap: 1.5rem;
+  list-style: none;
+  margin: 1.5rem 0 0;
+  padding: 0;
+}
+.social a { font-weight: 600; }
+
+/* ---------- Pie ---------- */
+.footer {
+  border-top: 1px solid var(--border);
+  padding: 1.5rem 0;
+  text-align: center;
+  color: var(--muted);
+  font-size: 0.9rem;
+}
+.footer__inner p { margin: 0.25rem 0; }
+.footer__note { opacity: 0.7; }
+
+/* ---------- Responsive: menú hamburguesa ---------- */
+@media (max-width: 768px) {
+  .nav__toggle { display: inline-flex; }
+
+  /* El menú pasa a ser un desplegable bajo la cabecera */
+  .nav__menu {
+    position: absolute;
+    top: 100%;
+    left: -1.5rem;       /* compensa el padding del .container */
+    right: -1.5rem;
+    flex-direction: column;
+    gap: 0;
+    background: var(--surface);
+    border-bottom: 1px solid var(--border);
+    box-shadow: 0 12px 24px rgba(0, 0, 0, 0.15);
+    padding: 0.5rem 1.5rem 1rem;
+    display: none;
+  }
+  .nav__menu.open { display: flex; }
+  .nav__menu a { padding: 0.7rem 0.75rem; }
+
+  .hero { padding: 4rem 0 3.5rem; }
+  .section { padding: 3rem 0; }
+  .tag-cloud { height: 320px; }
+}

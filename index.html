@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="es" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Portfolio de canodelacuadra, desarrollador frontend junior. Proyectos, habilidades y contacto." />
+  <title>canodelacuadra · Portfolio</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Enlace de accesibilidad para saltar la navegación -->
+  <a class="skip-link" href="#contenido">Saltar al contenido</a>
+
+  <!-- Cabecera fija con navegación y botón de tema -->
+  <header class="header">
+    <nav class="nav container" aria-label="Navegación principal">
+      <a href="#inicio" class="nav__logo">cano<span>delacuadra</span></a>
+
+      <ul id="menu" class="nav__menu">
+        <li><a href="#inicio">Inicio</a></li>
+        <li><a href="#sobre-mi">Sobre mí</a></li>
+        <li><a href="#proyectos">Proyectos</a></li>
+        <li><a href="#habilidades">Habilidades</a></li>
+        <li><a href="#formacion">Formación</a></li>
+        <li><a href="#contacto">Contacto</a></li>
+      </ul>
+
+      <div class="nav__actions">
+        <!-- Botón de tema claro / oscuro -->
+        <button id="theme-toggle" class="icon-btn" type="button"
+                aria-label="Activar modo claro" title="Cambiar tema">☀️</button>
+        <!-- Botón hamburguesa (solo visible en móvil) -->
+        <button id="menu-toggle" class="icon-btn nav__toggle" type="button"
+                aria-expanded="false" aria-controls="menu"
+                aria-label="Abrir menú de navegación">☰</button>
+      </div>
+    </nav>
+  </header>
+
+  <main id="contenido">
+
+    <!-- HERO: lo primero que se ve -->
+    <section id="inicio" class="hero">
+      <div class="container">
+        <p class="hero__badge">🟢 Disponible para trabajar</p>
+        <h1 class="hero__title">Hola, soy <span class="accent">canodelacuadra</span> 👋</h1>
+        <p class="hero__subtitle">
+          Desarrollador Frontend Junior. Construyo webs accesibles y rápidas con
+          HTML, CSS y JavaScript, y busco mi primera oportunidad en el sector.
+        </p>
+        <div class="hero__buttons">
+          <a href="#proyectos" class="btn btn--primary">Ver proyectos</a>
+          <a href="#" class="btn btn--ghost" download>Descargar CV</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- SOBRE MÍ -->
+    <section id="sobre-mi" class="section">
+      <div class="container">
+        <h2 class="section__title">Sobre mí</h2>
+        <p>
+          Soy canodelacuadra, estudiante de desarrollo web en Valencia. Me engancha
+          transformar un diseño en una página que funciona bien en cualquier
+          pantalla.
+        </p>
+        <p>
+          Mis herramientas favoritas son HTML, CSS y JavaScript puro: me gusta
+          entender lo que pasa por debajo antes de usar librerías.
+        </p>
+        <p>
+          Fuera del código: café, senderismo y videojuegos indie. Si un bug me
+          tiene atascado, salgo a andar y la solución aparece sola. 🙂
+        </p>
+      </div>
+    </section>
+
+    <!-- PROYECTOS -->
+    <section id="proyectos" class="section section--alt">
+      <div class="container">
+        <h2 class="section__title">Proyectos</h2>
+        <p class="section__intro">
+          Tres proyectos en los que más he aprendido (y mejor documentados).
+        </p>
+
+        <!-- Mensaje de estado al pulsar una etiqueta de la nube -->
+        <p id="tag-status" class="tag-status" role="status" aria-live="polite"></p>
+
+        <div class="projects">
+          <article class="card" data-tech="html css javascript">
+            <div class="card__thumb card__thumb--tareas" aria-hidden="true">📝</div>
+            <div class="card__body">
+              <h3>Lista de tareas</h3>
+              <p>
+                App para organizar el día a día. Guarda las tareas en el
+                navegador, así tus pendientes siguen ahí al recargar la página.
+              </p>
+              <ul class="tags">
+                <li>HTML</li>
+                <li>CSS</li>
+                <li>JavaScript</li>
+              </ul>
+              <div class="card__links">
+                <a href="#" class="btn btn--small btn--primary">Ver demo</a>
+                <a href="#" class="btn btn--small btn--ghost">Código</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="card" data-tech="javascript api-rest fetch">
+            <div class="card__thumb card__thumb--clima" aria-hidden="true">🌦️</div>
+            <div class="card__body">
+              <h3>App del clima</h3>
+              <p>
+                Consulta el tiempo de cualquier ciudad consumiendo una API
+                pública, con iconos y pronóstico de los próximos días.
+              </p>
+              <ul class="tags">
+                <li>JavaScript</li>
+                <li>API REST</li>
+                <li>Fetch</li>
+              </ul>
+              <div class="card__links">
+                <a href="#" class="btn btn--small btn--primary">Ver demo</a>
+                <a href="#" class="btn btn--small btn--ghost">Código</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="card" data-tech="html css mobile-first">
+            <div class="card__thumb card__thumb--cafe" aria-hidden="true">☕</div>
+            <div class="card__body">
+              <h3>Landing Café Aroma</h3>
+              <p>
+                Landing responsive para una cafetería ficticia: menú, horarios
+                y sección de reseñas. Mi primer proyecto "de verdad" con
+                mobile-first.
+              </p>
+              <ul class="tags">
+                <li>HTML</li>
+                <li>CSS</li>
+                <li>Mobile-first</li>
+              </ul>
+              <div class="card__links">
+                <a href="#" class="btn btn--small btn--primary">Ver demo</a>
+                <a href="#" class="btn btn--small btn--ghost">Código</a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- HABILIDADES: nube de tags interactiva -->
+    <section id="habilidades" class="section">
+      <div class="container">
+        <h2 class="section__title">Habilidades</h2>
+        <p class="section__intro">
+          🤏 Arrastra la esfera para girarla · Pulsa una etiqueta para ver
+          dónde la uso
+        </p>
+
+        <!-- El JavaScript posiciona y anima estas etiquetas en 3D -->
+        <div id="tag-cloud" class="tag-cloud">
+          <button class="tag-cloud__tag" type="button" data-tech="html" data-group="lenguajes" data-weight="1.1">HTML</button>
+          <button class="tag-cloud__tag" type="button" data-tech="css" data-group="lenguajes" data-weight="1.1">CSS</button>
+          <button class="tag-cloud__tag" type="button" data-tech="javascript" data-group="lenguajes" data-weight="1.25">JavaScript</button>
+          <button class="tag-cloud__tag" type="button" data-tech="git" data-group="herramientas" data-weight="0.95">Git</button>
+          <button class="tag-cloud__tag" type="button" data-tech="github" data-group="herramientas" data-weight="0.95">GitHub</button>
+          <button class="tag-cloud__tag" type="button" data-tech="vscode" data-group="herramientas" data-weight="0.9">VS Code</button>
+          <button class="tag-cloud__tag" type="button" data-tech="figma" data-group="herramientas" data-weight="0.9">Figma</button>
+          <button class="tag-cloud__tag" type="button" data-tech="api-rest" data-group="herramientas" data-weight="0.95">API REST</button>
+          <button class="tag-cloud__tag" type="button" data-tech="fetch" data-group="herramientas" data-weight="0.95">Fetch</button>
+          <button class="tag-cloud__tag" type="button" data-tech="mobile-first" data-group="herramientas" data-weight="0.95">Mobile-first</button>
+          <button class="tag-cloud__tag" type="button" data-tech="react" data-group="aprendizaje" data-weight="1">React</button>
+          <button class="tag-cloud__tag" type="button" data-tech="typescript" data-group="aprendizaje" data-weight="0.95">TypeScript</button>
+          <button class="tag-cloud__tag" type="button" data-tech="trabajo-en-equipo" data-group="blandas" data-weight="0.85">Trabajo en equipo</button>
+          <button class="tag-cloud__tag" type="button" data-tech="comunicacion" data-group="blandas" data-weight="0.85">Comunicación</button>
+          <button class="tag-cloud__tag" type="button" data-tech="resolucion" data-group="blandas" data-weight="0.85">Resolución de problemas</button>
+        </div>
+
+        <ul class="tag-legend" aria-label="Categorías de habilidades">
+          <li><span class="dot" data-group="lenguajes"></span>Lenguajes</li>
+          <li><span class="dot" data-group="herramientas"></span>Herramientas</li>
+          <li><span class="dot" data-group="blandas"></span>Blandas</li>
+          <li><span class="dot" data-group="aprendizaje"></span>En aprendizaje</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- FORMACIÓN Y EXPERIENCIA -->
+    <section id="formacion" class="section section--alt">
+      <div class="container">
+        <h2 class="section__title">Formación y experiencia</h2>
+        <ul class="timeline">
+          <li>
+            <h3>CFGS Desarrollo de Aplicaciones Multiplataforma</h3>
+            <p class="muted">IES El Ejemplo · 2022 – 2024</p>
+            <p>Proyecto final: una web de gestión de tareas en equipo.</p>
+          </li>
+          <li>
+            <h3>Certificación JavaScript Algorithms and Data Structures</h3>
+            <p class="muted">freeCodeCamp · 2024</p>
+          </li>
+          <li>
+            <h3>Prácticas de frontend</h3>
+            <p class="muted">Tech Ejemplo S.L. · 3 meses</p>
+            <p>Maqueté componentes responsive a partir de diseños en Figma.</p>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- CONTACTO -->
+    <section id="contacto" class="section contact">
+      <div class="container">
+        <h2 class="section__title">Contacto</h2>
+        <p>
+          ¿Quieres hablar de una oportunidad, un proyecto o simplemente de
+          café? Escríbeme:
+        </p>
+        <a href="mailto:hola@ejemplo.com" class="btn btn--primary">hola@ejemplo.com</a>
+        <ul class="social">
+          <li><a href="https://github.com/canodelacuadra" target="_blank" rel="noopener">GitHub ↗</a></li>
+          <li><a href="#" target="_blank" rel="noopener">LinkedIn ↗</a></li>
+        </ul>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer__inner">
+      <p>© <span id="year"></span> canodelacuadra · Hecho con HTML, CSS y JavaScript</p>
+      <p class="footer__note">Sitio de prueba: los datos son de ejemplo.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
