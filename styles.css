@@ -19,6 +19,7 @@
   /* Colores de los grupos de habilidades (nube de tags) */
   --c-lenguajes: #22d3ee;
   --c-herramientas: #a78bfa;
+  --c-cms: #f472b6;
   --c-blandas: #fbbf24;
   --c-aprendizaje: #34d399;
 
@@ -38,6 +39,7 @@
   --accent-soft: rgba(8, 145, 178, 0.1);
   --c-lenguajes: #0e7490;
   --c-herramientas: #6d28d9;
+  --c-cms: #be185d;
   --c-blandas: #b45309;
   --c-aprendizaje: #047857;
 }
@@ -173,11 +175,33 @@ section[id] { scroll-margin-top: 4.5rem; } /* compensa la cabecera fija */
 
 /* ---------- Hero ---------- */
 .hero {
-  padding: 6rem 0 5rem;
+  padding: 4rem 0 3rem;
   text-align: center;
   background:
     radial-gradient(600px 300px at 50% -50px, var(--accent-soft), transparent);
 }
+
+/* Fila superior: foto + presentación */
+.hero__top {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 2.5rem;
+  flex-wrap: wrap;
+  text-align: left;
+}
+
+.hero__photo {
+  width: 180px;
+  height: 180px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 3px solid var(--accent);
+  box-shadow: 0 0 0 6px var(--accent-soft);
+  flex-shrink: 0;
+}
+
+.hero__intro { max-width: 34rem; }
 
 .hero__badge {
   display: inline-block;
@@ -190,22 +214,33 @@ section[id] { scroll-margin-top: 4.5rem; } /* compensa la cabecera fija */
 }
 
 .hero__title {
-  font-size: clamp(2rem, 6vw, 3.25rem);
-  margin: 1rem 0 0.75rem;
+  font-size: clamp(1.9rem, 5vw, 2.75rem);
+  margin: 0.75rem 0 0.25rem;
+}
+
+.hero__role {
+  margin: 0 0 0.75rem;
+  font-weight: 600;
+  color: var(--accent);
 }
 
 .hero__subtitle {
-  max-width: 38rem;
-  margin: 0 auto 2rem;
-  font-size: 1.1rem;
+  margin: 0 0 1.5rem;
+  font-size: 1.05rem;
   color: var(--muted);
 }
 
 .hero__buttons {
   display: flex;
   flex-wrap: wrap;
-  justify-content: center;
   gap: 0.75rem;
+}
+
+/* Pista de uso de la nube */
+.hero__hint {
+  margin: 3rem 0 0.5rem;
+  font-size: 0.95rem;
+  color: var(--muted);
 }
 
 /* ---------- Botones ---------- */
@@ -288,9 +323,9 @@ section[id] { scroll-margin-top: 4.5rem; } /* compensa la cabecera fija */
   aspect-ratio: 16 / 8;
   font-size: 3rem;
 }
-.card__thumb--tareas { background: linear-gradient(135deg, #22d3ee, #6366f1); }
-.card__thumb--clima  { background: linear-gradient(135deg, #60a5fa, #22d3ee); }
-.card__thumb--cafe   { background: linear-gradient(135deg, #f59e0b, #ef4444); }
+.card__thumb--galeria   { background: linear-gradient(135deg, #f472b6, #a78bfa); }
+.card__thumb--peliculas { background: linear-gradient(135deg, #6366f1, #22d3ee); }
+.card__thumb--deportes  { background: linear-gradient(135deg, #34d399, #0ea5e9); }
 
 .card__body {
   display: flex;
@@ -370,6 +405,7 @@ section[id] { scroll-margin-top: 4.5rem; } /* compensa la cabecera fija */
 /* Color de cada grupo de habilidades */
 .tag-cloud__tag[data-group="lenguajes"] { --tag-color: var(--c-lenguajes); }
 .tag-cloud__tag[data-group="herramientas"] { --tag-color: var(--c-herramientas); }
+.tag-cloud__tag[data-group="cms"] { --tag-color: var(--c-cms); }
 .tag-cloud__tag[data-group="blandas"] { --tag-color: var(--c-blandas); }
 .tag-cloud__tag[data-group="aprendizaje"] { --tag-color: var(--c-aprendizaje); }
 
@@ -404,6 +440,7 @@ section[id] { scroll-margin-top: 4.5rem; } /* compensa la cabecera fija */
 }
 .tag-legend .dot[data-group="lenguajes"] { background: var(--c-lenguajes); }
 .tag-legend .dot[data-group="herramientas"] { background: var(--c-herramientas); }
+.tag-legend .dot[data-group="cms"] { background: var(--c-cms); }
 .tag-legend .dot[data-group="blandas"] { background: var(--c-blandas); }
 .tag-legend .dot[data-group="aprendizaje"] { background: var(--c-aprendizaje); }
 
@@ -473,7 +510,11 @@ section[id] { scroll-margin-top: 4.5rem; } /* compensa la cabecera fija */
   .nav__menu.open { display: flex; }
   .nav__menu a { padding: 0.7rem 0.75rem; }
 
-  .hero { padding: 4rem 0 3.5rem; }
+  .hero { padding: 3rem 0 2.5rem; }
+  .hero__top { flex-direction: column; text-align: center; gap: 1.5rem; }
+  .hero__photo { width: 140px; height: 140px; }
+  .hero__buttons { justify-content: center; }
+  .hero__hint { margin-top: 2rem; }
   .section { padding: 3rem 0; }
   .tag-cloud { height: 320px; }
 }

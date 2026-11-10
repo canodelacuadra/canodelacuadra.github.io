@@ -20,7 +20,6 @@
         <li><a href="#inicio">Inicio</a></li>
         <li><a href="#sobre-mi">Sobre mí</a></li>
         <li><a href="#proyectos">Proyectos</a></li>
-        <li><a href="#habilidades">Habilidades</a></li>
         <li><a href="#formacion">Formación</a></li>
         <li><a href="#contacto">Contacto</a></li>
       </ul>
@@ -39,19 +38,58 @@
 
   <main id="contenido">
 
-    <!-- HERO: lo primero que se ve -->
+    <!-- HERO: foto, presentación y nube de habilidades -->
     <section id="inicio" class="hero">
       <div class="container">
-        <p class="hero__badge">🟢 Disponible para trabajar</p>
-        <h1 class="hero__title">Hola, soy <span class="accent">canodelacuadra</span> 👋</h1>
-        <p class="hero__subtitle">
-          Desarrollador Frontend Junior. Construyo webs accesibles y rápidas con
-          HTML, CSS y JavaScript, y busco mi primera oportunidad en el sector.
-        </p>
-        <div class="hero__buttons">
-          <a href="#proyectos" class="btn btn--primary">Ver proyectos</a>
-          <a href="#" class="btn btn--ghost" download>Descargar CV</a>
+        <div class="hero__top">
+          <img class="hero__photo" src="assets/images.jpg"
+               alt="Foto de canodelacuadra" width="180" height="180" />
+          <div class="hero__intro">
+            <p class="hero__badge">🟢 Disponible para trabajar</p>
+            <h1 class="hero__title">Hola, soy <span class="accent">canodelacuadra</span> 👋</h1>
+            <p class="hero__role">Web Developer · Madrid, España</p>
+            <p class="hero__subtitle">
+              Construyo webs accesibles y rápidas con HTML, CSS y JavaScript,
+              y busco mi primera oportunidad en el sector.
+            </p>
+            <div class="hero__buttons">
+              <a href="#proyectos" class="btn btn--primary">Ver proyectos</a>
+              <a href="#" class="btn btn--ghost" download>Descargar CV</a>
+            </div>
+          </div>
         </div>
+
+        <!-- Nube de tags 3D con mis habilidades -->
+        <p class="hero__hint">
+          🤏 Arrastra la esfera para girarla · Pulsa una etiqueta para ver
+          dónde la uso
+        </p>
+
+        <!-- El JavaScript posiciona y anima estas etiquetas en 3D -->
+        <div id="tag-cloud" class="tag-cloud">
+          <button class="tag-cloud__tag" type="button" data-tech="html" data-group="lenguajes" data-weight="1.1">HTML</button>
+          <button class="tag-cloud__tag" type="button" data-tech="css" data-group="lenguajes" data-weight="1.1">CSS</button>
+          <button class="tag-cloud__tag" type="button" data-tech="javascript" data-group="lenguajes" data-weight="1.25">JavaScript</button>
+          <button class="tag-cloud__tag" type="button" data-tech="node" data-group="lenguajes" data-weight="1.1">Node.js</button>
+          <button class="tag-cloud__tag" type="button" data-tech="mysql" data-group="lenguajes" data-weight="1">MySQL</button>
+          <button class="tag-cloud__tag" type="button" data-tech="git" data-group="herramientas" data-weight="0.95">Git</button>
+          <button class="tag-cloud__tag" type="button" data-tech="github" data-group="herramientas" data-weight="0.95">GitHub</button>
+          <button class="tag-cloud__tag" type="button" data-tech="vscode" data-group="herramientas" data-weight="0.9">VS Code</button>
+          <button class="tag-cloud__tag" type="button" data-tech="opencode" data-group="herramientas" data-weight="0.9">Opencode</button>
+          <button class="tag-cloud__tag" type="button" data-tech="wordpress" data-group="cms" data-weight="1">WordPress</button>
+          <button class="tag-cloud__tag" type="button" data-tech="trabajo-en-equipo" data-group="blandas" data-weight="0.85">Trabajo en equipo</button>
+          <button class="tag-cloud__tag" type="button" data-tech="comunicacion" data-group="blandas" data-weight="0.85">Comunicación</button>
+          <button class="tag-cloud__tag" type="button" data-tech="chistes" data-group="blandas" data-weight="0.85">Cuento chistes</button>
+          <button class="tag-cloud__tag" type="button" data-tech="react" data-group="aprendizaje" data-weight="0.95">React</button>
+        </div>
+
+        <ul class="tag-legend" aria-label="Categorías de habilidades">
+          <li><span class="dot" data-group="lenguajes"></span>Lenguajes</li>
+          <li><span class="dot" data-group="herramientas"></span>Herramientas</li>
+          <li><span class="dot" data-group="cms"></span>CMS</li>
+          <li><span class="dot" data-group="blandas"></span>Blandas</li>
+          <li><span class="dot" data-group="aprendizaje"></span>En aprendizaje</li>
+        </ul>
       </div>
     </section>
 
@@ -60,7 +98,7 @@
       <div class="container">
         <h2 class="section__title">Sobre mí</h2>
         <p>
-          Soy canodelacuadra, estudiante de desarrollo web en Valencia. Me engancha
+          Soy canodelacuadra, estudiante de desarrollo web en Madrid. Me engancha
           transformar un diseño en una página que funciona bien en cualquier
           pantalla.
         </p>
@@ -88,12 +126,12 @@
 
         <div class="projects">
           <article class="card" data-tech="html css javascript">
-            <div class="card__thumb card__thumb--tareas" aria-hidden="true">📝</div>
+            <div class="card__thumb card__thumb--galeria" aria-hidden="true">🖼️</div>
             <div class="card__body">
-              <h3>Lista de tareas</h3>
+              <h3>Galería de Arte</h3>
               <p>
-                App para organizar el día a día. Guarda las tareas en el
-                navegador, así tus pendientes siguen ahí al recargar la página.
+                Web para una exposición ficticia: galería de obras con filtros
+                por técnica y sala, y visor ampliado al hacer clic en cada pieza.
               </p>
               <ul class="tags">
                 <li>HTML</li>
@@ -107,18 +145,18 @@
             </div>
           </article>
 
-          <article class="card" data-tech="javascript api-rest fetch">
-            <div class="card__thumb card__thumb--clima" aria-hidden="true">🌦️</div>
+          <article class="card" data-tech="javascript node mysql">
+            <div class="card__thumb card__thumb--peliculas" aria-hidden="true">🎬</div>
             <div class="card__body">
-              <h3>App del clima</h3>
+              <h3>API REST de películas</h3>
               <p>
-                Consulta el tiempo de cualquier ciudad consumiendo una API
-                pública, con iconos y pronóstico de los próximos días.
+                API con Node.js y MySQL para gestionar un catálogo de películas:
+                CRUD, búsqueda y valoraciones, con una pequeña interfaz de pruebas.
               </p>
               <ul class="tags">
+                <li>Node.js</li>
+                <li>MySQL</li>
                 <li>JavaScript</li>
-                <li>API REST</li>
-                <li>Fetch</li>
               </ul>
               <div class="card__links">
                 <a href="#" class="btn btn--small btn--primary">Ver demo</a>
@@ -127,19 +165,20 @@
             </div>
           </article>
 
-          <article class="card" data-tech="html css mobile-first">
-            <div class="card__thumb card__thumb--cafe" aria-hidden="true">☕</div>
+          <article class="card" data-tech="html css javascript mysql">
+            <div class="card__thumb card__thumb--deportes" aria-hidden="true">🏟️</div>
             <div class="card__body">
-              <h3>Landing Café Aroma</h3>
+              <h3>Gestor de espacios deportivos</h3>
               <p>
-                Landing responsive para una cafetería ficticia: menú, horarios
-                y sección de reseñas. Mi primer proyecto "de verdad" con
-                mobile-first.
+                Aplicación para reservar pistas y gestionar horarios de
+                instalaciones deportivas, validando la disponibilidad en el
+                servidor.
               </p>
               <ul class="tags">
                 <li>HTML</li>
                 <li>CSS</li>
-                <li>Mobile-first</li>
+                <li>JavaScript</li>
+                <li>MySQL</li>
               </ul>
               <div class="card__links">
                 <a href="#" class="btn btn--small btn--primary">Ver demo</a>
@@ -148,43 +187,6 @@
             </div>
           </article>
         </div>
-      </div>
-    </section>
-
-    <!-- HABILIDADES: nube de tags interactiva -->
-    <section id="habilidades" class="section">
-      <div class="container">
-        <h2 class="section__title">Habilidades</h2>
-        <p class="section__intro">
-          🤏 Arrastra la esfera para girarla · Pulsa una etiqueta para ver
-          dónde la uso
-        </p>
-
-        <!-- El JavaScript posiciona y anima estas etiquetas en 3D -->
-        <div id="tag-cloud" class="tag-cloud">
-          <button class="tag-cloud__tag" type="button" data-tech="html" data-group="lenguajes" data-weight="1.1">HTML</button>
-          <button class="tag-cloud__tag" type="button" data-tech="css" data-group="lenguajes" data-weight="1.1">CSS</button>
-          <button class="tag-cloud__tag" type="button" data-tech="javascript" data-group="lenguajes" data-weight="1.25">JavaScript</button>
-          <button class="tag-cloud__tag" type="button" data-tech="git" data-group="herramientas" data-weight="0.95">Git</button>
-          <button class="tag-cloud__tag" type="button" data-tech="github" data-group="herramientas" data-weight="0.95">GitHub</button>
-          <button class="tag-cloud__tag" type="button" data-tech="vscode" data-group="herramientas" data-weight="0.9">VS Code</button>
-          <button class="tag-cloud__tag" type="button" data-tech="figma" data-group="herramientas" data-weight="0.9">Figma</button>
-          <button class="tag-cloud__tag" type="button" data-tech="api-rest" data-group="herramientas" data-weight="0.95">API REST</button>
-          <button class="tag-cloud__tag" type="button" data-tech="fetch" data-group="herramientas" data-weight="0.95">Fetch</button>
-          <button class="tag-cloud__tag" type="button" data-tech="mobile-first" data-group="herramientas" data-weight="0.95">Mobile-first</button>
-          <button class="tag-cloud__tag" type="button" data-tech="react" data-group="aprendizaje" data-weight="1">React</button>
-          <button class="tag-cloud__tag" type="button" data-tech="typescript" data-group="aprendizaje" data-weight="0.95">TypeScript</button>
-          <button class="tag-cloud__tag" type="button" data-tech="trabajo-en-equipo" data-group="blandas" data-weight="0.85">Trabajo en equipo</button>
-          <button class="tag-cloud__tag" type="button" data-tech="comunicacion" data-group="blandas" data-weight="0.85">Comunicación</button>
-          <button class="tag-cloud__tag" type="button" data-tech="resolucion" data-group="blandas" data-weight="0.85">Resolución de problemas</button>
-        </div>
-
-        <ul class="tag-legend" aria-label="Categorías de habilidades">
-          <li><span class="dot" data-group="lenguajes"></span>Lenguajes</li>
-          <li><span class="dot" data-group="herramientas"></span>Herramientas</li>
-          <li><span class="dot" data-group="blandas"></span>Blandas</li>
-          <li><span class="dot" data-group="aprendizaje"></span>En aprendizaje</li>
-        </ul>
       </div>
     </section>
 
@@ -205,7 +207,7 @@
           <li>
             <h3>Prácticas de frontend</h3>
             <p class="muted">Tech Ejemplo S.L. · 3 meses</p>
-            <p>Maqueté componentes responsive a partir de diseños en Figma.</p>
+            <p>Maqueté componentes responsive a partir de prototipos de diseño.</p>
           </li>
         </ul>
       </div>

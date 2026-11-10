@@ -5,21 +5,14 @@
 
 ## 1. Datos básicos
 
-- Nombre: [tu nombre completo]
-- Titular: [p. ej. "Desarrollador Frontend Junior"]
-- Foto (opcional): [ruta, p. ej. assets/perfil.jpg]
-- Ubicación: [ciudad, país]
+- Nombre: canodelacuadra
+- Puesto: Web Developer
+- Foto (opcional): "/assets/images.jpg"
+- Ubicación: Madrid, España
 
 ## 2. Hero (primera pantalla)
 
-Lo primero que se ve. Una frase de quién eres y qué haces.
-
-- Titular: "Hola, soy [nombre]"
-- Subtítulo: "[qué haces] que busca [su primera oportunidad / prácticas / ...]"
-- Botón principal: "Ver proyectos" → ancla a #proyectos
-- Botón secundario (opcional): "Descargar CV" → [enlace al PDF]
-
-Ejemplo: "Hola, soy Ana. Construyo webs accesibles con HTML, CSS y JS, y busco mi primera oportunidad como frontend junior."
+Una nube de tags de mis habilidades
 
 ## 3. Sobre mí
 
@@ -43,24 +36,25 @@ Ficha de cada proyecto:
 - Destacado: sí/no (máximo 2–3)
 
 ### Proyecto 1
-[...]
+Galería de Arte
+
 
 ### Proyecto 2
-[...]
+api rest peliculas
 
 ### Proyecto 3
-[...]
-
+Gestor de espacios deportivos
 > Mejor 3 proyectos acabados y documentados que 10 a medias.
 
 ## 5. Habilidades
 
 Solo lo que hayas usado de verdad, agrupado:
 
-- Lenguajes: [HTML, CSS, JavaScript, ...]
-- Herramientas: [Git, GitHub, VS Code, Figma, ...]
-- Blandas: [trabajo en equipo, comunicación, ...]
-- En aprendizaje: [React, TypeScript, ...]
+- Lenguajes: [HTML, CSS, JavaScript, Node.js, MySQL]
+- Herramientas: [Git, GitHub, VS Code, Opencode]
+- CMS: WordPress
+- Blandas: [trabajo en equipo, comunicación, cuento chistes]
+- En aprendizaje: [React, ...]
 
 ## 6. Formación y experiencia
 
