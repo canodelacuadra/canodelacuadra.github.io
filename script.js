@@ -150,14 +150,13 @@ function tarjeta(proyecto, destacada = false) {
 
   return `
     <article class="card">
-      <div class="card__thumb" style="--hue1:${h1};--hue2:${h2}" aria-hidden="true">
-        <span class="card__emoji">${categoria.emoji || '📦'}</span>
-        ${lenguaje}
-      </div>
       <div class="card__body">
-        <div class="card__head">
-          <h4>${escapa(proyecto.title)}</h4>
+        <div class="card__top">
+          <span class="card__icon" style="--hue1:${h1};--hue2:${h2}"
+                aria-hidden="true">${categoria.emoji || '📦'}</span>
+          ${lenguaje}
         </div>
+        <h4>${escapa(proyecto.title)}</h4>
         <p>${escapa(proyecto.description || 'Sin descripción.')}</p>
         ${topics ? `<ul class="tags">${topics}</ul>` : ''}
         <div class="card__links">
