@@ -314,13 +314,29 @@ resetButton.addEventListener('click', () => {
 // Carga el catálogo generado por scripts/generate-projects.mjs
 async function cargaCatalogo() {
   try {
-    const respuesta = await fetch('data/projects.json', { cache: 'no-store' });
+    // Ruta absoluta respecto a la raíz del sitio: funciona aunque la
+    // página se abra con o sin barra final o desde una subruta.
+    const url = new URL('/data/projects.json', window.location.origin);
+    const respuesta = await fetch(url, { cache: 'no-store' });
     if (!respuesta.ok) throw new Error(`HTTP ${respuesta.status}`);
 
     const datos = await respuesta.json();
-    estado.proyectos = datos.projects || [];
-    estado.categorias = datos.categories || [];
-    estado.featured = datos.featured || [];
+    if (!datos || !Array.isArray(datos.projects)) {
+      throw new Error('El catálogo no tiene una lista de proyectos válida');
+    }
+
+    // Normaliza campos para que un proyecto incompleto no rompa todo el catálogo.
+    estado.proyectos = datos.projects.map((p) => ({
+      ...p,
+      topics: Array.isArray(p.topics) ? p.topics : [],
+      tech: Array.isArray(p.tech) ? p.tech : [],
+      links: Array.isArray(p.links) ? p.links : [],
+      language: p.language || '',
+      demo: p.demo || '',
+      description: p.description || '',
+    }));
+    estado.categorias = Array.isArray(datos.categories) ? datos.categories : [];
+    estado.featured = Array.isArray(datos.featured) ? datos.featured : [];
 
     for (const categoria of estado.categorias) {
       categoriaPorId.set(categoria.id, categoria);
