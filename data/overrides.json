@@ -1,6 +1,13 @@
 {
   "owner": "canodelacuadra",
-  "exclude": ["canodelacuadra.github.io", "gha-automation-lab"],
+  "exclude": [
+    "canodelacuadra.github.io",
+    "gha-automation-lab",
+    "mf0493-3-plantilla",
+    "puerta-alcala",
+    "ifcd0210",
+    "rubrica_implantacion_aplicaciones_web"
+  ],
   "featured": [
     "aplicaciones-hidraulicas-del-tajo",
     "curriculum",
@@ -43,7 +50,6 @@
   ],
   "repos": {
     "relexion-despedida": { "title": "Reflexión de despedida", "category": "docencia" },
-    "mf0493-3-plantilla": { "title": "Plantilla MF0493_3", "category": "docencia" },
     "simulacro-astro": { "title": "Simulacro Astro", "category": "docencia" },
     "repaso-mf0493-3": { "title": "Repaso MF0493_3", "category": "docencia" },
     "blog-desarrollo": { "title": "Blog de desarrollo", "category": "proyectos" },
@@ -63,7 +69,6 @@
     },
     "repaso.sql": { "title": "Repaso SQL", "category": "docencia" },
     "api-peliculas": { "title": "API Películas", "category": "proyectos" },
-    "ifcd0210": { "title": "IFCD0210", "category": "docencia" },
     "quiz-pwa": { "title": "Quiz PWA", "category": "docencia" },
     "curriculum": {
       "title": "Curriculum",
@@ -84,7 +89,6 @@
     "apiaudio": { "title": "API Audio", "category": "demos" },
     "svg-interactivo": { "title": "SVG interactivo", "category": "demos" },
     "prestentacion-multimedia-revealjs": { "title": "Presentación multimedia", "category": "demos" },
-    "puerta-alcala": { "title": "Puerta de Alcalá", "category": "docencia" },
     "todo-app": { "title": "Todo App", "category": "proyectos" },
     "api-qr-tandem": { "title": "API QR Tandem", "category": "proyectos" },
     "tandemnotas": { "title": "Tandem Notas", "category": "proyectos" },
@@ -101,7 +105,6 @@
     },
     "actividad-multimedia-interactiva": { "title": "Actividad multimedia", "category": "docencia" },
     "blackjack": { "title": "Blackjack", "category": "juegos" },
-    "rubrica_implantacion_aplicaciones_web": { "title": "Rúbrica de implantación", "category": "docencia" },
     "apuntes-git": { "title": "Apuntes de Git", "category": "apuntes" },
     "pueblos-cuenca": { "title": "Pueblos de Cuenca", "category": "proyectos" },
     "lenguaje-html": { "title": "Lenguaje HTML", "category": "apuntes" },

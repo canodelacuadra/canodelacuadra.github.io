@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-02T14:09:47.699Z",
+  "generatedAt": "2026-12-02T14:18:29.314Z",
   "owner": "canodelacuadra",
   "categories": [
     {
@@ -443,32 +443,6 @@
       "pushedAt": "2026-11-25T10:56:36Z"
     },
     {
-      "name": "mf0493-3-plantilla",
-      "title": "Plantilla MF0493_3",
-      "description": "Plantilla Astro base para la prueba práctica del módulo MF0493_3 (IFCD0210).",
-      "category": "docencia",
-      "demo": "https://canodelacuadra.github.io/mf0493-3-plantilla/",
-      "repo": "https://github.com/canodelacuadra/mf0493-3-plantilla",
-      "language": "Astro",
-      "topics": [
-        "astro",
-        "educacion",
-        "ifcd0210",
-        "plantilla",
-        "mf0493"
-      ],
-      "tech": [
-        "astro",
-        "educacion",
-        "ifcd0210",
-        "mf0493",
-        "plantilla"
-      ],
-      "links": [],
-      "updatedAt": "2026-12-02T11:26:28Z",
-      "pushedAt": "2026-11-24T12:04:18Z"
-    },
-    {
       "name": "simulacro-astro",
       "title": "Simulacro Astro",
       "description": "Simulacro de prueba práctica con Astro para el módulo MF0493_3.",
@@ -653,31 +627,6 @@
       "pushedAt": "2026-09-25T10:49:44Z"
     },
     {
-      "name": "ifcd0210",
-      "title": "IFCD0210",
-      "description": "Apuntes y materiales del certificado de profesionalidad IFCD0210 (Desarrollo de Aplicaciones con Tecnologías Web).",
-      "category": "docencia",
-      "demo": "",
-      "repo": "https://github.com/canodelacuadra/ifcd0210",
-      "language": "HTML",
-      "topics": [
-        "apuntes",
-        "desarrollo-web",
-        "educacion",
-        "ifcd0210"
-      ],
-      "tech": [
-        "apuntes",
-        "desarrollo-web",
-        "educacion",
-        "html",
-        "ifcd0210"
-      ],
-      "links": [],
-      "updatedAt": "2026-12-02T11:26:58Z",
-      "pushedAt": "2026-03-22T08:53:05Z"
-    },
-    {
       "name": "quiz-pwa",
       "title": "Quiz PWA",
       "description": "Quiz instalable como PWA para autoevaluación.",
@@ -700,32 +649,6 @@
       "links": [],
       "updatedAt": "2026-12-02T11:26:59Z",
       "pushedAt": "2026-02-23T12:02:27Z"
-    },
-    {
-      "name": "puerta-alcala",
-      "title": "Puerta de Alcalá",
-      "description": "Actividad HTML: insertar un mapa de OpenStreetMap con iframe.",
-      "category": "docencia",
-      "demo": "https://canodelacuadra.github.io/puerta-alcala/",
-      "repo": "https://github.com/canodelacuadra/puerta-alcala",
-      "language": "HTML",
-      "topics": [
-        "actividad",
-        "educacion",
-        "html",
-        "iframe",
-        "openstreetmap"
-      ],
-      "tech": [
-        "actividad",
-        "educacion",
-        "html",
-        "iframe",
-        "openstreetmap"
-      ],
-      "links": [],
-      "updatedAt": "2026-12-02T11:27:24Z",
-      "pushedAt": "2025-07-18T11:18:10Z"
     },
     {
       "name": "actividad-formulario-php",
@@ -774,31 +697,6 @@
       "links": [],
       "updatedAt": "2026-12-02T11:27:45Z",
       "pushedAt": "2023-08-28T08:37:20Z"
-    },
-    {
-      "name": "rubrica_implantacion_aplicaciones_web",
-      "title": "Rúbrica de implantación",
-      "description": "Rúbrica de evaluación para el módulo de implantación de aplicaciones web.",
-      "category": "docencia",
-      "demo": "https://canodelacuadra.github.io/rubrica_implantacion_aplicaciones_web/",
-      "repo": "https://github.com/canodelacuadra/rubrica_implantacion_aplicaciones_web",
-      "language": "JavaScript",
-      "topics": [
-        "educacion",
-        "evaluacion",
-        "ifcd0210",
-        "rubrica"
-      ],
-      "tech": [
-        "educacion",
-        "evaluacion",
-        "ifcd0210",
-        "javascript",
-        "rubrica"
-      ],
-      "links": [],
-      "updatedAt": "2026-12-02T11:27:49Z",
-      "pushedAt": "2023-05-17T09:30:38Z"
     },
     {
       "name": "curso-react",
