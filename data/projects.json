@@ -1,0 +1,1333 @@
+{
+  "generatedAt": "2026-12-02T12:09:25.548Z",
+  "owner": "canodelacuadra",
+  "categories": [
+    {
+      "id": "proyectos",
+      "label": "Proyectos web",
+      "emoji": "💻",
+      "description": "Aplicaciones, webs corporativas y APIs que he desarrollado."
+    },
+    {
+      "id": "docencia",
+      "label": "Docencia y formación",
+      "emoji": "🎓",
+      "description": "Material didáctico y actividades para formación en desarrollo web."
+    },
+    {
+      "id": "apuntes",
+      "label": "Apuntes",
+      "emoji": "📚",
+      "description": "Apuntes y guías de consulta sobre tecnologías web."
+    },
+    {
+      "id": "juegos",
+      "label": "Juegos",
+      "emoji": "🎮",
+      "description": "Juegos y experimentos lúdicos hechos con JavaScript."
+    },
+    {
+      "id": "demos",
+      "label": "Demos interactivas",
+      "emoji": "✨",
+      "description": "Demos de APIs del navegador, multimedia y visualización."
+    }
+  ],
+  "featured": [
+    "aplicaciones-hidraulicas-del-tajo",
+    "curriculum",
+    "api-deportes-ayto",
+    "gha-automation-lab",
+    "chatbot-ai",
+    "tecno-serprofes"
+  ],
+  "projects": [
+    {
+      "name": "blog-desarrollo",
+      "title": "Blog de desarrollo",
+      "description": "Blog de desarrollo web creado con Astro.",
+      "category": "proyectos",
+      "demo": "https://canodelacuadra.github.io/blog-desarrollo/",
+      "repo": "https://github.com/canodelacuadra/blog-desarrollo",
+      "language": "Astro",
+      "topics": [
+        "astro",
+        "blog",
+        "desarrollo-web",
+        "frontend"
+      ],
+      "tech": [
+        "astro",
+        "blog",
+        "desarrollo-web",
+        "frontend"
+      ],
+      "links": [],
+      "updatedAt": "2026-12-02T11:26:34Z",
+      "pushedAt": "2026-11-19T19:53:15Z"
+    },
+    {
+      "name": "tecno-serprofes",
+      "title": "TecnoSerprofes",
+      "description": "Sitio web de TecnoSerprofes: reparación de ordenadores en Toledo.",
+      "category": "proyectos",
+      "demo": "https://canodelacuadra.github.io/tecno-serprofes/",
+      "repo": "https://github.com/canodelacuadra/tecno-serprofes",
+      "language": "HTML",
+      "topics": [
+        "css",
+        "html",
+        "toledo",
+        "reparacion-ordenadores"
+      ],
+      "tech": [
+        "css",
+        "html",
+        "reparacion-ordenadores",
+        "toledo"
+      ],
+      "links": [],
+      "updatedAt": "2026-12-02T11:26:36Z",
+      "pushedAt": "2026-11-16T18:25:02Z"
+    },
+    {
+      "name": "chatbot-ai",
+      "title": "Chatbot AI",
+      "description": "Cuatro versiones progresivas de un chatbot web, desde reglas hasta un LLM.",
+      "category": "proyectos",
+      "demo": "https://canodelacuadra.github.io/chatbot-ai/",
+      "repo": "https://github.com/canodelacuadra/chatbot-ai",
+      "language": "JavaScript",
+      "topics": [
+        "chatbot",
+        "educacion",
+        "ia",
+        "javascript",
+        "llm"
+      ],
+      "tech": [
+        "chatbot",
+        "educacion",
+        "ia",
+        "javascript",
+        "llm"
+      ],
+      "links": [],
+      "updatedAt": "2026-12-02T11:26:42Z",
+      "pushedAt": "2026-11-12T11:38:49Z"
+    },
+    {
+      "name": "frontend-deportes-api",
+      "title": "Frontend Deportes",
+      "description": "Frontend del proyecto de deportes del Ayuntamiento, conectado a su API.",
+      "category": "proyectos",
+      "demo": "",
+      "repo": "https://github.com/canodelacuadra/frontend-deportes-api",
+      "language": "JavaScript",
+      "topics": [
+        "api-rest",
+        "deportes",
+        "frontend",
+        "javascript"
+      ],
+      "tech": [
+        "api-rest",
+        "deportes",
+        "frontend",
+        "javascript"
+      ],
+      "links": [],
+      "updatedAt": "2026-12-02T11:26:50Z",
+      "pushedAt": "2026-10-19T05:39:44Z"
+    },
+    {
+      "name": "api-deportes-ayto",
+      "title": "API Deportes Ayto.",
+      "description": "API REST para la gestión de deportes de un ayuntamiento.",
+      "category": "proyectos",
+      "demo": "",
+      "repo": "https://github.com/canodelacuadra/api-deportes-ayto",
+      "language": "JavaScript",
+      "topics": [
+        "api-rest",
+        "backend",
+        "deportes",
+        "express",
+        "nodejs"
+      ],
+      "tech": [
+        "api-rest",
+        "backend",
+        "deportes",
+        "express",
+        "javascript",
+        "nodejs"
+      ],
+      "links": [
+        {
+          "label": "Frontend",
+          "url": "https://github.com/canodelacuadra/frontend-deportes-api"
+        }
+      ],
+      "updatedAt": "2026-12-02T11:26:52Z",
+      "pushedAt": "2026-10-13T18:44:47Z"
+    },
+    {
+      "name": "api-peliculas",
+      "title": "API Películas",
+      "description": "Práctica de formularios y fetch con una API de películas en Express y MySQL.",
+      "category": "proyectos",
+      "demo": "",
+      "repo": "https://github.com/canodelacuadra/api-peliculas",
+      "language": "JavaScript",
+      "topics": [
+        "api-rest",
+        "express",
+        "fetch",
+        "javascript",
+        "mysql"
+      ],
+      "tech": [
+        "api-rest",
+        "express",
+        "fetch",
+        "javascript",
+        "mysql"
+      ],
+      "links": [],
+      "updatedAt": "2026-12-02T11:26:56Z",
+      "pushedAt": "2026-09-20T11:41:00Z"
+    },
+    {
+      "name": "curriculum",
+      "title": "Curriculum",
+      "description": "CV online de José Antonio Cano de la Cuadra, generado con Astro.",
+      "category": "proyectos",
+      "demo": "https://canodelacuadra.github.io/curriculum/",
+      "repo": "https://github.com/canodelacuadra/curriculum",
+      "language": "Astro",
+      "topics": [
+        "astro",
+        "curriculum",
+        "cv",
+        "portfolio"
+      ],
+      "tech": [
+        "astro",
+        "curriculum",
+        "cv",
+        "portfolio"
+      ],
+      "links": [],
+      "updatedAt": "2026-12-02T11:27:01Z",
+      "pushedAt": "2026-02-22T08:10:16Z"
+    },
+    {
+      "name": "aplicaciones-hidraulicas-del-tajo",
+      "title": "Aplicaciones Hidráulicas del Tajo",
+      "description": "Sitio web corporativo de Aplicaciones Hidráulicas del Tajo, desarrollado con Astro.",
+      "category": "proyectos",
+      "demo": "https://ahdtajo.com/",
+      "repo": "https://github.com/canodelacuadra/aplicaciones-hidraulicas-del-tajo",
+      "language": "Astro",
+      "topics": [
+        "astro",
+        "rendimiento",
+        "seo",
+        "web-corporativa"
+      ],
+      "tech": [
+        "astro",
+        "rendimiento",
+        "seo",
+        "web-corporativa"
+      ],
+      "links": [],
+      "updatedAt": "2026-12-02T12:07:48Z",
+      "pushedAt": "2026-02-13T06:53:31Z"
+    },
+    {
+      "name": "gha-automation-lab",
+      "title": "GHA Automation Lab",
+      "description": "Laboratorio de automatización con GitHub Actions.",
+      "category": "proyectos",
+      "demo": "https://canodelacuadra.github.io/gha-automation-lab/",
+      "repo": "https://github.com/canodelacuadra/gha-automation-lab",
+      "language": "JavaScript",
+      "topics": [
+        "automatizacion",
+        "ci-cd",
+        "github-actions",
+        "react"
+      ],
+      "tech": [
+        "automatizacion",
+        "ci-cd",
+        "github-actions",
+        "javascript",
+        "react"
+      ],
+      "links": [],
+      "updatedAt": "2026-12-02T11:27:05Z",
+      "pushedAt": "2026-02-09T14:53:56Z"
+    },
+    {
+      "name": "app-escapadas-frontend",
+      "title": "Escapadas · Frontend",
+      "description": "Frontend en React + Vite de la app para descubrir escapadas por Madrid.",
+      "category": "proyectos",
+      "demo": "",
+      "repo": "https://github.com/canodelacuadra/app-escapadas-frontend",
+      "language": "JavaScript",
+      "topics": [
+        "frontend",
+        "madrid",
+        "react",
+        "vite"
+      ],
+      "tech": [
+        "frontend",
+        "javascript",
+        "madrid",
+        "react",
+        "vite"
+      ],
+      "links": [],
+      "updatedAt": "2026-12-02T11:27:07Z",
+      "pushedAt": "2025-12-04T11:39:29Z"
+    },
+    {
+      "name": "app-escapadas-react",
+      "title": "Escapadas · React",
+      "description": "App en React para descubrir las cosas bonitas de Madrid.",
+      "category": "proyectos",
+      "demo": "",
+      "repo": "https://github.com/canodelacuadra/app-escapadas-react",
+      "language": "JavaScript",
+      "topics": [
+        "app",
+        "frontend",
+        "madrid",
+        "react"
+      ],
+      "tech": [
+        "app",
+        "frontend",
+        "javascript",
+        "madrid",
+        "react"
+      ],
+      "links": [],
+      "updatedAt": "2026-12-02T11:27:14Z",
+      "pushedAt": "2025-10-28T12:26:53Z"
+    },
+    {
+      "name": "todo-app",
+      "title": "Todo App",
+      "description": "Aplicación de tareas (todo list) hecha con JavaScript.",
+      "category": "proyectos",
+      "demo": "",
+      "repo": "https://github.com/canodelacuadra/todo-app",
+      "language": "JavaScript",
+      "topics": [
+        "frontend",
+        "javascript",
+        "todo-app"
+      ],
+      "tech": [
+        "frontend",
+        "javascript",
+        "todo-app"
+      ],
+      "links": [],
+      "updatedAt": "2026-12-02T11:27:26Z",
+      "pushedAt": "2025-05-02T05:19:01Z"
+    },
+    {
+      "name": "api-qr-tandem",
+      "title": "API QR Tandem",
+      "description": "API en PHP y MySQL para registrar y gestionar códigos QR.",
+      "category": "proyectos",
+      "demo": "",
+      "repo": "https://github.com/canodelacuadra/api-qr-tandem",
+      "language": "PHP",
+      "topics": [
+        "api-rest",
+        "mysql",
+        "php",
+        "qr"
+      ],
+      "tech": [
+        "api-rest",
+        "mysql",
+        "php",
+        "qr"
+      ],
+      "links": [],
+      "updatedAt": "2026-12-02T11:27:28Z",
+      "pushedAt": "2024-07-30T08:57:27Z"
+    },
+    {
+      "name": "tandemnotas",
+      "title": "Tandem Notas",
+      "description": "Aplicación de notas del proyecto Tandem.",
+      "category": "proyectos",
+      "demo": "",
+      "repo": "https://github.com/canodelacuadra/tandemnotas",
+      "language": "JavaScript",
+      "topics": [
+        "app",
+        "javascript",
+        "notas",
+        "tandem"
+      ],
+      "tech": [
+        "app",
+        "javascript",
+        "notas",
+        "tandem"
+      ],
+      "links": [],
+      "updatedAt": "2026-12-02T11:27:30Z",
+      "pushedAt": "2024-04-23T07:57:43Z"
+    },
+    {
+      "name": "qrcodejs",
+      "title": "QR Code JS",
+      "description": "Generador de códigos QR instalable como PWA.",
+      "category": "proyectos",
+      "demo": "https://canodelacuadra.github.io/qrcodejs/",
+      "repo": "https://github.com/canodelacuadra/qrcodejs",
+      "language": "HTML",
+      "topics": [
+        "html",
+        "javascript",
+        "pwa",
+        "qr"
+      ],
+      "tech": [
+        "html",
+        "javascript",
+        "pwa",
+        "qr"
+      ],
+      "links": [],
+      "updatedAt": "2026-12-02T11:27:39Z",
+      "pushedAt": "2023-11-12T13:52:06Z"
+    },
+    {
+      "name": "pueblos-cuenca",
+      "title": "Pueblos de Cuenca",
+      "description": "Sitio web sobre los pueblos de la provincia de Cuenca.",
+      "category": "proyectos",
+      "demo": "https://canodelacuadra.github.io/pueblos-cuenca/",
+      "repo": "https://github.com/canodelacuadra/pueblos-cuenca",
+      "language": "HTML",
+      "topics": [
+        "cuenca",
+        "html",
+        "pueblos",
+        "web"
+      ],
+      "tech": [
+        "cuenca",
+        "html",
+        "pueblos",
+        "web"
+      ],
+      "links": [],
+      "updatedAt": "2026-12-02T11:27:53Z",
+      "pushedAt": "2022-01-17T13:33:10Z"
+    },
+    {
+      "name": "relexion-despedida",
+      "title": "Reflexión de despedida",
+      "description": "Actividad web interactiva de reflexión final para el cierre del certificado IFCD0210.",
+      "category": "docencia",
+      "demo": "https://canodelacuadra.github.io/relexion-despedida/",
+      "repo": "https://github.com/canodelacuadra/relexion-despedida",
+      "language": "HTML",
+      "topics": [
+        "actividad",
+        "css",
+        "educacion",
+        "html",
+        "javascript",
+        "ifcd0210"
+      ],
+      "tech": [
+        "actividad",
+        "css",
+        "educacion",
+        "html",
+        "ifcd0210",
+        "javascript"
+      ],
+      "links": [],
+      "updatedAt": "2026-12-02T11:26:26Z",
+      "pushedAt": "2026-11-25T10:56:36Z"
+    },
+    {
+      "name": "mf0493-3-plantilla",
+      "title": "Plantilla MF0493_3",
+      "description": "Plantilla Astro base para la prueba práctica del módulo MF0493_3 (IFCD0210).",
+      "category": "docencia",
+      "demo": "https://canodelacuadra.github.io/mf0493-3-plantilla/",
+      "repo": "https://github.com/canodelacuadra/mf0493-3-plantilla",
+      "language": "Astro",
+      "topics": [
+        "astro",
+        "educacion",
+        "ifcd0210",
+        "plantilla",
+        "mf0493"
+      ],
+      "tech": [
+        "astro",
+        "educacion",
+        "ifcd0210",
+        "mf0493",
+        "plantilla"
+      ],
+      "links": [],
+      "updatedAt": "2026-12-02T11:26:28Z",
+      "pushedAt": "2026-11-24T12:04:18Z"
+    },
+    {
+      "name": "simulacro-astro",
+      "title": "Simulacro Astro",
+      "description": "Simulacro de prueba práctica con Astro para el módulo MF0493_3.",
+      "category": "docencia",
+      "demo": "https://canodelacuadra.github.io/simulacro-astro/",
+      "repo": "https://github.com/canodelacuadra/simulacro-astro",
+      "language": "Astro",
+      "topics": [
+        "astro",
+        "educacion",
+        "ifcd0210",
+        "mf0493",
+        "simulacro"
+      ],
+      "tech": [
+        "astro",
+        "educacion",
+        "ifcd0210",
+        "mf0493",
+        "simulacro"
+      ],
+      "links": [],
+      "updatedAt": "2026-12-02T11:26:30Z",
+      "pushedAt": "2026-11-23T20:41:39Z"
+    },
+    {
+      "name": "repaso-mf0493-3",
+      "title": "Repaso MF0493_3",
+      "description": "Web de repaso del módulo MF0493_3 (Implantación de aplicaciones web) generada con Astro.",
+      "category": "docencia",
+      "demo": "https://canodelacuadra.github.io/repaso-mf0493-3/",
+      "repo": "https://github.com/canodelacuadra/repaso-mf0493-3",
+      "language": "HTML",
+      "topics": [
+        "astro",
+        "educacion",
+        "ifcd0210",
+        "mf0493",
+        "repaso"
+      ],
+      "tech": [
+        "astro",
+        "educacion",
+        "html",
+        "ifcd0210",
+        "mf0493",
+        "repaso"
+      ],
+      "links": [],
+      "updatedAt": "2026-12-02T11:26:32Z",
+      "pushedAt": "2026-11-20T09:34:06Z"
+    },
+    {
+      "name": "aprende-seo",
+      "title": "Aprende SEO",
+      "description": "Actividades y tests de autoevaluación para aprender SEO (IFCD0210).",
+      "category": "docencia",
+      "demo": "https://canodelacuadra.github.io/aprende-seo/",
+      "repo": "https://github.com/canodelacuadra/aprende-seo",
+      "language": "HTML",
+      "topics": [
+        "css",
+        "educacion",
+        "html",
+        "ifcd0210",
+        "seo"
+      ],
+      "tech": [
+        "css",
+        "educacion",
+        "html",
+        "ifcd0210",
+        "seo"
+      ],
+      "links": [],
+      "updatedAt": "2026-12-02T11:26:38Z",
+      "pushedAt": "2026-11-15T09:38:08Z"
+    },
+    {
+      "name": "quizzes-ifcd0210-implantacion",
+      "title": "Quizzes IFCD0210",
+      "description": "Quizzes interactivos de autoevaluación del módulo de implantación de aplicaciones web (IFCD0210).",
+      "category": "docencia",
+      "demo": "https://canodelacuadra.github.io/quizzes-ifcd0210-implantacion/",
+      "repo": "https://github.com/canodelacuadra/quizzes-ifcd0210-implantacion",
+      "language": "HTML",
+      "topics": [
+        "autoevaluacion",
+        "educacion",
+        "ifcd0210",
+        "javascript",
+        "quizzes"
+      ],
+      "tech": [
+        "autoevaluacion",
+        "educacion",
+        "html",
+        "ifcd0210",
+        "javascript",
+        "quizzes"
+      ],
+      "links": [],
+      "updatedAt": "2026-12-02T11:26:40Z",
+      "pushedAt": "2026-11-13T15:31:23Z"
+    },
+    {
+      "name": "quiz-wordpress",
+      "title": "Quiz WordPress",
+      "description": "Quiz interactivo de autoevaluación sobre WordPress.",
+      "category": "docencia",
+      "demo": "https://canodelacuadra.github.io/quiz-wordpress/",
+      "repo": "https://github.com/canodelacuadra/quiz-wordpress",
+      "language": "HTML",
+      "topics": [
+        "autoevaluacion",
+        "educacion",
+        "html",
+        "quiz",
+        "wordpress"
+      ],
+      "tech": [
+        "autoevaluacion",
+        "educacion",
+        "html",
+        "quiz",
+        "wordpress"
+      ],
+      "links": [],
+      "updatedAt": "2026-12-02T11:26:46Z",
+      "pushedAt": "2026-11-09T09:44:23Z"
+    },
+    {
+      "name": "quiz-devops",
+      "title": "Quiz DevOps",
+      "description": "Quiz interactivo de autoevaluación sobre DevOps.",
+      "category": "docencia",
+      "demo": "https://canodelacuadra.github.io/quiz-devops/",
+      "repo": "https://github.com/canodelacuadra/quiz-devops",
+      "language": "HTML",
+      "topics": [
+        "autoevaluacion",
+        "devops",
+        "educacion",
+        "html",
+        "quiz"
+      ],
+      "tech": [
+        "autoevaluacion",
+        "devops",
+        "educacion",
+        "html",
+        "quiz"
+      ],
+      "links": [],
+      "updatedAt": "2026-12-02T11:26:48Z",
+      "pushedAt": "2026-10-29T10:30:01Z"
+    },
+    {
+      "name": "repaso.sql",
+      "title": "Repaso SQL",
+      "description": "Práctica interactiva de consultas SQL que funciona sin conexión en el navegador.",
+      "category": "docencia",
+      "demo": "https://canodelacuadra.github.io/repaso.sql/",
+      "repo": "https://github.com/canodelacuadra/repaso.sql",
+      "language": "HTML",
+      "topics": [
+        "educacion",
+        "html",
+        "javascript",
+        "practica",
+        "sql"
+      ],
+      "tech": [
+        "educacion",
+        "html",
+        "javascript",
+        "practica",
+        "sql"
+      ],
+      "links": [],
+      "updatedAt": "2026-12-02T11:26:54Z",
+      "pushedAt": "2026-09-25T10:49:44Z"
+    },
+    {
+      "name": "ifcd0210",
+      "title": "IFCD0210",
+      "description": "Apuntes y materiales del certificado de profesionalidad IFCD0210 (Desarrollo de Aplicaciones con Tecnologías Web).",
+      "category": "docencia",
+      "demo": "",
+      "repo": "https://github.com/canodelacuadra/ifcd0210",
+      "language": "HTML",
+      "topics": [
+        "apuntes",
+        "desarrollo-web",
+        "educacion",
+        "ifcd0210"
+      ],
+      "tech": [
+        "apuntes",
+        "desarrollo-web",
+        "educacion",
+        "html",
+        "ifcd0210"
+      ],
+      "links": [],
+      "updatedAt": "2026-12-02T11:26:58Z",
+      "pushedAt": "2026-03-22T08:53:05Z"
+    },
+    {
+      "name": "quiz-pwa",
+      "title": "Quiz PWA",
+      "description": "Quiz instalable como PWA para autoevaluación.",
+      "category": "docencia",
+      "demo": "",
+      "repo": "https://github.com/canodelacuadra/quiz-pwa",
+      "language": "",
+      "topics": [
+        "autoevaluacion",
+        "javascript",
+        "pwa",
+        "quiz"
+      ],
+      "tech": [
+        "autoevaluacion",
+        "javascript",
+        "pwa",
+        "quiz"
+      ],
+      "links": [],
+      "updatedAt": "2026-12-02T11:26:59Z",
+      "pushedAt": "2026-02-23T12:02:27Z"
+    },
+    {
+      "name": "puerta-alcala",
+      "title": "Puerta de Alcalá",
+      "description": "Actividad HTML: insertar un mapa de OpenStreetMap con iframe.",
+      "category": "docencia",
+      "demo": "https://canodelacuadra.github.io/puerta-alcala/",
+      "repo": "https://github.com/canodelacuadra/puerta-alcala",
+      "language": "HTML",
+      "topics": [
+        "actividad",
+        "educacion",
+        "html",
+        "iframe",
+        "openstreetmap"
+      ],
+      "tech": [
+        "actividad",
+        "educacion",
+        "html",
+        "iframe",
+        "openstreetmap"
+      ],
+      "links": [],
+      "updatedAt": "2026-12-02T11:27:24Z",
+      "pushedAt": "2025-07-18T11:18:10Z"
+    },
+    {
+      "name": "actividad-formulario-php",
+      "title": "Actividad: formulario PHP",
+      "description": "Actividad: crear un formulario de contacto con PHP y guardar datos en un archivo.",
+      "category": "docencia",
+      "demo": "",
+      "repo": "https://github.com/canodelacuadra/actividad-formulario-php",
+      "language": "PHP",
+      "topics": [
+        "actividad",
+        "educacion",
+        "formulario",
+        "php"
+      ],
+      "tech": [
+        "actividad",
+        "educacion",
+        "formulario",
+        "php"
+      ],
+      "links": [],
+      "updatedAt": "2026-12-02T11:27:43Z",
+      "pushedAt": "2023-09-08T08:00:00Z"
+    },
+    {
+      "name": "actividad-multimedia-interactiva",
+      "title": "Actividad multimedia",
+      "description": "Actividad: crear una página web multimedia interactiva con HTML5.",
+      "category": "docencia",
+      "demo": "",
+      "repo": "https://github.com/canodelacuadra/actividad-multimedia-interactiva",
+      "language": "HTML",
+      "topics": [
+        "actividad",
+        "educacion",
+        "html5",
+        "multimedia"
+      ],
+      "tech": [
+        "actividad",
+        "educacion",
+        "html",
+        "multimedia"
+      ],
+      "links": [],
+      "updatedAt": "2026-12-02T11:27:45Z",
+      "pushedAt": "2023-08-28T08:37:20Z"
+    },
+    {
+      "name": "rubrica_implantacion_aplicaciones_web",
+      "title": "Rúbrica de implantación",
+      "description": "Rúbrica de evaluación para el módulo de implantación de aplicaciones web.",
+      "category": "docencia",
+      "demo": "https://canodelacuadra.github.io/rubrica_implantacion_aplicaciones_web/",
+      "repo": "https://github.com/canodelacuadra/rubrica_implantacion_aplicaciones_web",
+      "language": "JavaScript",
+      "topics": [
+        "educacion",
+        "evaluacion",
+        "ifcd0210",
+        "rubrica"
+      ],
+      "tech": [
+        "educacion",
+        "evaluacion",
+        "ifcd0210",
+        "javascript",
+        "rubrica"
+      ],
+      "links": [],
+      "updatedAt": "2026-12-02T11:27:49Z",
+      "pushedAt": "2023-05-17T09:30:38Z"
+    },
+    {
+      "name": "curso-react",
+      "title": "Curso de React",
+      "description": "Apuntes y ejercicios del curso de React.",
+      "category": "apuntes",
+      "demo": "",
+      "repo": "https://github.com/canodelacuadra/curso-react",
+      "language": "HTML",
+      "topics": [
+        "apuntes",
+        "curso",
+        "javascript",
+        "react"
+      ],
+      "tech": [
+        "apuntes",
+        "curso",
+        "html",
+        "javascript",
+        "react"
+      ],
+      "links": [],
+      "updatedAt": "2026-12-02T11:27:34Z",
+      "pushedAt": "2024-02-08T19:43:53Z"
+    },
+    {
+      "name": "sintaxis-markdown",
+      "title": "Sintaxis Markdown",
+      "description": "Apuntes de sintaxis Markdown.",
+      "category": "apuntes",
+      "demo": "",
+      "repo": "https://github.com/canodelacuadra/sintaxis-markdown",
+      "language": "",
+      "topics": [
+        "apuntes",
+        "documentacion",
+        "markdown"
+      ],
+      "tech": [
+        "apuntes",
+        "documentacion",
+        "markdown"
+      ],
+      "links": [],
+      "updatedAt": "2026-12-02T11:27:36Z",
+      "pushedAt": "2024-02-02T11:20:08Z"
+    },
+    {
+      "name": "cssgrid",
+      "title": "CSS Grid",
+      "description": "Ejemplos y apuntes de CSS Grid.",
+      "category": "apuntes",
+      "demo": "https://canodelacuadra.github.io/cssgrid/",
+      "repo": "https://github.com/canodelacuadra/cssgrid",
+      "language": "HTML",
+      "topics": [
+        "apuntes",
+        "css",
+        "css-grid",
+        "frontend"
+      ],
+      "tech": [
+        "apuntes",
+        "css",
+        "frontend",
+        "html"
+      ],
+      "links": [],
+      "updatedAt": "2026-12-02T11:27:41Z",
+      "pushedAt": "2023-10-23T08:33:03Z"
+    },
+    {
+      "name": "apuntes-git",
+      "title": "Apuntes de Git",
+      "description": "Apuntes y comandos básicos de Git.",
+      "category": "apuntes",
+      "demo": "",
+      "repo": "https://github.com/canodelacuadra/apuntes-git",
+      "language": "",
+      "topics": [
+        "apuntes",
+        "control-de-versiones",
+        "git"
+      ],
+      "tech": [
+        "apuntes",
+        "control-de-versiones",
+        "git"
+      ],
+      "links": [],
+      "updatedAt": "2026-12-02T11:27:51Z",
+      "pushedAt": "2022-03-04T09:46:35Z"
+    },
+    {
+      "name": "lenguaje-html",
+      "title": "Lenguaje HTML",
+      "description": "Apuntes de HTML.",
+      "category": "apuntes",
+      "demo": "https://canodelacuadra.github.io/lenguaje-html/",
+      "repo": "https://github.com/canodelacuadra/lenguaje-html",
+      "language": "",
+      "topics": [
+        "html",
+        "apuntes",
+        "desarrollo-web"
+      ],
+      "tech": [
+        "apuntes",
+        "desarrollo-web",
+        "html"
+      ],
+      "links": [],
+      "updatedAt": "2026-12-02T11:27:55Z",
+      "pushedAt": "2021-11-27T10:48:45Z"
+    },
+    {
+      "name": "lenguaje-css",
+      "title": "Lenguaje CSS",
+      "description": "Apuntes de CSS.",
+      "category": "apuntes",
+      "demo": "https://canodelacuadra.github.io/lenguaje-css/",
+      "repo": "https://github.com/canodelacuadra/lenguaje-css",
+      "language": "",
+      "topics": [
+        "css",
+        "apuntes",
+        "desarrollo-web"
+      ],
+      "tech": [
+        "apuntes",
+        "css",
+        "desarrollo-web"
+      ],
+      "links": [],
+      "updatedAt": "2026-12-02T11:27:57Z",
+      "pushedAt": "2021-11-26T17:39:26Z"
+    },
+    {
+      "name": "exelearning",
+      "title": "Apuntes con eXeLearning",
+      "description": "Apuntes generales de HTML y HTTP creados con eXeLearning.",
+      "category": "apuntes",
+      "demo": "https://canodelacuadra.github.io/exelearning/",
+      "repo": "https://github.com/canodelacuadra/exelearning",
+      "language": "JavaScript",
+      "topics": [
+        "apuntes",
+        "ssg",
+        "exelearning",
+        "html",
+        "http"
+      ],
+      "tech": [
+        "apuntes",
+        "exelearning",
+        "html",
+        "http",
+        "javascript",
+        "ssg"
+      ],
+      "links": [],
+      "updatedAt": "2026-12-02T11:27:59Z",
+      "pushedAt": "2020-10-25T11:40:14Z"
+    },
+    {
+      "name": "codigos-sql",
+      "title": "Códigos SQL",
+      "description": "Colección de códigos y ejemplos SQL.",
+      "category": "apuntes",
+      "demo": "",
+      "repo": "https://github.com/canodelacuadra/codigos-sql",
+      "language": "",
+      "topics": [
+        "sql",
+        "mysql",
+        "apuntes",
+        "bases-de-datos"
+      ],
+      "tech": [
+        "apuntes",
+        "bases-de-datos",
+        "mysql",
+        "sql"
+      ],
+      "links": [],
+      "updatedAt": "2026-12-02T11:28:01Z",
+      "pushedAt": "2020-09-20T10:10:29Z"
+    },
+    {
+      "name": "juego-divertido",
+      "title": "Juego divertido",
+      "description": "Juego web divertido creado con Phaser y Vite.",
+      "category": "juegos",
+      "demo": "https://iridescent-phoenix-75f213.netlify.app/",
+      "repo": "https://github.com/canodelacuadra/juego-divertido",
+      "language": "JavaScript",
+      "topics": [
+        "gamedev",
+        "javascript",
+        "juego",
+        "phaser",
+        "vite"
+      ],
+      "tech": [
+        "gamedev",
+        "javascript",
+        "juego",
+        "phaser",
+        "vite"
+      ],
+      "links": [],
+      "updatedAt": "2026-12-02T11:27:09Z",
+      "pushedAt": "2025-12-03T11:05:50Z"
+    },
+    {
+      "name": "juego-memoria-localstorage",
+      "title": "Juego de memoria",
+      "description": "Juego de memoria que guarda la puntuación con localStorage.",
+      "category": "juegos",
+      "demo": "https://canodelacuadra.github.io/juego-memoria-localstorage/",
+      "repo": "https://github.com/canodelacuadra/juego-memoria-localstorage",
+      "language": "HTML",
+      "topics": [
+        "javascript",
+        "juego",
+        "localstorage",
+        "memoria"
+      ],
+      "tech": [
+        "html",
+        "javascript",
+        "juego",
+        "localstorage",
+        "memoria"
+      ],
+      "links": [],
+      "updatedAt": "2026-12-02T11:27:32Z",
+      "pushedAt": "2024-04-07T14:43:39Z"
+    },
+    {
+      "name": "blackjack",
+      "title": "Blackjack",
+      "description": "Pequeño juego de blackjack en JavaScript.",
+      "category": "juegos",
+      "demo": "https://canodelacuadra.github.io/blackjack/",
+      "repo": "https://github.com/canodelacuadra/blackjack",
+      "language": "JavaScript",
+      "topics": [
+        "blackjack",
+        "cartas",
+        "javascript",
+        "juego"
+      ],
+      "tech": [
+        "blackjack",
+        "cartas",
+        "javascript",
+        "juego"
+      ],
+      "links": [],
+      "updatedAt": "2026-12-02T11:27:47Z",
+      "pushedAt": "2023-08-05T07:38:34Z"
+    },
+    {
+      "name": "juegos-javascript",
+      "title": "Juegos JavaScript",
+      "description": "Colección de juegos hechos con JavaScript.",
+      "category": "juegos",
+      "demo": "https://canodelacuadra.github.io/juegos-javascript/",
+      "repo": "https://github.com/canodelacuadra/juegos-javascript",
+      "language": "JavaScript",
+      "topics": [
+        "gamedev",
+        "javascript",
+        "juegos"
+      ],
+      "tech": [
+        "gamedev",
+        "javascript",
+        "juegos"
+      ],
+      "links": [],
+      "updatedAt": "2026-12-02T11:28:03Z",
+      "pushedAt": "2020-07-24T11:22:28Z"
+    },
+    {
+      "name": "paresynones",
+      "title": "Pares y nones",
+      "description": "Pequeño juego de pares y nones con interfaz en JavaScript.",
+      "category": "juegos",
+      "demo": "https://canodelacuadra.github.io/paresynones/",
+      "repo": "https://github.com/canodelacuadra/paresynones",
+      "language": "JavaScript",
+      "topics": [
+        "javascript",
+        "juego",
+        "pares-y-nones"
+      ],
+      "tech": [
+        "javascript",
+        "juego",
+        "pares-y-nones"
+      ],
+      "links": [],
+      "updatedAt": "2026-12-02T11:28:05Z",
+      "pushedAt": "2019-02-13T21:20:50Z"
+    },
+    {
+      "name": "naipes",
+      "title": "Naipes",
+      "description": "Juegos de naipes hechos con JavaScript.",
+      "category": "juegos",
+      "demo": "https://canodelacuadra.github.io/naipes/",
+      "repo": "https://github.com/canodelacuadra/naipes",
+      "language": "JavaScript",
+      "topics": [
+        "js",
+        "dom",
+        "cartas",
+        "javascript",
+        "juegos",
+        "naipes"
+      ],
+      "tech": [
+        "cartas",
+        "dom",
+        "javascript",
+        "js",
+        "juegos",
+        "naipes"
+      ],
+      "links": [],
+      "updatedAt": "2026-12-02T11:28:07Z",
+      "pushedAt": "2017-03-16T12:30:22Z"
+    },
+    {
+      "name": "introduccion-ar-js",
+      "title": "Introducción a AR.js",
+      "description": "Introducción a la realidad aumentada con JavaScript.",
+      "category": "demos",
+      "demo": "https://canodelacuadra.github.io/introduccion-ar-js/",
+      "repo": "https://github.com/canodelacuadra/introduccion-ar-js",
+      "language": "HTML",
+      "topics": [
+        "ar",
+        "javascript",
+        "realidad-aumentada",
+        "web"
+      ],
+      "tech": [
+        "ar",
+        "html",
+        "javascript",
+        "web"
+      ],
+      "links": [],
+      "updatedAt": "2026-12-02T11:27:11Z",
+      "pushedAt": "2025-11-10T12:03:47Z"
+    },
+    {
+      "name": "galeria3d",
+      "title": "Galería 3D",
+      "description": "Galería 3D interactiva para navegador.",
+      "category": "demos",
+      "demo": "https://canodelacuadra.github.io/galeria3d/",
+      "repo": "https://github.com/canodelacuadra/galeria3d",
+      "language": "HTML",
+      "topics": [
+        "3d",
+        "galeria",
+        "javascript",
+        "webgl"
+      ],
+      "tech": [
+        "3d",
+        "galeria",
+        "html",
+        "javascript"
+      ],
+      "links": [],
+      "updatedAt": "2026-12-02T11:27:13Z",
+      "pushedAt": "2025-10-31T12:29:30Z"
+    },
+    {
+      "name": "video-interactivo",
+      "title": "Vídeo interactivo",
+      "description": "Demo de vídeo interactivo en HTML5.",
+      "category": "demos",
+      "demo": "https://canodelacuadra.github.io/video-interactivo/",
+      "repo": "https://github.com/canodelacuadra/video-interactivo",
+      "language": "HTML",
+      "topics": [
+        "html5",
+        "interactivo",
+        "video",
+        "web"
+      ],
+      "tech": [
+        "html",
+        "interactivo",
+        "video",
+        "web"
+      ],
+      "links": [],
+      "updatedAt": "2026-12-02T11:27:16Z",
+      "pushedAt": "2025-09-23T16:47:21Z"
+    },
+    {
+      "name": "apiaudio",
+      "title": "API Audio",
+      "description": "Demo de la API de audio del navegador con JavaScript.",
+      "category": "demos",
+      "demo": "https://canodelacuadra.github.io/apiaudio/",
+      "repo": "https://github.com/canodelacuadra/apiaudio",
+      "language": "JavaScript",
+      "topics": [
+        "api",
+        "demo",
+        "javascript",
+        "web-audio"
+      ],
+      "tech": [
+        "api-rest",
+        "demo",
+        "javascript",
+        "web-audio"
+      ],
+      "links": [],
+      "updatedAt": "2026-12-02T11:27:19Z",
+      "pushedAt": "2025-09-22T15:33:36Z"
+    },
+    {
+      "name": "svg-interactivo",
+      "title": "SVG interactivo",
+      "description": "Demo de SVG interactivo con animaciones y JavaScript.",
+      "category": "demos",
+      "demo": "https://canodelacuadra.github.io/svg-interactivo/",
+      "repo": "https://github.com/canodelacuadra/svg-interactivo",
+      "language": "HTML",
+      "topics": [
+        "animacion",
+        "javascript",
+        "svg",
+        "web"
+      ],
+      "tech": [
+        "animacion",
+        "html",
+        "javascript",
+        "svg",
+        "web"
+      ],
+      "links": [],
+      "updatedAt": "2026-12-02T11:27:20Z",
+      "pushedAt": "2025-09-08T06:53:50Z"
+    },
+    {
+      "name": "prestentacion-multimedia-revealjs",
+      "title": "Presentación multimedia",
+      "description": "Presentación multimedia creada con Reveal.js.",
+      "category": "demos",
+      "demo": "https://canodelacuadra.github.io/prestentacion-multimedia-revealjs/",
+      "repo": "https://github.com/canodelacuadra/prestentacion-multimedia-revealjs",
+      "language": "HTML",
+      "topics": [
+        "html",
+        "multimedia",
+        "presentacion",
+        "revealjs"
+      ],
+      "tech": [
+        "html",
+        "multimedia",
+        "presentacion",
+        "revealjs"
+      ],
+      "links": [],
+      "updatedAt": "2026-12-02T11:27:22Z",
+      "pushedAt": "2025-08-18T10:35:48Z"
+    },
+    {
+      "name": "mapaleafleftgpx",
+      "title": "Mapa Leaflet GPX",
+      "description": "Visualización de rutas GPX sobre mapas Leaflet.",
+      "category": "demos",
+      "demo": "https://canodelacuadra.github.io/mapaleafleftgpx/",
+      "repo": "https://github.com/canodelacuadra/mapaleafleftgpx",
+      "language": "JavaScript",
+      "topics": [
+        "gpx",
+        "javascript",
+        "leaflet",
+        "mapas"
+      ],
+      "tech": [
+        "gpx",
+        "javascript",
+        "leaflet",
+        "mapas"
+      ],
+      "links": [],
+      "updatedAt": "2026-12-02T11:27:38Z",
+      "pushedAt": "2023-11-29T15:19:27Z"
+    }
+  ]
+}

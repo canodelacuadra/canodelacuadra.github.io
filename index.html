@@ -3,8 +3,29 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <meta name="description" content="Portfolio de canodelacuadra, desarrollador frontend junior. Proyectos, habilidades y contacto." />
-  <title>canodelacuadra · Portfolio</title>
+
+  <title>José Antonio Cano · Desarrollador web y formador</title>
+  <meta
+    name="description"
+    content="Portfolio de José Antonio Cano de la Cuadra: desarrollo web, docencia y más de 50 proyectos y materiales publicados."
+  />
+  <meta name="author" content="José Antonio Cano de la Cuadra" />
+  <meta name="theme-color" content="#0f172a" />
+  <link rel="canonical" href="https://canodelacuadra.github.io/" />
+  <link rel="icon" href="favicon.svg" type="image/svg+xml" />
+
+  <meta property="og:type" content="website" />
+  <meta property="og:locale" content="es_ES" />
+  <meta property="og:site_name" content="José Antonio Cano" />
+  <meta property="og:title" content="José Antonio Cano · Desarrollador web y formador" />
+  <meta
+    property="og:description"
+    content="Desarrollo web, docencia y más de 50 proyectos y materiales publicados."
+  />
+  <meta property="og:url" content="https://canodelacuadra.github.io/" />
+  <meta property="og:image" content="https://canodelacuadra.github.io/assets/jose-cano.jpg" />
+  <meta name="twitter:card" content="summary" />
+
   <link rel="stylesheet" href="styles.css" />
 </head>
 <body>
@@ -20,7 +41,7 @@
         <li><a href="#inicio">Inicio</a></li>
         <li><a href="#sobre-mi">Sobre mí</a></li>
         <li><a href="#proyectos">Proyectos</a></li>
-        <li><a href="#formacion">Formación</a></li>
+        <li><a href="#trayectoria">Trayectoria</a></li>
         <li><a href="#contacto">Contacto</a></li>
       </ul>
 
@@ -42,53 +63,72 @@
     <section id="inicio" class="hero">
       <div class="container">
         <div class="hero__top">
-          <img class="hero__photo" src="assets/images.jpg"
-               alt="Foto de canodelacuadra" width="180" height="180" />
+          <img class="hero__photo" src="assets/jose-cano.jpg"
+               alt="Foto de José Antonio Cano de la Cuadra"
+               width="180" height="180" />
+
           <div class="hero__intro">
-            <p class="hero__badge">🟢 Disponible para trabajar</p>
-            <h1 class="hero__title">Hola, soy <span class="accent">canodelacuadra</span> 👋</h1>
-            <p class="hero__role">Web Developer · Madrid, España</p>
+            <p class="hero__badge">🟢 Disponible para proyectos y formación</p>
+            <h1 class="hero__title">
+              Soy <span class="accent">José Antonio Cano</span>
+            </h1>
+            <p class="hero__role">Desarrollador web · Formador para el empleo</p>
             <p class="hero__subtitle">
-              Construyo webs accesibles y rápidas con HTML, CSS y JavaScript,
-              y busco mi primera oportunidad en el sector.
+              Diseño webs accesibles y rápidas, y enseño a hacerlas. Más de diez
+              años formando en desarrollo web y freelance desde 2007.
             </p>
             <div class="hero__buttons">
               <a href="#proyectos" class="btn btn--primary">Ver proyectos</a>
-              <a href="#" class="btn btn--ghost" download>Descargar CV</a>
+              <a href="https://canodelacuadra.github.io/curriculum/"
+                 class="btn btn--ghost" target="_blank" rel="noopener">Ver CV ↗</a>
+              <a href="#contacto" class="btn btn--ghost">Contacto</a>
             </div>
           </div>
         </div>
 
         <!-- Nube de tags 3D con mis habilidades -->
         <p class="hero__hint">
-          🤏 Arrastra la esfera para girarla · Pulsa una etiqueta para ver
-          dónde la uso
+          🤏 Arrastra la esfera para girarla · Pulsa una etiqueta para filtrar el catálogo
         </p>
 
         <!-- El JavaScript posiciona y anima estas etiquetas en 3D -->
         <div id="tag-cloud" class="tag-cloud">
+          <!-- Lenguajes -->
           <button class="tag-cloud__tag" type="button" data-tech="html" data-group="lenguajes" data-weight="1.1">HTML</button>
           <button class="tag-cloud__tag" type="button" data-tech="css" data-group="lenguajes" data-weight="1.1">CSS</button>
-          <button class="tag-cloud__tag" type="button" data-tech="javascript" data-group="lenguajes" data-weight="1.25">JavaScript</button>
-          <button class="tag-cloud__tag" type="button" data-tech="node" data-group="lenguajes" data-weight="1.1">Node.js</button>
-          <button class="tag-cloud__tag" type="button" data-tech="mysql" data-group="lenguajes" data-weight="1">MySQL</button>
+          <button class="tag-cloud__tag" type="button" data-tech="javascript" data-group="lenguajes" data-weight="1.35">JavaScript</button>
+          <button class="tag-cloud__tag" type="button" data-tech="php" data-group="lenguajes" data-weight="1.05">PHP</button>
+          <button class="tag-cloud__tag" type="button" data-tech="sql" data-group="lenguajes" data-weight="1">SQL</button>
+
+          <!-- Frameworks y librerías -->
+          <button class="tag-cloud__tag" type="button" data-tech="react" data-group="frameworks" data-weight="1.15">React</button>
+          <button class="tag-cloud__tag" type="button" data-tech="astro" data-group="frameworks" data-weight="1.15">Astro</button>
+          <button class="tag-cloud__tag" type="button" data-tech="nodejs" data-group="frameworks" data-weight="1.05">Node.js</button>
+          <button class="tag-cloud__tag" type="button" data-tech="express" data-group="frameworks" data-weight="0.95">Express</button>
+          <button class="tag-cloud__tag" type="button" data-tech="vite" data-group="frameworks" data-weight="0.9">Vite</button>
+          <button class="tag-cloud__tag" type="button" data-tech="phaser" data-group="frameworks" data-weight="0.9">Phaser</button>
+          <button class="tag-cloud__tag" type="button" data-tech="leaflet" data-group="frameworks" data-weight="0.9">Leaflet</button>
+
+          <!-- Herramientas -->
           <button class="tag-cloud__tag" type="button" data-tech="git" data-group="herramientas" data-weight="0.95">Git</button>
-          <button class="tag-cloud__tag" type="button" data-tech="github" data-group="herramientas" data-weight="0.95">GitHub</button>
-          <button class="tag-cloud__tag" type="button" data-tech="vscode" data-group="herramientas" data-weight="0.9">VS Code</button>
-          <button class="tag-cloud__tag" type="button" data-tech="opencode" data-group="herramientas" data-weight="0.9">Opencode</button>
-          <button class="tag-cloud__tag" type="button" data-tech="wordpress" data-group="cms" data-weight="1">WordPress</button>
-          <button class="tag-cloud__tag" type="button" data-tech="trabajo-en-equipo" data-group="blandas" data-weight="0.85">Trabajo en equipo</button>
-          <button class="tag-cloud__tag" type="button" data-tech="comunicacion" data-group="blandas" data-weight="0.85">Comunicación</button>
-          <button class="tag-cloud__tag" type="button" data-tech="chistes" data-group="blandas" data-weight="0.85">Cuento chistes</button>
-          <button class="tag-cloud__tag" type="button" data-tech="react" data-group="aprendizaje" data-weight="0.95">React</button>
+          <button class="tag-cloud__tag" type="button" data-tech="github-actions" data-group="herramientas" data-weight="0.95">GitHub Actions</button>
+          <button class="tag-cloud__tag" type="button" data-tech="wordpress" data-group="herramientas" data-weight="1">WordPress</button>
+          <button class="tag-cloud__tag" type="button" data-tech="mysql" data-group="herramientas" data-weight="1">MySQL</button>
+          <button class="tag-cloud__tag" type="button" data-tech="pwa" data-group="herramientas" data-weight="0.9">PWA</button>
+          <button class="tag-cloud__tag" type="button" data-tech="web-audio" data-group="herramientas" data-weight="0.85">Web Audio</button>
+          <button class="tag-cloud__tag" type="button" data-tech="svg" data-group="herramientas" data-weight="0.85">SVG</button>
+
+          <!-- Docencia -->
+          <button class="tag-cloud__tag" type="button" data-tech="ifcd0210" data-group="docencia" data-weight="1.1">IFCD0210</button>
+          <button class="tag-cloud__tag" type="button" data-tech="seo" data-group="docencia" data-weight="0.9">SEO</button>
+          <button class="tag-cloud__tag" type="button" data-tech="markdown" data-group="docencia" data-weight="0.85">Markdown</button>
         </div>
 
         <ul class="tag-legend" aria-label="Categorías de habilidades">
           <li><span class="dot" data-group="lenguajes"></span>Lenguajes</li>
+          <li><span class="dot" data-group="frameworks"></span>Frameworks</li>
           <li><span class="dot" data-group="herramientas"></span>Herramientas</li>
-          <li><span class="dot" data-group="cms"></span>CMS</li>
-          <li><span class="dot" data-group="blandas"></span>Blandas</li>
-          <li><span class="dot" data-group="aprendizaje"></span>En aprendizaje</li>
+          <li><span class="dot" data-group="docencia"></span>Docencia</li>
         </ul>
       </div>
     </section>
@@ -97,19 +137,44 @@
     <section id="sobre-mi" class="section">
       <div class="container">
         <h2 class="section__title">Sobre mí</h2>
-        <p>
-          Soy canodelacuadra, estudiante de desarrollo web en Madrid. Me engancha
-          transformar un diseño en una página que funciona bien en cualquier
-          pantalla.
-        </p>
-        <p>
-          Mis herramientas favoritas son HTML, CSS y JavaScript puro: me gusta
-          entender lo que pasa por debajo antes de usar librerías.
-        </p>
-        <p>
-          Fuera del código: café, senderismo y videojuegos indie. Si un bug me
-          tiene atascado, salgo a andar y la solución aparece sola. 🙂
-        </p>
+
+        <div class="about">
+          <div class="about__text">
+            <p>
+              Llevo desde 2007 desarrollando webs para clientes y desde 2013
+              formando a otras personas en desarrollo web. He impartido
+              certificados de profesionalidad (IFCD0210), DAW y cursos MERN en
+              centros como Patrimonio Nacional, Grupo Aspasia-Adalid o Grupo
+              CDM.
+            </p>
+            <p>
+              Trabajo sobre todo con HTML, CSS y JavaScript, y me muevo con
+              soltura en PHP, SQL, React, Node.js y Astro. Me gusta entender lo
+              que pasa por debajo: webs ligeras, accesibles y sin dependencias
+              innecesarias.
+            </p>
+            <p>
+              Vengo del mundo audiovisual y del diseño gráfico, y eso se nota:
+              cuido la tipografía, el ritmo y los detalles. Fuera del código,
+              senderismo, café y vídeo.
+            </p>
+          </div>
+
+          <dl class="about__stats">
+            <div>
+              <dt>Docencia</dt>
+              <dd>+10 años</dd>
+            </div>
+            <div>
+              <dt>Freelance</dt>
+              <dd>2007</dd>
+            </div>
+            <div>
+              <dt>Publicados</dt>
+              <dd>+50</dd>
+            </div>
+          </dl>
+        </div>
       </div>
     </section>
 
@@ -118,122 +183,167 @@
       <div class="container">
         <h2 class="section__title">Proyectos</h2>
         <p class="section__intro">
-          Tres proyectos en los que más he aprendido (y mejor documentados).
+          Una selección de lo que mejor representa cómo trabajo. Debajo está el
+          catálogo completo con todo lo publicado.
         </p>
 
-        <!-- Mensaje de estado al pulsar una etiqueta de la nube -->
-        <p id="tag-status" class="tag-status" role="status" aria-live="polite"></p>
+        <h3 class="catalog__subtitle">Destacados</h3>
+        <div id="featured" class="projects projects--featured"></div>
 
-        <div class="projects">
-          <article class="card" data-tech="html css javascript">
-            <div class="card__thumb card__thumb--galeria" aria-hidden="true">🖼️</div>
-            <div class="card__body">
-              <h3>Galería de Arte</h3>
-              <p>
-                Web para una exposición ficticia: galería de obras con filtros
-                por técnica y sala, y visor ampliado al hacer clic en cada pieza.
-              </p>
-              <ul class="tags">
-                <li>HTML</li>
-                <li>CSS</li>
-                <li>JavaScript</li>
-              </ul>
-              <div class="card__links">
-                <a href="#" class="btn btn--small btn--primary">Ver demo</a>
-                <a href="#" class="btn btn--small btn--ghost">Código</a>
-              </div>
-            </div>
-          </article>
+        <div class="catalog">
+          <h3 class="catalog__subtitle" id="catalogo">Catálogo completo</h3>
 
-          <article class="card" data-tech="javascript node mysql">
-            <div class="card__thumb card__thumb--peliculas" aria-hidden="true">🎬</div>
-            <div class="card__body">
-              <h3>API REST de películas</h3>
-              <p>
-                API con Node.js y MySQL para gestionar un catálogo de películas:
-                CRUD, búsqueda y valoraciones, con una pequeña interfaz de pruebas.
-              </p>
-              <ul class="tags">
-                <li>Node.js</li>
-                <li>MySQL</li>
-                <li>JavaScript</li>
-              </ul>
-              <div class="card__links">
-                <a href="#" class="btn btn--small btn--primary">Ver demo</a>
-                <a href="#" class="btn btn--small btn--ghost">Código</a>
-              </div>
+          <div class="catalog__controls">
+            <div class="catalog__search">
+              <label class="visually-hidden" for="catalog-search">Buscar proyectos</label>
+              <input
+                id="catalog-search"
+                type="search"
+                placeholder="Buscar por nombre, tecnología o descripción…"
+                autocomplete="off"
+              />
             </div>
-          </article>
 
-          <article class="card" data-tech="html css javascript mysql">
-            <div class="card__thumb card__thumb--deportes" aria-hidden="true">🏟️</div>
-            <div class="card__body">
-              <h3>Gestor de espacios deportivos</h3>
-              <p>
-                Aplicación para reservar pistas y gestionar horarios de
-                instalaciones deportivas, validando la disponibilidad en el
-                servidor.
-              </p>
-              <ul class="tags">
-                <li>HTML</li>
-                <li>CSS</li>
-                <li>JavaScript</li>
-                <li>MySQL</li>
-              </ul>
-              <div class="card__links">
-                <a href="#" class="btn btn--small btn--primary">Ver demo</a>
-                <a href="#" class="btn btn--small btn--ghost">Código</a>
-              </div>
-            </div>
-          </article>
+            <div id="catalog-categories" class="chips" role="group" aria-label="Filtrar por categoría"></div>
+
+            <label class="visually-hidden" for="catalog-language">Filtrar por lenguaje</label>
+            <select id="catalog-language" class="catalog__select">
+              <option value="">Todos los lenguajes</option>
+            </select>
+
+            <button id="catalog-reset" class="btn btn--ghost btn--small" type="button">
+              Limpiar filtros
+            </button>
+          </div>
+
+          <p id="catalog-status" class="catalog__status" role="status" aria-live="polite"></p>
+          <div id="catalog" class="projects"></div>
+          <p id="catalog-empty" class="catalog__empty" hidden>
+            No hay proyectos que coincidan con esos filtros.
+          </p>
+
+          <noscript>
+            <p class="catalog__empty">
+              Activa JavaScript para ver el catálogo completo, o consulta todos
+              los repositorios en
+              <a href="https://github.com/canodelacuadra?tab=repositories">GitHub</a>.
+            </p>
+          </noscript>
         </div>
       </div>
     </section>
 
-    <!-- FORMACIÓN Y EXPERIENCIA -->
-    <section id="formacion" class="section section--alt">
+    <!-- TRAYECTORIA -->
+    <section id="trayectoria" class="section">
       <div class="container">
-        <h2 class="section__title">Formación y experiencia</h2>
-        <ul class="timeline">
-          <li>
-            <h3>CFGS Desarrollo de Aplicaciones Multiplataforma</h3>
-            <p class="muted">IES El Ejemplo · 2022 – 2024</p>
-            <p>Proyecto final: una web de gestión de tareas en equipo.</p>
-          </li>
-          <li>
-            <h3>Certificación JavaScript Algorithms and Data Structures</h3>
-            <p class="muted">freeCodeCamp · 2024</p>
-          </li>
-          <li>
-            <h3>Prácticas de frontend</h3>
-            <p class="muted">Tech Ejemplo S.L. · 3 meses</p>
-            <p>Maqueté componentes responsive a partir de prototipos de diseño.</p>
-          </li>
-        </ul>
+        <h2 class="section__title">Trayectoria</h2>
+
+        <div class="trayectoria">
+          <div>
+            <h3 class="trayectoria__head">Experiencia</h3>
+            <ul class="timeline">
+              <li>
+                <h4>Formador ocupacional</h4>
+                <p class="muted">Grupo CDM-Alcorcón y Grupo Aspasia-Adalid · 2025</p>
+                <p>DAW, MERN y multimedia interactiva, presencial y en aula virtual.</p>
+              </li>
+              <li>
+                <h4>Técnico especialista docente</h4>
+                <p class="muted">Patrimonio Nacional · 2024</p>
+                <p>Desarrollo avanzado web con React y Figma, y DAW.</p>
+              </li>
+              <li>
+                <h4>Desarrollo web freelance</h4>
+                <p class="muted">Clientes particulares y empresas · 2007 – actualidad</p>
+                <p>Webs estáticas y dinámicas: WordPress, PrestaShop, Moodle y desarrollo a medida.</p>
+              </li>
+              <li>
+                <h4>Responsable web</h4>
+                <p class="muted">Ayuntamiento de La Puebla de Montalbán · 2007 – 2016</p>
+                <p>Creación y mantenimiento de las webs municipales y sus contenidos en redes.</p>
+              </li>
+              <li>
+                <h4>Diseño gráfico y realización audiovisual</h4>
+                <p class="muted">Tecnigraf, Symaga, El Mundo TV, RTVV · 1998 – 2014</p>
+                <p>Artes finales, diseño para imprenta y web, y realización de vídeo.</p>
+              </li>
+            </ul>
+          </div>
+
+          <div>
+            <h3 class="trayectoria__head">Formación</h3>
+            <ul class="timeline">
+              <li>
+                <h4>Licenciatura en Ciencias de la Información</h4>
+                <p class="muted">Universidad Complutense de Madrid · 1984 – 1989</p>
+                <p>Especialidad Audiovisual.</p>
+              </li>
+              <li>
+                <h4>Certificado de Formador Ocupacional</h4>
+                <p class="muted">Fedeto · 2010</p>
+                <p>380 horas.</p>
+              </li>
+              <li>
+                <h4>Contenidos formativos para teleformación</h4>
+                <p class="muted">Forem CLM · 2019</p>
+                <p>60 horas de e-learning.</p>
+              </li>
+              <li>
+                <h4>Personal asesor y evaluador Acredita</h4>
+                <p class="muted">CRN Vinos y Aceites de Ciudad Real · 2022</p>
+                <p>40 horas.</p>
+              </li>
+              <li>
+                <h4>Inglés básico</h4>
+                <p class="muted">Academia Santa Clara · 2024</p>
+                <p>120 horas.</p>
+              </li>
+            </ul>
+          </div>
+        </div>
       </div>
     </section>
 
     <!-- CONTACTO -->
-    <section id="contacto" class="section contact">
+    <section id="contacto" class="section section--alt contact">
       <div class="container">
         <h2 class="section__title">Contacto</h2>
         <p>
-          ¿Quieres hablar de una oportunidad, un proyecto o simplemente de
-          café? Escríbeme:
+          ¿Hablamos de un proyecto, de formación o de una colaboración?
+          Escríbeme y te contesto lo antes posible.
         </p>
-        <a href="mailto:hola@ejemplo.com" class="btn btn--primary">hola@ejemplo.com</a>
+        <a href="mailto:canodelacuadra@gmail.com" class="btn btn--primary">
+          canodelacuadra@gmail.com
+        </a>
         <ul class="social">
-          <li><a href="https://github.com/canodelacuadra" target="_blank" rel="noopener">GitHub ↗</a></li>
-          <li><a href="#" target="_blank" rel="noopener">LinkedIn ↗</a></li>
+          <li>
+            <a href="https://github.com/canodelacuadra" target="_blank" rel="noopener">
+              GitHub ↗
+            </a>
+          </li>
+          <li>
+            <a href="https://www.linkedin.com/in/canodelacuadra" target="_blank" rel="noopener">
+              LinkedIn ↗
+            </a>
+          </li>
+          <li>
+            <a href="https://canodelacuadra.github.io/curriculum/" target="_blank" rel="noopener">
+              CV ↗
+            </a>
+          </li>
         </ul>
+        <p class="muted contact__place">📍 La Puebla de Montalbán, Toledo</p>
       </div>
     </section>
   </main>
 
   <footer class="footer">
     <div class="container footer__inner">
-      <p>© <span id="year"></span> canodelacuadra · Hecho con HTML, CSS y JavaScript</p>
-      <p class="footer__note">Sitio de prueba: los datos son de ejemplo.</p>
+      <p>© <span id="year"></span> José Antonio Cano de la Cuadra</p>
+      <p class="footer__note">
+        Hecho con HTML, CSS y JavaScript ·
+        <a href="https://github.com/canodelacuadra/canodelacuadra.github.io">código en GitHub</a>
+      </p>
     </div>
   </footer>
 

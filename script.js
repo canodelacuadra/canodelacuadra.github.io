@@ -3,7 +3,8 @@
    1) Botón de tema claro / oscuro (con memoria)
    2) Menú hamburguesa en móvil
    3) Año actual del pie
-   4) Nube de tags en esfera 3D (habilidades)
+   4) Catálogo de proyectos (data/projects.json)
+   5) Nube de tags en esfera 3D conectada al catálogo
    ============================================================ */
 
 /* ---------- 1) Tema claro / oscuro ---------- */
@@ -66,16 +67,287 @@ menu.querySelectorAll('a').forEach((enlace) => {
 /* ---------- 3) Año del pie ---------- */
 document.getElementById('year').textContent = new Date().getFullYear();
 
-/* ---------- 4) Nube de tags en esfera 3D ----------
+/* ---------- 4) Catálogo de proyectos ---------- */
+
+const featuredGrid = document.getElementById('featured');
+const catalogGrid = document.getElementById('catalog');
+const catalogStatus = document.getElementById('catalog-status');
+const catalogEmpty = document.getElementById('catalog-empty');
+const searchInput = document.getElementById('catalog-search');
+const languageSelect = document.getElementById('catalog-language');
+const categoriesBox = document.getElementById('catalog-categories');
+const resetButton = document.getElementById('catalog-reset');
+const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+const estado = {
+  proyectos: [],
+  categorias: [],
+  categoria: 'todas',
+  lenguaje: '',
+  texto: '',
+  tech: '',
+};
+
+const categoriaPorId = new Map();
+
+// Quita acentos para que "peliculas" encuentre "Películas".
+function normaliza(texto) {
+  return String(texto)
+    .toLowerCase()
+    .normalize('NFD')
+    .replace(/[\u0300-\u036f]/g, '');
+}
+
+// Escapa texto antes de inyectarlo como HTML.
+function escapa(texto) {
+  return String(texto).replace(/[&<>"']/g, (c) => ({
+    '&': '&amp;',
+    '<': '&lt;',
+    '>': '&gt;',
+    '"': '&quot;',
+    "'": '&#39;',
+  }[c]));
+}
+
+// Los topics se muestran en legible: "desarrollo-web" → "desarrollo web".
+function legibleTopic(topic) {
+  return String(topic).replace(/-/g, ' ');
+}
+
+// Degradado distinto para cada tarjeta, derivado del nombre del repo.
+function tonos(nombre) {
+  let hash = 0;
+  for (let i = 0; i < nombre.length; i++) {
+    hash = (hash * 31 + nombre.charCodeAt(i)) >>> 0;
+  }
+  const h1 = hash % 360;
+  const h2 = (h1 + 35 + (hash % 90)) % 360;
+  return [h1, h2];
+}
+
+function tarjeta(proyecto, destacada = false) {
+  const categoria = categoriaPorId.get(proyecto.category) || {};
+  const [h1, h2] = tonos(proyecto.name);
+
+  const topics = proyecto.topics
+    .slice(0, destacada ? 4 : 3)
+    .map((t) => `<li>${escapa(legibleTopic(t))}</li>`)
+    .join('');
+
+  const demo = proyecto.demo
+    ? `<a class="btn btn--small btn--primary" href="${escapa(proyecto.demo)}"
+          target="_blank" rel="noopener">Demo ↗</a>`
+    : '<span class="card__nodemo">Sin demo</span>';
+
+  const enlacesExtra = proyecto.links
+    .map((enlace) => `<a class="btn btn--small btn--ghost" href="${escapa(enlace.url)}"
+        target="_blank" rel="noopener">${escapa(enlace.label)} ↗</a>`)
+    .join('');
+
+  const lenguaje = proyecto.language
+    ? `<span class="card__lang">${escapa(proyecto.language)}</span>`
+    : '';
+
+  return `
+    <article class="card">
+      <div class="card__thumb" style="--hue1:${h1};--hue2:${h2}" aria-hidden="true">
+        <span class="card__emoji">${categoria.emoji || '📦'}</span>
+        ${lenguaje}
+      </div>
+      <div class="card__body">
+        <div class="card__head">
+          <h4>${escapa(proyecto.title)}</h4>
+        </div>
+        <p>${escapa(proyecto.description || 'Sin descripción.')}</p>
+        ${topics ? `<ul class="tags">${topics}</ul>` : ''}
+        <div class="card__links">
+          ${demo}
+          <a class="btn btn--small btn--ghost" href="${escapa(proyecto.repo)}"
+             target="_blank" rel="noopener">Código ↗</a>
+          ${enlacesExtra}
+        </div>
+      </div>
+    </article>`;
+}
+
+function pintaDestacados() {
+  const porNombre = new Map(estado.proyectos.map((p) => [p.name, p]));
+  const destacados = estado.featured
+    .map((nombre) => porNombre.get(nombre))
+    .filter(Boolean);
+
+  featuredGrid.innerHTML = destacados.map((p) => tarjeta(p, true)).join('');
+}
+
+function pintaCategorias() {
+  const total = estado.proyectos.length;
+  const botones = [
+    `<button class="chip is-active" type="button" aria-pressed="true"
+      data-categoria="todas">
+      Todas <span class="chip__count">${total}</span>
+    </button>`,
+  ];
+
+  for (const categoria of estado.categorias) {
+    const cuenta = estado.proyectos.filter((p) => p.category === categoria.id).length;
+    if (!cuenta) continue;
+    botones.push(`
+      <button class="chip" type="button" aria-pressed="false"
+        data-categoria="${escapa(categoria.id)}">
+        ${escapa(categoria.label)} <span class="chip__count">${cuenta}</span>
+      </button>`);
+  }
+
+  categoriesBox.innerHTML = botones.join('');
+
+  categoriesBox.querySelectorAll('.chip').forEach((chip) => {
+    chip.addEventListener('click', () => {
+      estado.categoria = chip.dataset.categoria;
+      sincronizaControles();
+      pintaCatalogo();
+    });
+  });
+}
+
+function pintaLenguajes() {
+  const cuenta = new Map();
+  for (const proyecto of estado.proyectos) {
+    if (!proyecto.language) continue;
+    cuenta.set(proyecto.language, (cuenta.get(proyecto.language) || 0) + 1);
+  }
+
+  const lenguajes = [...cuenta.keys()].sort((a, b) => a.localeCompare(b, 'es'));
+  languageSelect.innerHTML =
+    '<option value="">Todos los lenguajes</option>' +
+    lenguajes
+      .map(
+        (lenguaje) =>
+          `<option value="${escapa(lenguaje)}">${escapa(lenguaje)} (${cuenta.get(lenguaje)})</option>`
+      )
+      .join('');
+}
+
+function etiquetasActivas() {
+  const filtros = [];
+
+  if (estado.tech) filtros.push(`tecnología «${legibleTopic(estado.tech)}»`);
+  if (estado.categoria !== 'todas') {
+    const categoria = categoriaPorId.get(estado.categoria);
+    filtros.push(`categoría «${categoria ? categoria.label : estado.categoria}»`);
+  }
+  if (estado.lenguaje) filtros.push(`lenguaje «${estado.lenguaje}»`);
+  if (estado.texto.trim()) filtros.push(`búsqueda «${estado.texto.trim()}»`);
+
+  return filtros;
+}
+
+function pintaCatalogo() {
+  const consulta = normaliza(estado.texto.trim());
+
+  const lista = estado.proyectos.filter((proyecto) => {
+    if (estado.categoria !== 'todas' && proyecto.category !== estado.categoria) {
+      return false;
+    }
+    if (estado.lenguaje && proyecto.language !== estado.lenguaje) return false;
+    if (estado.tech && !proyecto.tech.includes(estado.tech)) return false;
+
+    if (consulta) {
+      const texto = normaliza(
+        [
+          proyecto.title,
+          proyecto.description,
+          proyecto.language,
+          proyecto.topics.join(' '),
+        ].join(' ')
+      );
+      if (!texto.includes(consulta)) return false;
+    }
+
+    return true;
+  });
+
+  catalogGrid.innerHTML = lista.map((p) => tarjeta(p)).join('');
+  catalogEmpty.hidden = lista.length > 0;
+
+  const filtros = etiquetasActivas();
+  catalogStatus.textContent =
+    `Mostrando ${lista.length} de ${estado.proyectos.length} proyectos` +
+    (filtros.length ? ` · ${filtros.join(' · ')}` : '');
+}
+
+function sincronizaControles() {
+  categoriesBox.querySelectorAll('.chip').forEach((chip) => {
+    const activa = chip.dataset.categoria === estado.categoria;
+    chip.classList.toggle('is-active', activa);
+    chip.setAttribute('aria-pressed', String(activa));
+  });
+  languageSelect.value = estado.lenguaje;
+  if (searchInput.value !== estado.texto) searchInput.value = estado.texto;
+}
+
+function limpiaFiltros() {
+  estado.categoria = 'todas';
+  estado.lenguaje = '';
+  estado.texto = '';
+  estado.tech = '';
+  document
+    .querySelectorAll('.tag-cloud__tag.is-active')
+    .forEach((tag) => tag.classList.remove('is-active'));
+  sincronizaControles();
+  pintaCatalogo();
+}
+
+searchInput.addEventListener('input', () => {
+  estado.texto = searchInput.value;
+  pintaCatalogo();
+});
+
+languageSelect.addEventListener('change', () => {
+  estado.lenguaje = languageSelect.value;
+  pintaCatalogo();
+});
+
+resetButton.addEventListener('click', () => {
+  limpiaFiltros();
+  searchInput.focus();
+});
+
+// Carga el catálogo generado por scripts/generate-projects.mjs
+async function cargaCatalogo() {
+  try {
+    const respuesta = await fetch('data/projects.json', { cache: 'no-store' });
+    if (!respuesta.ok) throw new Error(`HTTP ${respuesta.status}`);
+
+    const datos = await respuesta.json();
+    estado.proyectos = datos.projects || [];
+    estado.categorias = datos.categories || [];
+    estado.featured = datos.featured || [];
+
+    for (const categoria of estado.categorias) {
+      categoriaPorId.set(categoria.id, categoria);
+    }
+
+    pintaDestacados();
+    pintaCategorias();
+    pintaLenguajes();
+    pintaCatalogo();
+  } catch (error) {
+    console.error('No se pudo cargar el catálogo:', error);
+    catalogStatus.textContent =
+      'No se pudo cargar el catálogo. Abre la web con un servidor local ' +
+      '(por ejemplo: python -m http.server) o visita GitHub para ver los repositorios.';
+  }
+}
+
+cargaCatalogo();
+
+/* ---------- 5) Nube de tags en esfera 3D ----------
    Sin librerías: cada etiqueta vive en un punto de una esfera
    (espiral de Fibonacci), se proyecta con perspectiva y la
    esfera rota sola — o con el ratón / el dedo.
-   Al pulsar una etiqueta se resaltan los proyectos que la usan.
+   Al pulsar una etiqueta se filtra el catálogo por esa tecnología.
    */
 const cloud = document.getElementById('tag-cloud');
-const tagStatus = document.getElementById('tag-status');
-const projectsGrid = document.querySelector('.projects');
-const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
 
 // Ángulos de rotación actuales de la esfera.
 let angleX = 0.25;
@@ -203,54 +475,51 @@ cloud.addEventListener('pointerleave', () => {
   if (!dragging) resumeAt = performance.now() + 1000;
 });
 
-// Resaltado de proyectos según la etiqueta pulsada.
-function limpiarFiltro() {
-  cloud.querySelectorAll('.tag-cloud__tag.is-active')
+// Filtra el catálogo por la tecnología pulsada.
+function aplicaFiltro(tag) {
+  const yaActiva = tag.classList.contains('is-active');
+
+  cloud
+    .querySelectorAll('.tag-cloud__tag.is-active')
     .forEach((t) => t.classList.remove('is-active'));
-  projectsGrid.classList.remove('is-filtering');
-  document.querySelectorAll('.projects .card.is-match')
-    .forEach((c) => c.classList.remove('is-match'));
-  tagStatus.textContent = '';
-}
 
-function aplicarFiltro(tag) {
-  limpiarFiltro();
-  tag.classList.add('is-active');
-
-  const tech = tag.dataset.tech;
-  const nombre = tag.textContent.trim();
-  const encontrados = [];
-
-  document.querySelectorAll('.projects .card').forEach((card) => {
-    const techs = (card.dataset.tech || '').split(/\s+/).filter(Boolean);
-    if (techs.includes(tech)) {
-      card.classList.add('is-match');
-      encontrados.push(card.querySelector('h3').textContent.trim());
-    }
-  });
-
-  if (encontrados.length) {
-    projectsGrid.classList.add('is-filtering');
-    tagStatus.textContent =
-      '🔎 «' + nombre + '» aparece en: ' + encontrados.join(' · ');
+  if (yaActiva) {
+    estado.tech = '';
   } else {
-    tagStatus.textContent =
-      '💤 «' + nombre + '» todavía no protagoniza ningún proyecto publicado.';
+    tag.classList.add('is-active');
+    estado.tech = tag.dataset.tech;
+    // El resto de filtros se reinician para no mezclar criterios.
+    estado.categoria = 'todas';
+    estado.lenguaje = '';
+    estado.texto = '';
   }
 
-  // Llevamos al usuario hasta las tarjetas resaltadas.
-  document.getElementById('proyectos').scrollIntoView({
-    behavior: reduceMotion ? 'auto' : 'smooth',
-    block: 'start',
-  });
+  sincronizaControles();
+  pintaCatalogo();
+
+  if (!yaActiva) {
+    document.getElementById('catalogo').scrollIntoView({
+      behavior: reduceMotion ? 'auto' : 'smooth',
+      block: 'start',
+    });
+  }
 }
 
 cloud.addEventListener('click', (e) => {
   if (dragMoved) { dragMoved = false; return; } // era un arrastre, no un clic
   const tag = e.target.closest('.tag-cloud__tag');
-  if (!tag) { limpiarFiltro(); return; } // clic en el fondo: limpiar
-  if (tag.classList.contains('is-active')) { limpiarFiltro(); return; }
-  aplicarFiltro(tag);
+  if (!tag) {
+    // Clic en el fondo: quitar solo el filtro de tecnología.
+    cloud
+      .querySelectorAll('.tag-cloud__tag.is-active')
+      .forEach((t) => t.classList.remove('is-active'));
+    if (estado.tech) {
+      estado.tech = '';
+      pintaCatalogo();
+    }
+    return;
+  }
+  aplicaFiltro(tag);
 });
 
 // Arrancar: medir, vigilar tamaño y visibilidad, y animar.
