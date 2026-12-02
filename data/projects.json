@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-02T14:31:14.799Z",
+  "generatedAt": "2026-12-02T14:43:13.186Z",
   "owner": "canodelacuadra",
   "categories": [
     {
@@ -42,10 +42,8 @@
   "featured": [
     "aplicaciones-hidraulicas-del-tajo",
     "curriculum",
-    "api-deportes-ayto",
     "blog-desarrollo",
-    "chatbot-ai",
-    "tecno-serprofes"
+    "chatbot-ai"
   ],
   "projects": [
     {

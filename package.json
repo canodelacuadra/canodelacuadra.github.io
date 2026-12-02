@@ -7,6 +7,10 @@
   "scripts": {
     "start": "python -m http.server 8000",
     "projects": "node scripts/generate-projects.mjs",
+    "screenshots": "node scripts/capture-screenshots.mjs",
     "check": "node scripts/check-links.mjs"
+  },
+  "devDependencies": {
+    "playwright": "^1.65.2"
   }
 }

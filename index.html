@@ -187,8 +187,21 @@
           catálogo completo con todo lo publicado.
         </p>
 
-        <h3 class="catalog__subtitle">Destacados</h3>
-        <div id="featured" class="projects projects--featured"></div>
+        <div class="featured__header">
+          <h3 class="catalog__subtitle">Destacados</h3>
+          <div class="featured__controls" aria-label="Controles de destacados">
+            <button id="featured-prev" class="btn btn--ghost btn--small" type="button" aria-label="Destacado anterior">←</button>
+            <button id="featured-next" class="btn btn--ghost btn--small" type="button" aria-label="Destacado siguiente">→</button>
+          </div>
+        </div>
+        <div
+          id="featured"
+          class="projects--featured featured-slider"
+          role="region"
+          aria-label="Proyectos destacados"
+          aria-roledescription="slider"
+          tabindex="0"
+        ></div>
 
         <div class="catalog">
           <h3 class="catalog__subtitle" id="catalogo">Catálogo completo</h3>

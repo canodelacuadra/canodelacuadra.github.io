@@ -77,6 +77,8 @@ const searchInput = document.getElementById('catalog-search');
 const languageSelect = document.getElementById('catalog-language');
 const categoriesBox = document.getElementById('catalog-categories');
 const resetButton = document.getElementById('catalog-reset');
+const featuredPrev = document.getElementById('featured-prev');
+const featuredNext = document.getElementById('featured-next');
 const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
 
 const estado = {
@@ -169,13 +171,48 @@ function tarjeta(proyecto, destacada = false) {
     </article>`;
 }
 
+function tarjetaDestacada(proyecto) {
+  const categoria = categoriaPorId.get(proyecto.category) || {};
+  const preview = proyecto.demo
+    ? `<img class="featured-card__shot" src="assets/screenshots/${escapa(proyecto.name)}.webp"
+          alt="${escapa(proyecto.title)} — vista de la web" width="1440" height="900"
+          loading="lazy" decoding="async" onerror="this.hidden=true" />`
+    : `<div class="featured-card__fallback" aria-hidden="true">${categoria.emoji || '📦'}</div>`;
+  const demo = proyecto.demo
+    ? `<a class="btn btn--small btn--primary" href="${escapa(proyecto.demo)}"
+          target="_blank" rel="noopener">Ver proyecto ↗</a>`
+    : '';
+
+  return `
+    <article class="featured-card">
+      <div class="featured-card__media">${preview}</div>
+      <div class="featured-card__body">
+        <p class="featured-card__category">${escapa(categoria.label || proyecto.category)}</p>
+        <h4>${escapa(proyecto.title)}</h4>
+        <p>${escapa(proyecto.description || 'Sin descripción.')}</p>
+        <div class="card__links">
+          ${demo}
+          <a class="btn btn--small btn--ghost" href="${escapa(proyecto.repo)}"
+             target="_blank" rel="noopener">Código ↗</a>
+        </div>
+      </div>
+    </article>`;
+}
+
+function actualizaFlechasDestacados() {
+  const maxScroll = featuredGrid.scrollWidth - featuredGrid.clientWidth;
+  featuredPrev.disabled = featuredGrid.scrollLeft <= 1;
+  featuredNext.disabled = featuredGrid.scrollLeft >= maxScroll - 1;
+}
+
 function pintaDestacados() {
   const porNombre = new Map(estado.proyectos.map((p) => [p.name, p]));
   const destacados = estado.featured
     .map((nombre) => porNombre.get(nombre))
     .filter(Boolean);
 
-  featuredGrid.innerHTML = destacados.map((p) => tarjeta(p, true)).join('');
+  featuredGrid.innerHTML = destacados.map((p) => tarjetaDestacada(p)).join('');
+  actualizaFlechasDestacados();
 }
 
 function pintaCategorias() {
@@ -295,6 +332,28 @@ function limpiaFiltros() {
   sincronizaControles();
   pintaCatalogo();
 }
+
+function desplazaDestacados(direccion) {
+  featuredGrid.scrollBy({
+    left: direccion * featuredGrid.clientWidth,
+    behavior: reduceMotion ? 'auto' : 'smooth',
+  });
+}
+
+featuredPrev.addEventListener('click', () => desplazaDestacados(-1));
+featuredNext.addEventListener('click', () => desplazaDestacados(1));
+featuredGrid.addEventListener('scroll', actualizaFlechasDestacados, { passive: true });
+window.addEventListener('resize', actualizaFlechasDestacados);
+featuredGrid.addEventListener('keydown', (event) => {
+  if (event.key === 'ArrowLeft') {
+    event.preventDefault();
+    desplazaDestacados(-1);
+  }
+  if (event.key === 'ArrowRight') {
+    event.preventDefault();
+    desplazaDestacados(1);
+  }
+});
 
 searchInput.addEventListener('input', () => {
   estado.texto = searchInput.value;
