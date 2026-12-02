@@ -1,11 +1,11 @@
 {
   "owner": "canodelacuadra",
-  "exclude": ["canodelacuadra.github.io"],
+  "exclude": ["canodelacuadra.github.io", "gha-automation-lab"],
   "featured": [
     "aplicaciones-hidraulicas-del-tajo",
     "curriculum",
     "api-deportes-ayto",
-    "gha-automation-lab",
+    "blog-desarrollo",
     "chatbot-ai",
     "tecno-serprofes"
   ],
@@ -75,7 +75,6 @@
       "category": "proyectos",
       "demo": "https://ahdtajo.com/"
     },
-    "gha-automation-lab": { "title": "GHA Automation Lab", "category": "proyectos" },
     "app-escapadas-frontend": { "title": "Escapadas · Frontend", "category": "proyectos" },
     "juego-divertido": { "title": "Juego divertido", "category": "juegos" },
     "introduccion-ar-js": { "title": "Introducción a AR.js", "category": "demos" },
