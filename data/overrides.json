@@ -6,7 +6,9 @@
     "mf0493-3-plantilla",
     "puerta-alcala",
     "ifcd0210",
-    "rubrica_implantacion_aplicaciones_web"
+    "rubrica_implantacion_aplicaciones_web",
+    "lenguaje-html",
+    "lenguaje-css"
   ],
   "featured": [
     "aplicaciones-hidraulicas-del-tajo",
@@ -22,6 +24,12 @@
       "label": "Proyectos web",
       "emoji": "💻",
       "description": "Aplicaciones, webs corporativas y APIs que he desarrollado."
+    },
+    {
+      "id": "proyectos-librerias-js",
+      "label": "Proyectos con librerías JS",
+      "emoji": "🧩",
+      "description": "Aplicaciones y ejemplos didácticos hechos con librerías JavaScript."
     },
     {
       "id": "docencia",
@@ -52,7 +60,7 @@
     "relexion-despedida": { "title": "Reflexión de despedida", "category": "docencia" },
     "simulacro-astro": { "title": "Simulacro Astro", "category": "docencia" },
     "repaso-mf0493-3": { "title": "Repaso MF0493_3", "category": "docencia" },
-    "blog-desarrollo": { "title": "Blog de desarrollo", "category": "proyectos" },
+    "blog-desarrollo": { "title": "Blog de desarrollo", "category": "proyectos-librerias-js" },
     "tecno-serprofes": { "title": "TecnoSerprofes", "category": "proyectos" },
     "aprende-seo": { "title": "Aprende SEO", "category": "docencia" },
     "quizzes-ifcd0210-implantacion": { "title": "Quizzes IFCD0210", "category": "docencia" },
@@ -72,7 +80,7 @@
     "quiz-pwa": { "title": "Quiz PWA", "category": "docencia" },
     "curriculum": {
       "title": "Curriculum",
-      "category": "proyectos",
+      "category": "proyectos-librerias-js",
       "description": "CV online de José Antonio Cano de la Cuadra, generado con Astro."
     },
     "aplicaciones-hidraulicas-del-tajo": {
@@ -80,22 +88,22 @@
       "category": "proyectos",
       "demo": "https://ahdtajo.com/"
     },
-    "app-escapadas-frontend": { "title": "Escapadas · Frontend", "category": "proyectos" },
-    "juego-divertido": { "title": "Juego divertido", "category": "juegos" },
-    "introduccion-ar-js": { "title": "Introducción a AR.js", "category": "demos" },
+    "app-escapadas-frontend": { "title": "Escapadas · Frontend", "category": "proyectos-librerias-js" },
+    "juego-divertido": { "title": "Juego divertido", "category": "proyectos-librerias-js" },
+    "introduccion-ar-js": { "title": "Introducción a AR.js", "category": "proyectos-librerias-js" },
     "galeria3d": { "title": "Galería 3D", "category": "demos" },
-    "app-escapadas-react": { "title": "Escapadas · React", "category": "proyectos" },
+    "app-escapadas-react": { "title": "Escapadas · React", "category": "proyectos-librerias-js" },
     "video-interactivo": { "title": "Vídeo interactivo", "category": "demos" },
     "apiaudio": { "title": "API Audio", "category": "demos" },
     "svg-interactivo": { "title": "SVG interactivo", "category": "demos" },
-    "prestentacion-multimedia-revealjs": { "title": "Presentación multimedia", "category": "demos" },
+    "prestentacion-multimedia-revealjs": { "title": "Presentación multimedia", "category": "proyectos-librerias-js" },
     "todo-app": { "title": "Todo App", "category": "proyectos" },
     "api-qr-tandem": { "title": "API QR Tandem", "category": "proyectos" },
     "tandemnotas": { "title": "Tandem Notas", "category": "proyectos" },
     "juego-memoria-localstorage": { "title": "Juego de memoria", "category": "juegos" },
     "curso-react": { "title": "Curso de React", "category": "apuntes" },
     "sintaxis-markdown": { "title": "Sintaxis Markdown", "category": "apuntes" },
-    "mapaleafleftgpx": { "title": "Mapa Leaflet GPX", "category": "demos" },
+    "mapaleafleftgpx": { "title": "Mapa Leaflet GPX", "category": "proyectos-librerias-js" },
     "qrcodejs": { "title": "QR Code JS", "category": "proyectos" },
     "cssgrid": { "title": "CSS Grid", "category": "apuntes" },
     "actividad-formulario-php": {
@@ -107,8 +115,6 @@
     "blackjack": { "title": "Blackjack", "category": "juegos" },
     "apuntes-git": { "title": "Apuntes de Git", "category": "apuntes" },
     "pueblos-cuenca": { "title": "Pueblos de Cuenca", "category": "proyectos" },
-    "lenguaje-html": { "title": "Lenguaje HTML", "category": "apuntes" },
-    "lenguaje-css": { "title": "Lenguaje CSS", "category": "apuntes" },
     "exelearning": { "title": "Apuntes con eXeLearning", "category": "apuntes" },
     "codigos-sql": { "title": "Códigos SQL", "category": "apuntes" },
     "juegos-javascript": { "title": "Juegos JavaScript", "category": "juegos" },

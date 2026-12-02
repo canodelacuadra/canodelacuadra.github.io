@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-02T14:18:29.314Z",
+  "generatedAt": "2026-12-02T14:31:14.799Z",
   "owner": "canodelacuadra",
   "categories": [
     {
@@ -7,6 +7,12 @@
       "label": "Proyectos web",
       "emoji": "💻",
       "description": "Aplicaciones, webs corporativas y APIs que he desarrollado."
+    },
+    {
+      "id": "proyectos-librerias-js",
+      "label": "Proyectos con librerías JS",
+      "emoji": "🧩",
+      "description": "Aplicaciones y ejemplos didácticos hechos con librerías JavaScript."
     },
     {
       "id": "docencia",
@@ -42,30 +48,6 @@
     "tecno-serprofes"
   ],
   "projects": [
-    {
-      "name": "blog-desarrollo",
-      "title": "Blog de desarrollo",
-      "description": "Blog de desarrollo web creado con Astro.",
-      "category": "proyectos",
-      "demo": "https://canodelacuadra.github.io/blog-desarrollo/",
-      "repo": "https://github.com/canodelacuadra/blog-desarrollo",
-      "language": "Astro",
-      "topics": [
-        "astro",
-        "blog",
-        "desarrollo-web",
-        "frontend"
-      ],
-      "tech": [
-        "astro",
-        "blog",
-        "desarrollo-web",
-        "frontend"
-      ],
-      "links": [],
-      "updatedAt": "2026-12-02T11:26:34Z",
-      "pushedAt": "2026-11-19T19:53:15Z"
-    },
     {
       "name": "tecno-serprofes",
       "title": "TecnoSerprofes",
@@ -199,30 +181,6 @@
       "pushedAt": "2026-09-20T11:41:00Z"
     },
     {
-      "name": "curriculum",
-      "title": "Curriculum",
-      "description": "CV online de José Antonio Cano de la Cuadra, generado con Astro.",
-      "category": "proyectos",
-      "demo": "https://canodelacuadra.github.io/curriculum/",
-      "repo": "https://github.com/canodelacuadra/curriculum",
-      "language": "Astro",
-      "topics": [
-        "astro",
-        "curriculum",
-        "cv",
-        "portfolio"
-      ],
-      "tech": [
-        "astro",
-        "curriculum",
-        "cv",
-        "portfolio"
-      ],
-      "links": [],
-      "updatedAt": "2026-12-02T11:27:01Z",
-      "pushedAt": "2026-02-22T08:10:16Z"
-    },
-    {
       "name": "aplicaciones-hidraulicas-del-tajo",
       "title": "Aplicaciones Hidráulicas del Tajo",
       "description": "Sitio web corporativo de Aplicaciones Hidráulicas del Tajo, desarrollado con Astro.",
@@ -245,56 +203,6 @@
       "links": [],
       "updatedAt": "2026-12-02T12:07:48Z",
       "pushedAt": "2026-02-13T06:53:31Z"
-    },
-    {
-      "name": "app-escapadas-frontend",
-      "title": "Escapadas · Frontend",
-      "description": "Frontend en React + Vite de la app para descubrir escapadas por Madrid.",
-      "category": "proyectos",
-      "demo": "",
-      "repo": "https://github.com/canodelacuadra/app-escapadas-frontend",
-      "language": "JavaScript",
-      "topics": [
-        "frontend",
-        "madrid",
-        "react",
-        "vite"
-      ],
-      "tech": [
-        "frontend",
-        "javascript",
-        "madrid",
-        "react",
-        "vite"
-      ],
-      "links": [],
-      "updatedAt": "2026-12-02T11:27:07Z",
-      "pushedAt": "2025-12-04T11:39:29Z"
-    },
-    {
-      "name": "app-escapadas-react",
-      "title": "Escapadas · React",
-      "description": "App en React para descubrir las cosas bonitas de Madrid.",
-      "category": "proyectos",
-      "demo": "",
-      "repo": "https://github.com/canodelacuadra/app-escapadas-react",
-      "language": "JavaScript",
-      "topics": [
-        "app",
-        "frontend",
-        "madrid",
-        "react"
-      ],
-      "tech": [
-        "app",
-        "frontend",
-        "javascript",
-        "madrid",
-        "react"
-      ],
-      "links": [],
-      "updatedAt": "2026-12-02T11:27:14Z",
-      "pushedAt": "2025-10-28T12:26:53Z"
     },
     {
       "name": "todo-app",
@@ -413,6 +321,202 @@
       "links": [],
       "updatedAt": "2026-12-02T11:27:53Z",
       "pushedAt": "2022-01-17T13:33:10Z"
+    },
+    {
+      "name": "blog-desarrollo",
+      "title": "Blog de desarrollo",
+      "description": "Blog de desarrollo web creado con Astro.",
+      "category": "proyectos-librerias-js",
+      "demo": "https://canodelacuadra.github.io/blog-desarrollo/",
+      "repo": "https://github.com/canodelacuadra/blog-desarrollo",
+      "language": "Astro",
+      "topics": [
+        "astro",
+        "blog",
+        "desarrollo-web",
+        "frontend"
+      ],
+      "tech": [
+        "astro",
+        "blog",
+        "desarrollo-web",
+        "frontend"
+      ],
+      "links": [],
+      "updatedAt": "2026-12-02T11:26:34Z",
+      "pushedAt": "2026-11-19T19:53:15Z"
+    },
+    {
+      "name": "curriculum",
+      "title": "Curriculum",
+      "description": "CV online de José Antonio Cano de la Cuadra, generado con Astro.",
+      "category": "proyectos-librerias-js",
+      "demo": "https://canodelacuadra.github.io/curriculum/",
+      "repo": "https://github.com/canodelacuadra/curriculum",
+      "language": "Astro",
+      "topics": [
+        "astro",
+        "curriculum",
+        "cv",
+        "portfolio"
+      ],
+      "tech": [
+        "astro",
+        "curriculum",
+        "cv",
+        "portfolio"
+      ],
+      "links": [],
+      "updatedAt": "2026-12-02T11:27:01Z",
+      "pushedAt": "2026-02-22T08:10:16Z"
+    },
+    {
+      "name": "app-escapadas-frontend",
+      "title": "Escapadas · Frontend",
+      "description": "Frontend en React + Vite de la app para descubrir escapadas por Madrid.",
+      "category": "proyectos-librerias-js",
+      "demo": "",
+      "repo": "https://github.com/canodelacuadra/app-escapadas-frontend",
+      "language": "JavaScript",
+      "topics": [
+        "frontend",
+        "madrid",
+        "react",
+        "vite"
+      ],
+      "tech": [
+        "frontend",
+        "javascript",
+        "madrid",
+        "react",
+        "vite"
+      ],
+      "links": [],
+      "updatedAt": "2026-12-02T11:27:07Z",
+      "pushedAt": "2025-12-04T11:39:29Z"
+    },
+    {
+      "name": "juego-divertido",
+      "title": "Juego divertido",
+      "description": "Juego web divertido creado con Phaser y Vite.",
+      "category": "proyectos-librerias-js",
+      "demo": "https://iridescent-phoenix-75f213.netlify.app/",
+      "repo": "https://github.com/canodelacuadra/juego-divertido",
+      "language": "JavaScript",
+      "topics": [
+        "gamedev",
+        "javascript",
+        "juego",
+        "phaser",
+        "vite"
+      ],
+      "tech": [
+        "gamedev",
+        "javascript",
+        "juego",
+        "phaser",
+        "vite"
+      ],
+      "links": [],
+      "updatedAt": "2026-12-02T11:27:09Z",
+      "pushedAt": "2025-12-03T11:05:50Z"
+    },
+    {
+      "name": "introduccion-ar-js",
+      "title": "Introducción a AR.js",
+      "description": "Introducción a la realidad aumentada con JavaScript.",
+      "category": "proyectos-librerias-js",
+      "demo": "https://canodelacuadra.github.io/introduccion-ar-js/",
+      "repo": "https://github.com/canodelacuadra/introduccion-ar-js",
+      "language": "HTML",
+      "topics": [
+        "ar",
+        "javascript",
+        "realidad-aumentada",
+        "web"
+      ],
+      "tech": [
+        "ar",
+        "html",
+        "javascript",
+        "web"
+      ],
+      "links": [],
+      "updatedAt": "2026-12-02T11:27:11Z",
+      "pushedAt": "2025-11-10T12:03:47Z"
+    },
+    {
+      "name": "app-escapadas-react",
+      "title": "Escapadas · React",
+      "description": "App en React para descubrir las cosas bonitas de Madrid.",
+      "category": "proyectos-librerias-js",
+      "demo": "",
+      "repo": "https://github.com/canodelacuadra/app-escapadas-react",
+      "language": "JavaScript",
+      "topics": [
+        "app",
+        "frontend",
+        "madrid",
+        "react"
+      ],
+      "tech": [
+        "app",
+        "frontend",
+        "javascript",
+        "madrid",
+        "react"
+      ],
+      "links": [],
+      "updatedAt": "2026-12-02T11:27:14Z",
+      "pushedAt": "2025-10-28T12:26:53Z"
+    },
+    {
+      "name": "prestentacion-multimedia-revealjs",
+      "title": "Presentación multimedia",
+      "description": "Presentación multimedia creada con Reveal.js.",
+      "category": "proyectos-librerias-js",
+      "demo": "https://canodelacuadra.github.io/prestentacion-multimedia-revealjs/",
+      "repo": "https://github.com/canodelacuadra/prestentacion-multimedia-revealjs",
+      "language": "HTML",
+      "topics": [
+        "html",
+        "multimedia",
+        "presentacion",
+        "revealjs"
+      ],
+      "tech": [
+        "html",
+        "multimedia",
+        "presentacion",
+        "revealjs"
+      ],
+      "links": [],
+      "updatedAt": "2026-12-02T11:27:22Z",
+      "pushedAt": "2025-08-18T10:35:48Z"
+    },
+    {
+      "name": "mapaleafleftgpx",
+      "title": "Mapa Leaflet GPX",
+      "description": "Visualización de rutas GPX sobre mapas Leaflet.",
+      "category": "proyectos-librerias-js",
+      "demo": "https://canodelacuadra.github.io/mapaleafleftgpx/",
+      "repo": "https://github.com/canodelacuadra/mapaleafleftgpx",
+      "language": "JavaScript",
+      "topics": [
+        "gpx",
+        "javascript",
+        "leaflet",
+        "mapas"
+      ],
+      "tech": [
+        "gpx",
+        "javascript",
+        "leaflet",
+        "mapas"
+      ],
+      "links": [],
+      "updatedAt": "2026-12-02T11:27:38Z",
+      "pushedAt": "2023-11-29T15:19:27Z"
     },
     {
       "name": "relexion-despedida",
@@ -792,50 +896,6 @@
       "pushedAt": "2022-03-04T09:46:35Z"
     },
     {
-      "name": "lenguaje-html",
-      "title": "Lenguaje HTML",
-      "description": "Apuntes de HTML.",
-      "category": "apuntes",
-      "demo": "https://canodelacuadra.github.io/lenguaje-html/",
-      "repo": "https://github.com/canodelacuadra/lenguaje-html",
-      "language": "",
-      "topics": [
-        "html",
-        "apuntes",
-        "desarrollo-web"
-      ],
-      "tech": [
-        "apuntes",
-        "desarrollo-web",
-        "html"
-      ],
-      "links": [],
-      "updatedAt": "2026-12-02T11:27:55Z",
-      "pushedAt": "2021-11-27T10:48:45Z"
-    },
-    {
-      "name": "lenguaje-css",
-      "title": "Lenguaje CSS",
-      "description": "Apuntes de CSS.",
-      "category": "apuntes",
-      "demo": "https://canodelacuadra.github.io/lenguaje-css/",
-      "repo": "https://github.com/canodelacuadra/lenguaje-css",
-      "language": "",
-      "topics": [
-        "css",
-        "apuntes",
-        "desarrollo-web"
-      ],
-      "tech": [
-        "apuntes",
-        "css",
-        "desarrollo-web"
-      ],
-      "links": [],
-      "updatedAt": "2026-12-02T11:27:57Z",
-      "pushedAt": "2021-11-26T17:39:26Z"
-    },
-    {
       "name": "exelearning",
       "title": "Apuntes con eXeLearning",
       "description": "Apuntes generales de HTML y HTTP creados con eXeLearning.",
@@ -885,32 +945,6 @@
       "links": [],
       "updatedAt": "2026-12-02T11:28:01Z",
       "pushedAt": "2020-09-20T10:10:29Z"
-    },
-    {
-      "name": "juego-divertido",
-      "title": "Juego divertido",
-      "description": "Juego web divertido creado con Phaser y Vite.",
-      "category": "juegos",
-      "demo": "https://iridescent-phoenix-75f213.netlify.app/",
-      "repo": "https://github.com/canodelacuadra/juego-divertido",
-      "language": "JavaScript",
-      "topics": [
-        "gamedev",
-        "javascript",
-        "juego",
-        "phaser",
-        "vite"
-      ],
-      "tech": [
-        "gamedev",
-        "javascript",
-        "juego",
-        "phaser",
-        "vite"
-      ],
-      "links": [],
-      "updatedAt": "2026-12-02T11:27:09Z",
-      "pushedAt": "2025-12-03T11:05:50Z"
     },
     {
       "name": "juego-memoria-localstorage",
@@ -1034,30 +1068,6 @@
       "pushedAt": "2017-03-16T12:30:22Z"
     },
     {
-      "name": "introduccion-ar-js",
-      "title": "Introducción a AR.js",
-      "description": "Introducción a la realidad aumentada con JavaScript.",
-      "category": "demos",
-      "demo": "https://canodelacuadra.github.io/introduccion-ar-js/",
-      "repo": "https://github.com/canodelacuadra/introduccion-ar-js",
-      "language": "HTML",
-      "topics": [
-        "ar",
-        "javascript",
-        "realidad-aumentada",
-        "web"
-      ],
-      "tech": [
-        "ar",
-        "html",
-        "javascript",
-        "web"
-      ],
-      "links": [],
-      "updatedAt": "2026-12-02T11:27:11Z",
-      "pushedAt": "2025-11-10T12:03:47Z"
-    },
-    {
       "name": "galeria3d",
       "title": "Galería 3D",
       "description": "Galería 3D interactiva para navegador.",
@@ -1153,54 +1163,6 @@
       "links": [],
       "updatedAt": "2026-12-02T11:27:20Z",
       "pushedAt": "2025-09-08T06:53:50Z"
-    },
-    {
-      "name": "prestentacion-multimedia-revealjs",
-      "title": "Presentación multimedia",
-      "description": "Presentación multimedia creada con Reveal.js.",
-      "category": "demos",
-      "demo": "https://canodelacuadra.github.io/prestentacion-multimedia-revealjs/",
-      "repo": "https://github.com/canodelacuadra/prestentacion-multimedia-revealjs",
-      "language": "HTML",
-      "topics": [
-        "html",
-        "multimedia",
-        "presentacion",
-        "revealjs"
-      ],
-      "tech": [
-        "html",
-        "multimedia",
-        "presentacion",
-        "revealjs"
-      ],
-      "links": [],
-      "updatedAt": "2026-12-02T11:27:22Z",
-      "pushedAt": "2025-08-18T10:35:48Z"
-    },
-    {
-      "name": "mapaleafleftgpx",
-      "title": "Mapa Leaflet GPX",
-      "description": "Visualización de rutas GPX sobre mapas Leaflet.",
-      "category": "demos",
-      "demo": "https://canodelacuadra.github.io/mapaleafleftgpx/",
-      "repo": "https://github.com/canodelacuadra/mapaleafleftgpx",
-      "language": "JavaScript",
-      "topics": [
-        "gpx",
-        "javascript",
-        "leaflet",
-        "mapas"
-      ],
-      "tech": [
-        "gpx",
-        "javascript",
-        "leaflet",
-        "mapas"
-      ],
-      "links": [],
-      "updatedAt": "2026-12-02T11:27:38Z",
-      "pushedAt": "2023-11-29T15:19:27Z"
     }
   ]
 }
