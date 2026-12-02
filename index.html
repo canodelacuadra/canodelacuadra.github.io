@@ -57,7 +57,7 @@
     </nav>
   </header>
 
-  <main id="contenido">
+  <main id="contenido" tabindex="-1">
 
     <!-- HERO: foto, presentación y nube de habilidades -->
     <section id="inicio" class="hero">
@@ -202,6 +202,8 @@
           aria-roledescription="slider"
           tabindex="0"
         ></div>
+        <p id="featured-status" class="featured__status" aria-live="polite">1 / 4</p>
+        <div id="featured-dots" class="featured-dots" aria-label="Elegir destacado"></div>
 
         <div class="catalog">
           <h3 class="catalog__subtitle" id="catalogo">Catálogo completo</h3>
@@ -224,12 +226,18 @@
               <option value="">Todos los lenguajes</option>
             </select>
 
+            <label class="visually-hidden" for="catalog-sort">Ordenar proyectos</label>
+            <select id="catalog-sort" class="catalog__select">
+              <option value="reciente">Más recientes</option>
+              <option value="nombre">Nombre A-Z</option>
+            </select>
+
             <button id="catalog-reset" class="btn btn--ghost btn--small" type="button">
               Limpiar filtros
             </button>
           </div>
 
-          <p id="catalog-status" class="catalog__status" role="status" aria-live="polite"></p>
+          <p id="catalog-status" class="catalog__status" role="status" aria-live="polite">Cargando catálogo…</p>
           <div id="catalog" class="projects"></div>
           <p id="catalog-empty" class="catalog__empty" hidden>
             No hay proyectos que coincidan con esos filtros.

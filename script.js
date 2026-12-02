@@ -48,20 +48,29 @@ themeToggle.addEventListener('click', () => {
 const menuToggle = document.getElementById('menu-toggle');
 const menu = document.getElementById('menu');
 
+function cierraMenu() {
+  menu.classList.remove('open');
+  menuToggle.setAttribute('aria-expanded', 'false');
+  menuToggle.setAttribute('aria-label', 'Abrir menú de navegación');
+  menuToggle.textContent = '☰';
+}
+
 menuToggle.addEventListener('click', () => {
   const abierto = menu.classList.toggle('open');
-  menuToggle.setAttribute('aria-expanded', abierto);
+  menuToggle.setAttribute('aria-expanded', String(abierto));
+  menuToggle.setAttribute('aria-label', abierto ? 'Cerrar menú de navegación' : 'Abrir menú de navegación');
   menuToggle.textContent = abierto ? '✕' : '☰';
 });
 
 // Al pulsar un enlace del menú, lo cerramos (la navegación
 // con anclas no recarga la página, así que hay que cerrarlo a mano).
-menu.querySelectorAll('a').forEach((enlace) => {
-  enlace.addEventListener('click', () => {
-    menu.classList.remove('open');
-    menuToggle.setAttribute('aria-expanded', 'false');
-    menuToggle.textContent = '☰';
-  });
+menu.querySelectorAll('a').forEach((enlace) => enlace.addEventListener('click', cierraMenu));
+
+document.addEventListener('keydown', (event) => {
+  if (event.key === 'Escape' && menu.classList.contains('open')) {
+    cierraMenu();
+    menuToggle.focus();
+  }
 });
 
 /* ---------- 3) Año del pie ---------- */
@@ -75,10 +84,13 @@ const catalogStatus = document.getElementById('catalog-status');
 const catalogEmpty = document.getElementById('catalog-empty');
 const searchInput = document.getElementById('catalog-search');
 const languageSelect = document.getElementById('catalog-language');
+const sortSelect = document.getElementById('catalog-sort');
 const categoriesBox = document.getElementById('catalog-categories');
 const resetButton = document.getElementById('catalog-reset');
 const featuredPrev = document.getElementById('featured-prev');
 const featuredNext = document.getElementById('featured-next');
+const featuredStatus = document.getElementById('featured-status');
+const featuredDots = document.getElementById('featured-dots');
 const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
 
 const estado = {
@@ -88,6 +100,7 @@ const estado = {
   lenguaje: '',
   texto: '',
   tech: '',
+  orden: 'reciente',
 };
 
 const categoriaPorId = new Map();
@@ -201,8 +214,17 @@ function tarjetaDestacada(proyecto) {
 
 function actualizaFlechasDestacados() {
   const maxScroll = featuredGrid.scrollWidth - featuredGrid.clientWidth;
+  const total = featuredGrid.children.length;
+  const actual = total
+    ? Math.min(total, Math.max(1, Math.round(featuredGrid.scrollLeft / featuredGrid.clientWidth) + 1))
+    : 0;
+
   featuredPrev.disabled = featuredGrid.scrollLeft <= 1;
   featuredNext.disabled = featuredGrid.scrollLeft >= maxScroll - 1;
+  featuredStatus.textContent = `${actual} / ${total}`;
+  featuredDots.querySelectorAll('.featured-dot').forEach((dot, index) => {
+    dot.setAttribute('aria-current', String(index + 1 === actual));
+  });
 }
 
 function pintaDestacados() {
@@ -212,6 +234,9 @@ function pintaDestacados() {
     .filter(Boolean);
 
   featuredGrid.innerHTML = destacados.map((p) => tarjetaDestacada(p)).join('');
+  featuredDots.innerHTML = destacados
+    .map((_, index) => `<button class="featured-dot" type="button" data-index="${index}" aria-label="Ver destacado ${index + 1}"></button>`)
+    .join('');
   actualizaFlechasDestacados();
 }
 
@@ -277,7 +302,7 @@ function etiquetasActivas() {
   return filtros;
 }
 
-function pintaCatalogo() {
+function pintaCatalogo({ replace = false, syncURL = true } = {}) {
   const consulta = normaliza(estado.texto.trim());
 
   const lista = estado.proyectos.filter((proyecto) => {
@@ -302,6 +327,14 @@ function pintaCatalogo() {
     return true;
   });
 
+  const collator = new Intl.Collator('es', { sensitivity: 'base' });
+  lista.sort((a, b) => {
+    if (estado.orden === 'nombre') return collator.compare(a.title, b.title);
+    const fechaA = a.pushedAt || a.updatedAt || '';
+    const fechaB = b.pushedAt || b.updatedAt || '';
+    return fechaB.localeCompare(fechaA) || collator.compare(a.title, b.title);
+  });
+
   catalogGrid.innerHTML = lista.map((p) => tarjeta(p)).join('');
   catalogEmpty.hidden = lista.length > 0;
 
@@ -309,6 +342,36 @@ function pintaCatalogo() {
   catalogStatus.textContent =
     `Mostrando ${lista.length} de ${estado.proyectos.length} proyectos` +
     (filtros.length ? ` · ${filtros.join(' · ')}` : '');
+
+  if (syncURL) guardaFiltrosEnURL({ replace });
+}
+
+function guardaFiltrosEnURL({ replace = false } = {}) {
+  const url = new URL(window.location.href);
+  const filtros = {
+    q: estado.texto.trim(),
+    categoria: estado.categoria === 'todas' ? '' : estado.categoria,
+    lenguaje: estado.lenguaje,
+    tech: estado.tech,
+    orden: estado.orden === 'reciente' ? '' : estado.orden,
+  };
+
+  for (const [clave, valor] of Object.entries(filtros)) {
+    if (valor) url.searchParams.set(clave, valor);
+    else url.searchParams.delete(clave);
+  }
+
+  const metodo = replace ? 'replaceState' : 'pushState';
+  window.history[metodo]({}, '', url);
+}
+
+function aplicaFiltrosDesdeURL() {
+  const params = new URLSearchParams(window.location.search);
+  estado.texto = params.get('q') || '';
+  estado.categoria = params.get('categoria') || 'todas';
+  estado.lenguaje = params.get('lenguaje') || '';
+  estado.tech = params.get('tech') || '';
+  estado.orden = params.get('orden') === 'nombre' ? 'nombre' : 'reciente';
 }
 
 function sincronizaControles() {
@@ -318,7 +381,13 @@ function sincronizaControles() {
     chip.setAttribute('aria-pressed', String(activa));
   });
   languageSelect.value = estado.lenguaje;
+  sortSelect.value = estado.orden;
   if (searchInput.value !== estado.texto) searchInput.value = estado.texto;
+  document.querySelectorAll('.tag-cloud__tag').forEach((tag) => {
+    const activa = tag.dataset.tech === estado.tech;
+    tag.classList.toggle('is-active', activa);
+    tag.setAttribute('aria-pressed', String(activa));
+  });
 }
 
 function limpiaFiltros() {
@@ -326,6 +395,7 @@ function limpiaFiltros() {
   estado.lenguaje = '';
   estado.texto = '';
   estado.tech = '';
+  estado.orden = 'reciente';
   document
     .querySelectorAll('.tag-cloud__tag.is-active')
     .forEach((tag) => tag.classList.remove('is-active'));
@@ -343,7 +413,17 @@ function desplazaDestacados(direccion) {
 featuredPrev.addEventListener('click', () => desplazaDestacados(-1));
 featuredNext.addEventListener('click', () => desplazaDestacados(1));
 featuredGrid.addEventListener('scroll', actualizaFlechasDestacados, { passive: true });
+featuredGrid.addEventListener('scrollend', actualizaFlechasDestacados);
 window.addEventListener('resize', actualizaFlechasDestacados);
+featuredDots.addEventListener('click', (event) => {
+  const dot = event.target.closest('.featured-dot');
+  if (!dot) return;
+  const index = Number(dot.dataset.index);
+  featuredGrid.scrollTo({
+    left: index * featuredGrid.clientWidth,
+    behavior: reduceMotion ? 'auto' : 'smooth',
+  });
+});
 featuredGrid.addEventListener('keydown', (event) => {
   if (event.key === 'ArrowLeft') {
     event.preventDefault();
@@ -353,16 +433,35 @@ featuredGrid.addEventListener('keydown', (event) => {
     event.preventDefault();
     desplazaDestacados(1);
   }
+  if (event.key === 'Home') {
+    event.preventDefault();
+    featuredGrid.scrollTo({ left: 0, behavior: reduceMotion ? 'auto' : 'smooth' });
+  }
+  if (event.key === 'End') {
+    event.preventDefault();
+    featuredGrid.scrollTo({ left: featuredGrid.scrollWidth, behavior: reduceMotion ? 'auto' : 'smooth' });
+  }
 });
 
 searchInput.addEventListener('input', () => {
   estado.texto = searchInput.value;
-  pintaCatalogo();
+  pintaCatalogo({ replace: true });
 });
 
 languageSelect.addEventListener('change', () => {
   estado.lenguaje = languageSelect.value;
   pintaCatalogo();
+});
+
+sortSelect.addEventListener('change', () => {
+  estado.orden = sortSelect.value;
+  pintaCatalogo();
+});
+
+window.addEventListener('popstate', () => {
+  aplicaFiltrosDesdeURL();
+  sincronizaControles();
+  pintaCatalogo({ syncURL: false });
 });
 
 resetButton.addEventListener('click', () => {
@@ -373,6 +472,7 @@ resetButton.addEventListener('click', () => {
 // Carga el catálogo generado por scripts/generate-projects.mjs
 async function cargaCatalogo() {
   try {
+    catalogGrid.setAttribute('aria-busy', 'true');
     // Ruta absoluta respecto a la raíz del sitio: funciona aunque la
     // página se abra con o sin barra final o desde una subruta.
     const url = new URL('/data/projects.json', window.location.origin);
@@ -404,12 +504,23 @@ async function cargaCatalogo() {
     pintaDestacados();
     pintaCategorias();
     pintaLenguajes();
-    pintaCatalogo();
+    aplicaFiltrosDesdeURL();
+
+    const categoriasValidas = new Set(['todas', ...estado.categorias.map((c) => c.id)]);
+    if (!categoriasValidas.has(estado.categoria)) estado.categoria = 'todas';
+    if (estado.lenguaje && ![...languageSelect.options].some((o) => o.value === estado.lenguaje)) {
+      estado.lenguaje = '';
+    }
+
+    sincronizaControles();
+    pintaCatalogo({ replace: true });
   } catch (error) {
     console.error('No se pudo cargar el catálogo:', error);
     catalogStatus.textContent =
       'No se pudo cargar el catálogo. Abre la web con un servidor local ' +
       '(por ejemplo: python -m http.server) o visita GitHub para ver los repositorios.';
+  } finally {
+    catalogGrid.setAttribute('aria-busy', 'false');
   }
 }
 

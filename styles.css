@@ -408,6 +408,25 @@ section[id] { scroll-margin-top: 4.5rem; } /* compensa la cabecera fija */
 }
 .featured-card__body h4 { margin: 0; font-size: 1.25rem; }
 .featured-card__body p { margin: 0; color: var(--muted); }
+.featured__status {
+  margin: 0.75rem 0 0.5rem;
+  color: var(--muted);
+  font-size: 0.9rem;
+  text-align: right;
+}
+.featured-dots { display: flex; flex-wrap: wrap; justify-content: center; gap: 0.5rem; }
+.featured-dot {
+  width: 0.75rem;
+  height: 0.75rem;
+  padding: 0;
+  border: 1px solid var(--accent);
+  border-radius: 50%;
+  background: transparent;
+  cursor: pointer;
+}
+.featured-dot[aria-current="true"] { background: var(--accent); }
+.featured-dot:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
+
 .featured-card__category {
   font-size: 0.75rem;
   font-weight: 700;
