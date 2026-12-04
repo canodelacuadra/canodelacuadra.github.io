@@ -3,8 +3,10 @@
 Portfolio personal de **José Antonio Cano de la Cuadra**: desarrollo web,
 docencia y catálogo de proyectos publicados.
 
-Sitio estático sin build: HTML, CSS y JavaScript puro. Se publica con
-GitHub Pages desde la rama `main`.
+Sitio estático sin build para producción: HTML, CSS y JavaScript puro. Se
+publica con GitHub Pages desde la rama `main`. Node se usa **solo** para
+scripts de mantenimiento (generar catálogo, capturar capturas, optimizar
+imágenes, comprobar enlaces); no hay paso de build.
 
 ## Estructura
 
@@ -18,9 +20,15 @@ GitHub Pages desde la rama `main`.
 │   └── overrides.json          # Categorías, destacados y títulos
 ├── scripts/
 │   ├── generate-projects.mjs   # Regenera el catálogo desde GitHub
-│   └── check-links.mjs         # Comprueba que las demos responden
+│   ├── check-links.mjs         # Comprueba que las demos responden
+│   ├── capture-screenshots.mjs # Captura demos a WebP con Playwright
+│   └── optimize-image.mjs      # Convierte/optimiza imágenes a WebP con sharp
 ├── assets/
-│   └── jose-cano.jpg           # Foto del CV
+│   ├── jose-cano.jpg           # Foto del CV
+│   ├── og.png                  # Tarjeta social (Open Graph / Twitter, 1200×630)
+│   ├── screenshots/            # Capturas de los destacados (.webp)
+│   └── ...
+├── package.json                # Scripts de mantenimiento (no build)
 ├── favicon.svg
 ├── robots.txt
 └── sitemap.xml
@@ -61,6 +69,27 @@ Todo se edita en `data/overrides.json`:
 
 Los datos que no estén en `overrides.json` se toman de GitHub: descripción,
 topics, lenguaje, URL del repositorio y homepage (demo).
+
+## Capturas de pantalla
+
+Los destacados muestran `assets/screenshots/<nombre>.webp`. Regenerar todas
+desde la demo en vivo (Playwright + Chromium, calidad 80):
+
+```bash
+# npx playwright install chromium   # una vez
+npm run screenshots
+```
+
+### Optimizar una imagen suelta
+
+Convertir cualquier imagen a WebP optimizado (sharp, calidad 80, sin
+metadatos):
+
+```bash
+npm i            # instala sharp (devDependency)
+npm run optimize -- ruta/imagen.jpg [ruta/salida.webp] [calidad]
+# ejemplo: npm run optimize -- assets/screenshots/blog-desarrollo.jpg
+```
 
 ## Comprobar las demos
 
