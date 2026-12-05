@@ -419,7 +419,16 @@ section[id] { scroll-margin-top: 4.5rem; } /* compensa la cabecera fija */
 }
 .featured-card__overlay h4 { margin: 0; font-size: 1.25rem; color: #fff; }
 .featured-card__overlay p { margin: 0; color: #f1f5f9; }
+.featured-card__overlay p.featured-card__category { color: #fff; }
+.featured-card__overlay p.featured-card__unit { color: #06121a; margin: 0 0 0.25rem; }
+.featured-card__overlay p:not(.featured-card__unit):not(.featured-card__category) { color: #f1f5f9; }
 .featured-card__overlay .card__links { margin-top: 0.25rem; }
+.featured-card__overlay .card__links .btn--ghost {
+  color: #fff;
+  border-color: rgba(255, 255, 255, 0.5);
+  background: rgba(255, 255, 255, 0.08);
+}
+.featured-card__overlay .card__links .btn--ghost:hover { color: #fff; border-color: #fff; }
 .featured-card__unit {
   align-self: flex-start;
   margin: 0 0 0.25rem;
