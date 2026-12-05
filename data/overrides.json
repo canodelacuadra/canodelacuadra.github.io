@@ -15,7 +15,7 @@
     "paresynones",
     "actividad-formulario-php",
     "api-peliculas",
-    "repaso.sql",
+    "api-deportes-ayto",
     "chatbot-ai",
     "casa-rural"
   ],
@@ -102,14 +102,22 @@
     },
     "frontend-deportes-api": {
       "title": "Frontend Deportes",
-      "category": "proyectos"
+      "category": "proyectos",
+      "demo": "https://frontend-deportes-canodelacuadra.netlify.app/index.html"
     },
     "api-deportes-ayto": {
       "title": "API Deportes Ayto.",
       "category": "proyectos",
+      "demo": "https://frontend-deportes-canodelacuadra.netlify.app/index.html",
+      "unit": "Servidor web + base de datos",
+      "unitTitle": "Acceso a datos en aplicaciones web del entorno servidor",
       "links": [
         {
           "label": "Frontend",
+          "url": "https://frontend-deportes-canodelacuadra.netlify.app/index.html"
+        },
+        {
+          "label": "Código frontend",
           "url": "https://github.com/canodelacuadra/frontend-deportes-api"
         }
       ]

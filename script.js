@@ -196,6 +196,10 @@ function tarjetaDestacada(proyecto) {
     ? `<a class="btn btn--small btn--primary" href="${escapa(proyecto.demo)}"
           target="_blank" rel="noopener">Ver proyecto ↗</a>`
     : '';
+  const enlacesExtra = (proyecto.links || [])
+    .map((l) => `<a class="btn btn--small btn--ghost" href="${escapa(l.url)}"
+       target="_blank" rel="noopener">${escapa(l.label)} ↗</a>`)
+    .join('');
 
   return `
     <article class="featured-card">
@@ -209,6 +213,7 @@ function tarjetaDestacada(proyecto) {
           ${demo}
           <a class="btn btn--small btn--ghost" href="${escapa(proyecto.repo)}"
              target="_blank" rel="noopener">Código ↗</a>
+          ${enlacesExtra}
         </div>
       </div>
     </article>`;

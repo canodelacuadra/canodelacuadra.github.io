@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-05T08:26:59.956Z",
+  "generatedAt": "2026-12-05T09:28:32.877Z",
   "owner": "canodelacuadra",
   "categories": [
     {
@@ -44,7 +44,7 @@
     "paresynones",
     "actividad-formulario-php",
     "api-peliculas",
-    "repaso.sql",
+    "api-deportes-ayto",
     "chatbot-ai",
     "casa-rural"
   ],
@@ -80,7 +80,7 @@
       "title": "Frontend Deportes",
       "description": "Frontend del proyecto de deportes del Ayuntamiento, conectado a su API.",
       "category": "proyectos",
-      "demo": "",
+      "demo": "https://frontend-deportes-canodelacuadra.netlify.app/index.html/",
       "repo": "https://github.com/canodelacuadra/frontend-deportes-api",
       "language": "JavaScript",
       "topics": [
@@ -98,7 +98,7 @@
       "links": [],
       "unit": "",
       "unitTitle": "",
-      "updatedAt": "2026-12-02T11:26:50Z",
+      "updatedAt": "2026-12-05T09:24:39Z",
       "pushedAt": "2026-10-19T05:39:44Z"
     },
     {
@@ -106,7 +106,7 @@
       "title": "API Deportes Ayto.",
       "description": "API REST para la gestión de deportes de un ayuntamiento.",
       "category": "proyectos",
-      "demo": "",
+      "demo": "https://frontend-deportes-canodelacuadra.netlify.app/index.html/",
       "repo": "https://github.com/canodelacuadra/api-deportes-ayto",
       "language": "JavaScript",
       "topics": [
@@ -127,11 +127,15 @@
       "links": [
         {
           "label": "Frontend",
+          "url": "https://frontend-deportes-canodelacuadra.netlify.app/index.html"
+        },
+        {
+          "label": "Código frontend",
           "url": "https://github.com/canodelacuadra/frontend-deportes-api"
         }
       ],
-      "unit": "",
-      "unitTitle": "",
+      "unit": "Servidor web + base de datos",
+      "unitTitle": "Acceso a datos en aplicaciones web del entorno servidor",
       "updatedAt": "2026-12-02T11:26:52Z",
       "pushedAt": "2026-10-13T18:44:47Z"
     },
