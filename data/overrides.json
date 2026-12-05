@@ -272,7 +272,8 @@
       "category": "docencia",
       "unit": "Implantación",
       "unitTitle": "Implantación de aplicaciones web en entornos internet, intranet y extranet",
-      "demo": "https://casa-rural.canodelacuadra.workers.dev/"
+      "demo": "https://casa-rural.canodelacuadra.workers.dev/",
+      "screenshotManual": true
     }
   }
 }

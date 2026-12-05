@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-05T09:28:32.877Z",
+  "generatedAt": "2026-12-05T09:38:05.465Z",
   "owner": "canodelacuadra",
   "categories": [
     {
@@ -72,6 +72,7 @@
       "links": [],
       "unit": "",
       "unitTitle": "",
+      "screenshotManual": false,
       "updatedAt": "2026-12-02T11:26:36Z",
       "pushedAt": "2026-11-16T18:25:02Z"
     },
@@ -98,6 +99,7 @@
       "links": [],
       "unit": "",
       "unitTitle": "",
+      "screenshotManual": false,
       "updatedAt": "2026-12-05T09:24:39Z",
       "pushedAt": "2026-10-19T05:39:44Z"
     },
@@ -136,6 +138,7 @@
       ],
       "unit": "Servidor web + base de datos",
       "unitTitle": "Acceso a datos en aplicaciones web del entorno servidor",
+      "screenshotManual": false,
       "updatedAt": "2026-12-02T11:26:52Z",
       "pushedAt": "2026-10-13T18:44:47Z"
     },
@@ -164,6 +167,7 @@
       "links": [],
       "unit": "PHP + Node/Express",
       "unitTitle": "Desarrollo de aplicaciones web en el entorno servidor",
+      "screenshotManual": false,
       "updatedAt": "2026-12-02T11:26:56Z",
       "pushedAt": "2026-09-20T11:41:00Z"
     },
@@ -190,6 +194,7 @@
       "links": [],
       "unit": "",
       "unitTitle": "",
+      "screenshotManual": false,
       "updatedAt": "2026-12-02T12:07:48Z",
       "pushedAt": "2026-02-13T06:53:31Z"
     },
@@ -214,6 +219,7 @@
       "links": [],
       "unit": "",
       "unitTitle": "",
+      "screenshotManual": false,
       "updatedAt": "2026-12-02T11:27:26Z",
       "pushedAt": "2025-05-02T05:19:01Z"
     },
@@ -240,6 +246,7 @@
       "links": [],
       "unit": "",
       "unitTitle": "",
+      "screenshotManual": false,
       "updatedAt": "2026-12-02T11:27:28Z",
       "pushedAt": "2024-07-30T08:57:27Z"
     },
@@ -266,6 +273,7 @@
       "links": [],
       "unit": "",
       "unitTitle": "",
+      "screenshotManual": false,
       "updatedAt": "2026-12-02T11:27:30Z",
       "pushedAt": "2024-04-23T07:57:43Z"
     },
@@ -292,6 +300,7 @@
       "links": [],
       "unit": "",
       "unitTitle": "",
+      "screenshotManual": false,
       "updatedAt": "2026-12-02T11:27:39Z",
       "pushedAt": "2023-11-12T13:52:06Z"
     },
@@ -318,6 +327,7 @@
       "links": [],
       "unit": "",
       "unitTitle": "",
+      "screenshotManual": false,
       "updatedAt": "2026-12-02T11:27:53Z",
       "pushedAt": "2022-01-17T13:33:10Z"
     },
@@ -344,6 +354,7 @@
       "links": [],
       "unit": "",
       "unitTitle": "",
+      "screenshotManual": false,
       "updatedAt": "2026-12-02T11:26:34Z",
       "pushedAt": "2026-12-02T19:03:18Z"
     },
@@ -370,6 +381,7 @@
       "links": [],
       "unit": "",
       "unitTitle": "",
+      "screenshotManual": false,
       "updatedAt": "2026-12-02T11:27:01Z",
       "pushedAt": "2026-02-22T08:10:16Z"
     },
@@ -397,6 +409,7 @@
       "links": [],
       "unit": "",
       "unitTitle": "",
+      "screenshotManual": false,
       "updatedAt": "2026-12-02T11:27:07Z",
       "pushedAt": "2025-12-04T11:39:29Z"
     },
@@ -425,6 +438,7 @@
       "links": [],
       "unit": "",
       "unitTitle": "",
+      "screenshotManual": false,
       "updatedAt": "2026-12-02T11:27:09Z",
       "pushedAt": "2025-12-03T11:05:50Z"
     },
@@ -451,6 +465,7 @@
       "links": [],
       "unit": "",
       "unitTitle": "",
+      "screenshotManual": false,
       "updatedAt": "2026-12-02T11:27:11Z",
       "pushedAt": "2025-11-10T12:03:47Z"
     },
@@ -478,6 +493,7 @@
       "links": [],
       "unit": "",
       "unitTitle": "",
+      "screenshotManual": false,
       "updatedAt": "2026-12-02T11:27:14Z",
       "pushedAt": "2025-10-28T12:26:53Z"
     },
@@ -504,6 +520,7 @@
       "links": [],
       "unit": "",
       "unitTitle": "",
+      "screenshotManual": false,
       "updatedAt": "2026-12-02T11:27:22Z",
       "pushedAt": "2025-08-18T10:35:48Z"
     },
@@ -530,6 +547,7 @@
       "links": [],
       "unit": "",
       "unitTitle": "",
+      "screenshotManual": false,
       "updatedAt": "2026-12-02T11:27:38Z",
       "pushedAt": "2023-11-29T15:19:27Z"
     },
@@ -548,6 +566,7 @@
       "links": [],
       "unit": "Implantación",
       "unitTitle": "Implantación de aplicaciones web en entornos internet, intranet y extranet",
+      "screenshotManual": true,
       "updatedAt": "2026-12-04T14:45:55Z",
       "pushedAt": "2026-12-04T15:59:36Z"
     },
@@ -578,6 +597,7 @@
       "links": [],
       "unit": "",
       "unitTitle": "",
+      "screenshotManual": false,
       "updatedAt": "2026-12-02T11:26:26Z",
       "pushedAt": "2026-11-25T10:56:36Z"
     },
@@ -606,6 +626,7 @@
       "links": [],
       "unit": "",
       "unitTitle": "",
+      "screenshotManual": false,
       "updatedAt": "2026-12-02T11:26:30Z",
       "pushedAt": "2026-11-23T20:41:39Z"
     },
@@ -635,6 +656,7 @@
       "links": [],
       "unit": "",
       "unitTitle": "",
+      "screenshotManual": false,
       "updatedAt": "2026-12-02T11:26:32Z",
       "pushedAt": "2026-11-20T09:34:06Z"
     },
@@ -663,6 +685,7 @@
       "links": [],
       "unit": "",
       "unitTitle": "",
+      "screenshotManual": false,
       "updatedAt": "2026-12-02T11:26:38Z",
       "pushedAt": "2026-11-15T09:38:08Z"
     },
@@ -692,6 +715,7 @@
       "links": [],
       "unit": "",
       "unitTitle": "",
+      "screenshotManual": false,
       "updatedAt": "2026-12-02T11:26:40Z",
       "pushedAt": "2026-11-13T15:31:23Z"
     },
@@ -720,6 +744,7 @@
       "links": [],
       "unit": "Apps distribuidas + IA",
       "unitTitle": "Desarrollo de aplicaciones web distribuidas",
+      "screenshotManual": false,
       "updatedAt": "2026-12-02T11:26:42Z",
       "pushedAt": "2026-11-12T11:38:49Z"
     },
@@ -748,6 +773,7 @@
       "links": [],
       "unit": "",
       "unitTitle": "",
+      "screenshotManual": false,
       "updatedAt": "2026-12-02T11:26:46Z",
       "pushedAt": "2026-11-09T09:44:23Z"
     },
@@ -776,6 +802,7 @@
       "links": [],
       "unit": "",
       "unitTitle": "",
+      "screenshotManual": false,
       "updatedAt": "2026-12-02T11:26:48Z",
       "pushedAt": "2026-10-29T10:30:01Z"
     },
@@ -804,6 +831,7 @@
       "links": [],
       "unit": "SQL + bases de datos",
       "unitTitle": "Acceso a datos en aplicaciones web del entorno servidor",
+      "screenshotManual": false,
       "updatedAt": "2026-12-02T11:26:54Z",
       "pushedAt": "2026-09-25T10:49:44Z"
     },
@@ -830,6 +858,7 @@
       "links": [],
       "unit": "",
       "unitTitle": "",
+      "screenshotManual": false,
       "updatedAt": "2026-12-02T11:26:59Z",
       "pushedAt": "2026-02-23T12:02:27Z"
     },
@@ -856,6 +885,7 @@
       "links": [],
       "unit": "UX + UI",
       "unitTitle": "Aplicación de técnicas de usabilidad y accesibilidad en el entorno cliente",
+      "screenshotManual": false,
       "updatedAt": "2026-12-02T11:27:43Z",
       "pushedAt": "2023-09-08T08:00:00Z"
     },
@@ -882,6 +912,7 @@
       "links": [],
       "unit": "",
       "unitTitle": "",
+      "screenshotManual": false,
       "updatedAt": "2026-12-02T11:27:45Z",
       "pushedAt": "2023-08-28T08:37:20Z"
     },
@@ -909,6 +940,7 @@
       "links": [],
       "unit": "",
       "unitTitle": "",
+      "screenshotManual": false,
       "updatedAt": "2026-12-02T11:27:34Z",
       "pushedAt": "2024-02-08T19:43:53Z"
     },
@@ -933,6 +965,7 @@
       "links": [],
       "unit": "",
       "unitTitle": "",
+      "screenshotManual": false,
       "updatedAt": "2026-12-02T11:27:36Z",
       "pushedAt": "2024-02-02T11:20:08Z"
     },
@@ -959,6 +992,7 @@
       "links": [],
       "unit": "HTML + CSS",
       "unitTitle": "Elaboración de documentos web mediante lenguajes de marcas",
+      "screenshotManual": false,
       "updatedAt": "2026-12-02T11:27:41Z",
       "pushedAt": "2023-10-23T08:33:03Z"
     },
@@ -983,6 +1017,7 @@
       "links": [],
       "unit": "",
       "unitTitle": "",
+      "screenshotManual": false,
       "updatedAt": "2026-12-02T11:27:51Z",
       "pushedAt": "2022-03-04T09:46:35Z"
     },
@@ -1012,6 +1047,7 @@
       "links": [],
       "unit": "",
       "unitTitle": "",
+      "screenshotManual": false,
       "updatedAt": "2026-12-02T11:27:59Z",
       "pushedAt": "2020-10-25T11:40:14Z"
     },
@@ -1038,6 +1074,7 @@
       "links": [],
       "unit": "",
       "unitTitle": "",
+      "screenshotManual": false,
       "updatedAt": "2026-12-02T11:28:01Z",
       "pushedAt": "2020-09-20T10:10:29Z"
     },
@@ -1065,6 +1102,7 @@
       "links": [],
       "unit": "",
       "unitTitle": "",
+      "screenshotManual": false,
       "updatedAt": "2026-12-02T11:27:32Z",
       "pushedAt": "2024-04-07T14:43:39Z"
     },
@@ -1091,6 +1129,7 @@
       "links": [],
       "unit": "",
       "unitTitle": "",
+      "screenshotManual": false,
       "updatedAt": "2026-12-02T11:27:47Z",
       "pushedAt": "2023-08-05T07:38:34Z"
     },
@@ -1115,6 +1154,7 @@
       "links": [],
       "unit": "",
       "unitTitle": "",
+      "screenshotManual": false,
       "updatedAt": "2026-12-02T11:28:03Z",
       "pushedAt": "2020-07-24T11:22:28Z"
     },
@@ -1139,6 +1179,7 @@
       "links": [],
       "unit": "JavaScript + DOM",
       "unitTitle": "Desarrollo y reutilización de componentes software y multimedia mediante lenguajes de guión",
+      "screenshotManual": false,
       "updatedAt": "2026-12-02T11:28:05Z",
       "pushedAt": "2019-02-13T21:20:50Z"
     },
@@ -1169,6 +1210,7 @@
       "links": [],
       "unit": "",
       "unitTitle": "",
+      "screenshotManual": false,
       "updatedAt": "2026-12-02T11:28:07Z",
       "pushedAt": "2017-03-16T12:30:22Z"
     },
@@ -1195,6 +1237,7 @@
       "links": [],
       "unit": "",
       "unitTitle": "",
+      "screenshotManual": false,
       "updatedAt": "2026-12-02T11:27:13Z",
       "pushedAt": "2025-10-31T12:29:30Z"
     },
@@ -1221,6 +1264,7 @@
       "links": [],
       "unit": "",
       "unitTitle": "",
+      "screenshotManual": false,
       "updatedAt": "2026-12-02T11:27:16Z",
       "pushedAt": "2025-09-23T16:47:21Z"
     },
@@ -1247,6 +1291,7 @@
       "links": [],
       "unit": "",
       "unitTitle": "",
+      "screenshotManual": false,
       "updatedAt": "2026-12-02T11:27:19Z",
       "pushedAt": "2025-09-22T15:33:36Z"
     },
@@ -1274,6 +1319,7 @@
       "links": [],
       "unit": "",
       "unitTitle": "",
+      "screenshotManual": false,
       "updatedAt": "2026-12-02T11:27:20Z",
       "pushedAt": "2025-09-08T06:53:50Z"
     }

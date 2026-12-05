@@ -11,7 +11,7 @@ const projectsByName = new Map(data.projects.map((project) => [project.name, pro
 
 const targets = data.featured
   .map((name) => projectsByName.get(name))
-  .filter((project) => project?.demo);
+  .filter((project) => project?.demo && !project.screenshotManual);
 
 await mkdir(outputDir, { recursive: true });
 

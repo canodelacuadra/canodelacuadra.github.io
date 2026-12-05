@@ -159,6 +159,7 @@ for (const repo of repos) {
     links: extra.links || [],
     unit: extra.unit || '',
     unitTitle: extra.unitTitle || '',
+    screenshotManual: Boolean(extra.screenshotManual),
     updatedAt: repo.updatedAt,
     pushedAt: repo.pushedAt,
   });
