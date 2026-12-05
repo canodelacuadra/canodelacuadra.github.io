@@ -186,11 +186,12 @@ function tarjeta(proyecto, destacada = false) {
 
 function tarjetaDestacada(proyecto) {
   const categoria = categoriaPorId.get(proyecto.category) || {};
-  const preview = proyecto.demo
-    ? `<img class="featured-card__shot" src="assets/screenshots/${escapa(proyecto.name)}.webp"
-          alt="${escapa(proyecto.title)} — vista de la web" width="1440" height="900"
-          loading="lazy" decoding="async" onerror="this.hidden=true" />`
-    : `<div class="featured-card__fallback" aria-hidden="true">${categoria.emoji || '📦'}</div>`;
+  const preview = `
+    <img class="featured-card__shot" src="assets/screenshots/${escapa(proyecto.name)}.webp"
+         alt="${escapa(proyecto.title)} — vista de la web" width="1440" height="900"
+         loading="lazy" decoding="async"
+         onerror="this.hidden=true; this.parentElement.querySelector('.featured-card__fallback').hidden=false" />
+    <div class="featured-card__fallback" aria-hidden="true" hidden>${categoria.emoji || '📦'}</div>`;
   const demo = proyecto.demo
     ? `<a class="btn btn--small btn--primary" href="${escapa(proyecto.demo)}"
           target="_blank" rel="noopener">Ver proyecto ↗</a>`
@@ -199,6 +200,7 @@ function tarjetaDestacada(proyecto) {
   return `
     <article class="featured-card">
       <div class="featured-card__media">${preview}</div>
+      ${proyecto.unit ? `<p class="featured-card__unit"><span class="featured-card__unit-code">${escapa(proyecto.unit)}</span></p>` : ''}
       <div class="featured-card__body">
         <p class="featured-card__category">${escapa(categoria.label || proyecto.category)}</p>
         <h4>${escapa(proyecto.title)}</h4>
@@ -212,12 +214,23 @@ function tarjetaDestacada(proyecto) {
     </article>`;
 }
 
+// Distancia de una tarjeta a la siguiente (ancho + separación).
+function pasoDestacado() {
+  const card = featuredGrid.firstElementChild;
+  if (!card) return featuredGrid.clientWidth;
+  const estilos = getComputedStyle(featuredGrid);
+  const gap = parseFloat(estilos.columnGap || estilos.gap || '0') || 0;
+  return card.getBoundingClientRect().width + gap;
+}
+
 function actualizaFlechasDestacados() {
   const maxScroll = featuredGrid.scrollWidth - featuredGrid.clientWidth;
   const total = featuredGrid.children.length;
-  const actual = total
-    ? Math.min(total, Math.max(1, Math.round(featuredGrid.scrollLeft / featuredGrid.clientWidth) + 1))
-    : 0;
+  const paso = pasoDestacado();
+  let actual;
+  if (!total) actual = 0;
+  else if (featuredGrid.scrollLeft >= maxScroll - 1) actual = total;
+  else actual = Math.min(total, Math.max(1, Math.round(featuredGrid.scrollLeft / paso) + 1));
 
   featuredPrev.disabled = featuredGrid.scrollLeft <= 1;
   featuredNext.disabled = featuredGrid.scrollLeft >= maxScroll - 1;
@@ -405,7 +418,7 @@ function limpiaFiltros() {
 
 function desplazaDestacados(direccion) {
   featuredGrid.scrollBy({
-    left: direccion * featuredGrid.clientWidth,
+    left: direccion * pasoDestacado(),
     behavior: reduceMotion ? 'auto' : 'smooth',
   });
 }
@@ -420,7 +433,7 @@ featuredDots.addEventListener('click', (event) => {
   if (!dot) return;
   const index = Number(dot.dataset.index);
   featuredGrid.scrollTo({
-    left: index * featuredGrid.clientWidth,
+    left: index * pasoDestacado(),
     behavior: reduceMotion ? 'auto' : 'smooth',
   });
 });

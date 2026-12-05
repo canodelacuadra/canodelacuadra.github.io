@@ -11,10 +11,13 @@
     "lenguaje-css"
   ],
   "featured": [
-    "aplicaciones-hidraulicas-del-tajo",
-    "curriculum",
-    "blog-desarrollo",
-    "chatbot-ai"
+    "cssgrid",
+    "paresynones",
+    "actividad-formulario-php",
+    "api-peliculas",
+    "repaso.sql",
+    "chatbot-ai",
+    "casa-rural"
   ],
   "categories": [
     {
@@ -31,7 +34,7 @@
     },
     {
       "id": "docencia",
-      "label": "Docencia y formación",
+      "label": "Formación en desarrollo web",
       "emoji": "🎓",
       "description": "Material didáctico y actividades para formación en desarrollo web."
     },
@@ -55,27 +58,78 @@
     }
   ],
   "repos": {
-    "relexion-despedida": { "title": "Reflexión de despedida", "category": "docencia" },
-    "simulacro-astro": { "title": "Simulacro Astro", "category": "docencia" },
-    "repaso-mf0493-3": { "title": "Repaso MF0493_3", "category": "docencia" },
-    "blog-desarrollo": { "title": "Blog de desarrollo", "category": "proyectos-librerias-js" },
-    "tecno-serprofes": { "title": "TecnoSerprofes", "category": "proyectos" },
-    "aprende-seo": { "title": "Aprende SEO", "category": "docencia" },
-    "quizzes-ifcd0210-implantacion": { "title": "Quizzes IFCD0210", "category": "docencia" },
-    "chatbot-ai": { "title": "Chatbot AI", "category": "proyectos" },
-    "quiz-wordpress": { "title": "Quiz WordPress", "category": "docencia" },
-    "quiz-devops": { "title": "Quiz DevOps", "category": "docencia" },
-    "frontend-deportes-api": { "title": "Frontend Deportes", "category": "proyectos" },
+    "relexion-despedida": {
+      "title": "Reflexión de despedida",
+      "category": "docencia"
+    },
+    "simulacro-astro": {
+      "title": "Simulacro Astro",
+      "category": "docencia"
+    },
+    "repaso-mf0493-3": {
+      "title": "Repaso MF0493_3",
+      "category": "docencia"
+    },
+    "blog-desarrollo": {
+      "title": "Blog de desarrollo",
+      "category": "proyectos-librerias-js"
+    },
+    "tecno-serprofes": {
+      "title": "TecnoSerprofes",
+      "category": "proyectos"
+    },
+    "aprende-seo": {
+      "title": "Aprende SEO",
+      "category": "docencia"
+    },
+    "quizzes-ifcd0210-implantacion": {
+      "title": "Quizzes IFCD0210",
+      "category": "docencia"
+    },
+    "chatbot-ai": {
+      "title": "Chatbot AI",
+      "category": "docencia",
+      "unit": "Apps distribuidas + IA",
+      "unitTitle": "Desarrollo de aplicaciones web distribuidas"
+    },
+    "quiz-wordpress": {
+      "title": "Quiz WordPress",
+      "category": "docencia"
+    },
+    "quiz-devops": {
+      "title": "Quiz DevOps",
+      "category": "docencia"
+    },
+    "frontend-deportes-api": {
+      "title": "Frontend Deportes",
+      "category": "proyectos"
+    },
     "api-deportes-ayto": {
       "title": "API Deportes Ayto.",
       "category": "proyectos",
       "links": [
-        { "label": "Frontend", "url": "https://github.com/canodelacuadra/frontend-deportes-api" }
+        {
+          "label": "Frontend",
+          "url": "https://github.com/canodelacuadra/frontend-deportes-api"
+        }
       ]
     },
-    "repaso.sql": { "title": "Repaso SQL", "category": "docencia" },
-    "api-peliculas": { "title": "API Películas", "category": "proyectos" },
-    "quiz-pwa": { "title": "Quiz PWA", "category": "docencia" },
+    "repaso.sql": {
+      "title": "Repaso SQL",
+      "category": "docencia",
+      "unit": "SQL + bases de datos",
+      "unitTitle": "Acceso a datos en aplicaciones web del entorno servidor"
+    },
+    "api-peliculas": {
+      "title": "API Películas",
+      "category": "proyectos",
+      "unit": "PHP + Node/Express",
+      "unitTitle": "Desarrollo de aplicaciones web en el entorno servidor"
+    },
+    "quiz-pwa": {
+      "title": "Quiz PWA",
+      "category": "docencia"
+    },
     "curriculum": {
       "title": "Curriculum",
       "category": "proyectos-librerias-js",
@@ -86,37 +140,131 @@
       "category": "proyectos",
       "demo": "https://ahdtajo.com/"
     },
-    "app-escapadas-frontend": { "title": "Escapadas · Frontend", "category": "proyectos-librerias-js" },
-    "juego-divertido": { "title": "Juego divertido", "category": "proyectos-librerias-js" },
-    "introduccion-ar-js": { "title": "Introducción a AR.js", "category": "proyectos-librerias-js" },
-    "galeria3d": { "title": "Galería 3D", "category": "demos" },
-    "app-escapadas-react": { "title": "Escapadas · React", "category": "proyectos-librerias-js" },
-    "video-interactivo": { "title": "Vídeo interactivo", "category": "demos" },
-    "apiaudio": { "title": "API Audio", "category": "demos" },
-    "svg-interactivo": { "title": "SVG interactivo", "category": "demos" },
-    "prestentacion-multimedia-revealjs": { "title": "Presentación multimedia", "category": "proyectos-librerias-js" },
-    "todo-app": { "title": "Todo App", "category": "proyectos" },
-    "api-qr-tandem": { "title": "API QR Tandem", "category": "proyectos" },
-    "tandemnotas": { "title": "Tandem Notas", "category": "proyectos" },
-    "juego-memoria-localstorage": { "title": "Juego de memoria", "category": "juegos" },
-    "curso-react": { "title": "Curso de React", "category": "apuntes" },
-    "sintaxis-markdown": { "title": "Sintaxis Markdown", "category": "apuntes" },
-    "mapaleafleftgpx": { "title": "Mapa Leaflet GPX", "category": "proyectos-librerias-js" },
-    "qrcodejs": { "title": "QR Code JS", "category": "proyectos" },
-    "cssgrid": { "title": "CSS Grid", "category": "apuntes" },
+    "app-escapadas-frontend": {
+      "title": "Escapadas · Frontend",
+      "category": "proyectos-librerias-js"
+    },
+    "juego-divertido": {
+      "title": "Juego divertido",
+      "category": "proyectos-librerias-js"
+    },
+    "introduccion-ar-js": {
+      "title": "Introducción a AR.js",
+      "category": "proyectos-librerias-js"
+    },
+    "galeria3d": {
+      "title": "Galería 3D",
+      "category": "demos"
+    },
+    "app-escapadas-react": {
+      "title": "Escapadas · React",
+      "category": "proyectos-librerias-js"
+    },
+    "video-interactivo": {
+      "title": "Vídeo interactivo",
+      "category": "demos"
+    },
+    "apiaudio": {
+      "title": "API Audio",
+      "category": "demos"
+    },
+    "svg-interactivo": {
+      "title": "SVG interactivo",
+      "category": "demos"
+    },
+    "prestentacion-multimedia-revealjs": {
+      "title": "Presentación multimedia",
+      "category": "proyectos-librerias-js"
+    },
+    "todo-app": {
+      "title": "Todo App",
+      "category": "proyectos"
+    },
+    "api-qr-tandem": {
+      "title": "API QR Tandem",
+      "category": "proyectos"
+    },
+    "tandemnotas": {
+      "title": "Tandem Notas",
+      "category": "proyectos"
+    },
+    "juego-memoria-localstorage": {
+      "title": "Juego de memoria",
+      "category": "juegos"
+    },
+    "curso-react": {
+      "title": "Curso de React",
+      "category": "apuntes"
+    },
+    "sintaxis-markdown": {
+      "title": "Sintaxis Markdown",
+      "category": "apuntes"
+    },
+    "mapaleafleftgpx": {
+      "title": "Mapa Leaflet GPX",
+      "category": "proyectos-librerias-js"
+    },
+    "qrcodejs": {
+      "title": "QR Code JS",
+      "category": "proyectos"
+    },
+    "cssgrid": {
+      "title": "CSS Grid",
+      "category": "apuntes",
+      "unit": "HTML + CSS",
+      "unitTitle": "Elaboración de documentos web mediante lenguajes de marcas"
+    },
     "actividad-formulario-php": {
       "title": "Actividad: formulario PHP",
       "category": "docencia",
-      "language": "PHP"
+      "language": "PHP",
+      "unit": "UX + UI",
+      "unitTitle": "Aplicación de técnicas de usabilidad y accesibilidad en el entorno cliente"
     },
-    "actividad-multimedia-interactiva": { "title": "Actividad multimedia", "category": "docencia" },
-    "blackjack": { "title": "Blackjack", "category": "juegos" },
-    "apuntes-git": { "title": "Apuntes de Git", "category": "apuntes" },
-    "pueblos-cuenca": { "title": "Pueblos de Cuenca", "category": "proyectos" },
-    "exelearning": { "title": "Apuntes con eXeLearning", "category": "apuntes" },
-    "codigos-sql": { "title": "Códigos SQL", "category": "apuntes" },
-    "juegos-javascript": { "title": "Juegos JavaScript", "category": "juegos" },
-    "paresynones": { "title": "Pares y nones", "category": "juegos" },
-    "naipes": { "title": "Naipes", "category": "juegos" }
+    "actividad-multimedia-interactiva": {
+      "title": "Actividad multimedia",
+      "category": "docencia"
+    },
+    "blackjack": {
+      "title": "Blackjack",
+      "category": "juegos"
+    },
+    "apuntes-git": {
+      "title": "Apuntes de Git",
+      "category": "apuntes"
+    },
+    "pueblos-cuenca": {
+      "title": "Pueblos de Cuenca",
+      "category": "proyectos"
+    },
+    "exelearning": {
+      "title": "Apuntes con eXeLearning",
+      "category": "apuntes"
+    },
+    "codigos-sql": {
+      "title": "Códigos SQL",
+      "category": "apuntes"
+    },
+    "juegos-javascript": {
+      "title": "Juegos JavaScript",
+      "category": "juegos"
+    },
+    "paresynones": {
+      "title": "Pares y nones",
+      "category": "juegos",
+      "unit": "JavaScript + DOM",
+      "unitTitle": "Desarrollo y reutilización de componentes software y multimedia mediante lenguajes de guión"
+    },
+    "naipes": {
+      "title": "Naipes",
+      "category": "juegos"
+    },
+    "casa-rural": {
+      "title": "Casa rural",
+      "category": "docencia",
+      "unit": "Implantación",
+      "unitTitle": "Implantación de aplicaciones web en entornos internet, intranet y extranet",
+      "demo": "https://casa-rural.canodelacuadra.workers.dev/"
+    }
   }
 }

@@ -4,7 +4,7 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 
-  <title>José Antonio Cano · Desarrollador web y formador</title>
+  <title>José Antonio Cano · Técnico formador en desarrollo web</title>
   <meta
     name="description"
     content="Portfolio de José Antonio Cano de la Cuadra: desarrollo web, docencia y más de 50 proyectos y materiales publicados."
@@ -17,7 +17,7 @@
   <meta property="og:type" content="website" />
   <meta property="og:locale" content="es_ES" />
   <meta property="og:site_name" content="José Antonio Cano" />
-  <meta property="og:title" content="José Antonio Cano · Desarrollador web y formador" />
+  <meta property="og:title" content="José Antonio Cano · Técnico formador en desarrollo web" />
   <meta
     property="og:description"
     content="Desarrollo web, docencia y más de 50 proyectos y materiales publicados."
@@ -26,9 +26,9 @@
   <meta property="og:image" content="https://canodelacuadra.github.io/assets/og.png" />
   <meta property="og:image:width" content="1200" />
   <meta property="og:image:height" content="630" />
-  <meta property="og:image:alt" content="José Antonio Cano · Desarrollador web y formador" />
+  <meta property="og:image:alt" content="José Antonio Cano · Técnico formador en desarrollo web" />
   <meta name="twitter:card" content="summary_large_image" />
-  <meta name="twitter:title" content="José Antonio Cano · Desarrollador web y formador" />
+  <meta name="twitter:title" content="José Antonio Cano · Técnico formador en desarrollo web" />
   <meta
     name="twitter:description"
     content="Desarrollo web, docencia y más de 50 proyectos y materiales publicados."
@@ -68,77 +68,43 @@
 
   <main id="contenido" tabindex="-1">
 
-    <!-- HERO: foto, presentación y nube de habilidades -->
+    <!-- HERO: presentación compacta + destacados -->
     <section id="inicio" class="hero">
       <div class="container">
-        <div class="hero__top">
-          <img class="hero__photo" src="assets/jose-cano.jpg"
-               alt="Foto de José Antonio Cano de la Cuadra"
-               width="180" height="180" />
-
-          <div class="hero__intro">
-            <p class="hero__badge">🟢 Disponible para proyectos y formación</p>
-            <h1 class="hero__title">
-              Soy <span class="accent">José Antonio Cano</span>
-            </h1>
-            <p class="hero__role">Desarrollador web · Formador para el empleo</p>
-            <p class="hero__subtitle">
-              Diseño webs accesibles y rápidas, y enseño a hacerlas. Más de diez
-              años formando en desarrollo web y freelance desde 2007.
-            </p>
-            <div class="hero__buttons">
-              <a href="#proyectos" class="btn btn--primary">Ver proyectos</a>
-              <a href="https://canodelacuadra.github.io/curriculum/"
-                 class="btn btn--ghost" target="_blank" rel="noopener">Ver CV ↗</a>
-              <a href="#contacto" class="btn btn--ghost">Contacto</a>
-            </div>
+        <div class="hero__intro">
+          <h1 class="hero__title">
+            Soy <span class="accent">José Antonio Cano</span>
+          </h1>
+          <p class="hero__role">Técnico formador en desarrollo web</p>
+          <p class="hero__subtitle">
+            Diseño webs accesibles y rápidas, y enseño a hacerlas. Más de diez
+            años formando en desarrollo web y freelance desde 2007.
+          </p>
+          <div class="hero__buttons">
+            <a href="#proyectos" class="btn btn--primary">Ver proyectos</a>
+            <a href="https://canodelacuadra.github.io/curriculum/"
+               class="btn btn--ghost" target="_blank" rel="noopener">Ver CV ↗</a>
+            <a href="#contacto" class="btn btn--ghost">Contacto</a>
           </div>
         </div>
 
-        <!-- Nube de tags 3D con mis habilidades -->
-        <p class="hero__hint">
-          🤏 Arrastra la esfera para girarla · Pulsa una etiqueta para filtrar el catálogo
-        </p>
-
-        <!-- El JavaScript posiciona y anima estas etiquetas en 3D -->
-        <div id="tag-cloud" class="tag-cloud">
-          <!-- Lenguajes -->
-          <button class="tag-cloud__tag" type="button" data-tech="html" data-group="lenguajes" data-weight="1.1">HTML</button>
-          <button class="tag-cloud__tag" type="button" data-tech="css" data-group="lenguajes" data-weight="1.1">CSS</button>
-          <button class="tag-cloud__tag" type="button" data-tech="javascript" data-group="lenguajes" data-weight="1.35">JavaScript</button>
-          <button class="tag-cloud__tag" type="button" data-tech="php" data-group="lenguajes" data-weight="1.05">PHP</button>
-          <button class="tag-cloud__tag" type="button" data-tech="sql" data-group="lenguajes" data-weight="1">SQL</button>
-
-          <!-- Frameworks y librerías -->
-          <button class="tag-cloud__tag" type="button" data-tech="react" data-group="frameworks" data-weight="1.15">React</button>
-          <button class="tag-cloud__tag" type="button" data-tech="astro" data-group="frameworks" data-weight="1.15">Astro</button>
-          <button class="tag-cloud__tag" type="button" data-tech="nodejs" data-group="frameworks" data-weight="1.05">Node.js</button>
-          <button class="tag-cloud__tag" type="button" data-tech="express" data-group="frameworks" data-weight="0.95">Express</button>
-          <button class="tag-cloud__tag" type="button" data-tech="vite" data-group="frameworks" data-weight="0.9">Vite</button>
-          <button class="tag-cloud__tag" type="button" data-tech="phaser" data-group="frameworks" data-weight="0.9">Phaser</button>
-          <button class="tag-cloud__tag" type="button" data-tech="leaflet" data-group="frameworks" data-weight="0.9">Leaflet</button>
-
-          <!-- Herramientas -->
-          <button class="tag-cloud__tag" type="button" data-tech="git" data-group="herramientas" data-weight="0.95">Git</button>
-          <button class="tag-cloud__tag" type="button" data-tech="github-actions" data-group="herramientas" data-weight="0.95">GitHub Actions</button>
-          <button class="tag-cloud__tag" type="button" data-tech="wordpress" data-group="herramientas" data-weight="1">WordPress</button>
-          <button class="tag-cloud__tag" type="button" data-tech="mysql" data-group="herramientas" data-weight="1">MySQL</button>
-          <button class="tag-cloud__tag" type="button" data-tech="pwa" data-group="herramientas" data-weight="0.9">PWA</button>
-          <button class="tag-cloud__tag" type="button" data-tech="web-audio" data-group="herramientas" data-weight="0.85">Web Audio</button>
-          <button class="tag-cloud__tag" type="button" data-tech="svg" data-group="herramientas" data-weight="0.85">SVG</button>
-
-          <!-- Docencia -->
-          <button class="tag-cloud__tag" type="button" data-tech="ifcd0210" data-group="docencia" data-weight="1.1">IFCD0210</button>
-          <button class="tag-cloud__tag" type="button" data-tech="seo" data-group="docencia" data-weight="0.9">SEO</button>
-          <button class="tag-cloud__tag" type="button" data-tech="markdown" data-group="docencia" data-weight="0.85">Markdown</button>
+        <!-- Destacados: slider con proyectos por unidad formativa -->
+        <div class="featured__header">
+          <div class="featured__controls" aria-label="Controles de destacados">
+            <button id="featured-prev" class="btn btn--ghost btn--small" type="button" aria-label="Destacado anterior">←</button>
+            <button id="featured-next" class="btn btn--ghost btn--small" type="button" aria-label="Destacado siguiente">→</button>
+          </div>
         </div>
-
-        <ul class="tag-legend" aria-label="Categorías de habilidades">
-          <li><span class="dot" data-group="lenguajes"></span>Lenguajes</li>
-          <li><span class="dot" data-group="frameworks"></span>Frameworks</li>
-          <li><span class="dot" data-group="herramientas"></span>Herramientas</li>
-          <li><span class="dot" data-group="docencia"></span>Docencia</li>
-        </ul>
+        <div
+          id="featured"
+          class="projects--featured featured-slider"
+          role="region"
+          aria-label="Proyectos destacados"
+          aria-roledescription="slider"
+          tabindex="0"
+        ></div>
+        <p id="featured-status" class="featured__status" aria-live="polite">1 / 7</p>
+        <div id="featured-dots" class="featured-dots" aria-label="Elegir destacado"></div>
       </div>
     </section>
 
@@ -190,29 +156,50 @@
     <!-- PROYECTOS -->
     <section id="proyectos" class="section section--alt">
       <div class="container">
-        <h2 class="section__title">Proyectos</h2>
-        <p class="section__intro">
-          Una selección de lo que mejor representa cómo trabajo. Debajo está el
-          catálogo completo con todo lo publicado.
+        <!-- Nube de tags 3D con mis habilidades -->
+        <p class="hero__hint">
+          🤏 Arrastra la esfera para girarla · Pulsa una etiqueta para filtrar el catálogo
         </p>
 
-        <div class="featured__header">
-          <h3 class="catalog__subtitle">Destacados</h3>
-          <div class="featured__controls" aria-label="Controles de destacados">
-            <button id="featured-prev" class="btn btn--ghost btn--small" type="button" aria-label="Destacado anterior">←</button>
-            <button id="featured-next" class="btn btn--ghost btn--small" type="button" aria-label="Destacado siguiente">→</button>
-          </div>
+        <!-- El JavaScript posiciona y anima estas etiquetas en 3D -->
+        <div id="tag-cloud" class="tag-cloud">
+          <!-- Lenguajes -->
+          <button class="tag-cloud__tag" type="button" data-tech="html" data-group="lenguajes" data-weight="1.1">HTML</button>
+          <button class="tag-cloud__tag" type="button" data-tech="css" data-group="lenguajes" data-weight="1.1">CSS</button>
+          <button class="tag-cloud__tag" type="button" data-tech="javascript" data-group="lenguajes" data-weight="1.35">JavaScript</button>
+          <button class="tag-cloud__tag" type="button" data-tech="php" data-group="lenguajes" data-weight="1.05">PHP</button>
+          <button class="tag-cloud__tag" type="button" data-tech="sql" data-group="lenguajes" data-weight="1">SQL</button>
+
+          <!-- Frameworks y librerías -->
+          <button class="tag-cloud__tag" type="button" data-tech="react" data-group="frameworks" data-weight="1.15">React</button>
+          <button class="tag-cloud__tag" type="button" data-tech="astro" data-group="frameworks" data-weight="1.15">Astro</button>
+          <button class="tag-cloud__tag" type="button" data-tech="nodejs" data-group="frameworks" data-weight="1.05">Node.js</button>
+          <button class="tag-cloud__tag" type="button" data-tech="express" data-group="frameworks" data-weight="0.95">Express</button>
+          <button class="tag-cloud__tag" type="button" data-tech="vite" data-group="frameworks" data-weight="0.9">Vite</button>
+          <button class="tag-cloud__tag" type="button" data-tech="phaser" data-group="frameworks" data-weight="0.9">Phaser</button>
+          <button class="tag-cloud__tag" type="button" data-tech="leaflet" data-group="frameworks" data-weight="0.9">Leaflet</button>
+
+          <!-- Herramientas -->
+          <button class="tag-cloud__tag" type="button" data-tech="git" data-group="herramientas" data-weight="0.95">Git</button>
+          <button class="tag-cloud__tag" type="button" data-tech="github-actions" data-group="herramientas" data-weight="0.95">GitHub Actions</button>
+          <button class="tag-cloud__tag" type="button" data-tech="wordpress" data-group="herramientas" data-weight="1">WordPress</button>
+          <button class="tag-cloud__tag" type="button" data-tech="mysql" data-group="herramientas" data-weight="1">MySQL</button>
+          <button class="tag-cloud__tag" type="button" data-tech="pwa" data-group="herramientas" data-weight="0.9">PWA</button>
+          <button class="tag-cloud__tag" type="button" data-tech="web-audio" data-group="herramientas" data-weight="0.85">Web Audio</button>
+          <button class="tag-cloud__tag" type="button" data-tech="svg" data-group="herramientas" data-weight="0.85">SVG</button>
+
+          <!-- Docencia -->
+          <button class="tag-cloud__tag" type="button" data-tech="ifcd0210" data-group="docencia" data-weight="1.1">IFCD0210</button>
+          <button class="tag-cloud__tag" type="button" data-tech="seo" data-group="docencia" data-weight="0.9">SEO</button>
+          <button class="tag-cloud__tag" type="button" data-tech="markdown" data-group="docencia" data-weight="0.85">Markdown</button>
         </div>
-        <div
-          id="featured"
-          class="projects--featured featured-slider"
-          role="region"
-          aria-label="Proyectos destacados"
-          aria-roledescription="slider"
-          tabindex="0"
-        ></div>
-        <p id="featured-status" class="featured__status" aria-live="polite">1 / 4</p>
-        <div id="featured-dots" class="featured-dots" aria-label="Elegir destacado"></div>
+
+        <ul class="tag-legend" aria-label="Categorías de habilidades">
+          <li><span class="dot" data-group="lenguajes"></span>Lenguajes</li>
+          <li><span class="dot" data-group="frameworks"></span>Frameworks</li>
+          <li><span class="dot" data-group="herramientas"></span>Herramientas</li>
+          <li><span class="dot" data-group="docencia"></span>Docencia</li>
+        </ul>
 
         <div class="catalog">
           <h3 class="catalog__subtitle" id="catalogo">Catálogo completo</h3>

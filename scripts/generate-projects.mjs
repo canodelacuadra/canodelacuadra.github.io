@@ -157,6 +157,8 @@ for (const repo of repos) {
     topics,
     tech: calcularTech(language, topics),
     links: extra.links || [],
+    unit: extra.unit || '',
+    unitTitle: extra.unitTitle || '',
     updatedAt: repo.updatedAt,
     pushedAt: repo.pushedAt,
   });
