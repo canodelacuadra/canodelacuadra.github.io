@@ -199,9 +199,9 @@ function tarjetaDestacada(proyecto) {
 
   return `
     <article class="featured-card">
-      <div class="featured-card__media">${preview}</div>
-      ${proyecto.unit ? `<p class="featured-card__unit"><span class="featured-card__unit-code">${escapa(proyecto.unit)}</span></p>` : ''}
-      <div class="featured-card__body">
+      ${preview}
+      <div class="featured-card__overlay">
+        ${proyecto.unit ? `<p class="featured-card__unit">${escapa(proyecto.unit)}</p>` : ''}
         <p class="featured-card__category">${escapa(categoria.label || proyecto.category)}</p>
         <h4>${escapa(proyecto.title)}</h4>
         <p>${escapa(proyecto.description || 'Sin descripción.')}</p>
